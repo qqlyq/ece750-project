@@ -1,0 +1,63 @@
+{
+  "model": {
+    "name": "qwen2.5:7b",
+    "model": "qwen2.5:7b",
+    "modified_at": "2026-12-03T23:48:20.7327855-05:00",
+    "size": 4683087332,
+    "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen2",
+      "families": [
+        "qwen2"
+      ],
+      "parameter_size": "7.6B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 32768,
+      "embedding_length": 3584,
+      "runner": "ggml"
+    },
+    "capabilities": [
+      "completion",
+      "tools"
+    ]
+  },
+  "ollama_version": {
+    "version": "0.40.21"
+  },
+  "cards": {
+    "besstie.txt": "This dataset is a curated split of the BESSTIE dataset (arXiv:2412.04726).\n\n## Summary\nThis dataset contains English user-generated text annotated for:\n\n- **Sentiment** (binary: 0 = negative, 1 = positive)\n- **Sarcasm** (binary: 0 = non-sarcastic, 1 = sarcastic)\n\nThe data originates from:\n\n- **Google** (locale-based reviews)\n- **Reddit** (subreddit posts and comments)\n\nTexts are categorised into three English varieties:\n\n- **en-AU** — Australian English  \n- **en-IN** — Indian English  \n- **en-UK** — British English\n\n### Data Fields\nEach row contains:\n- `text` (string): the raw text\n- `variety` (string): one of `en-AU`, `en-IN`, `en-UK`\n- `source` (string): e.g. `Google` or `Reddit`\n- `Sentiment` (int/float): 0 or 1\n- `Sarcasm` (int/float): 0 or 1 \n \n### Split sizes\n**Format:** Train / Validation / Test  \nSplit ratio: 60% / 5% / 35%\n\n| Locale | Sentiment:0 | Sentiment: 1 | Sarcasm: 0 | Sarcasm: 1 | Total |\n|:--:|:--:|:--:|:--:|:--:|:--:|\n| en-AU | 633 / 50 / 347 | 512 / 45 / 320 | 808 / 67 / 471 | 337 / 28 / 196 | 1145 / 95 / 667 |\n| en-IN | 689 / 64 / 430 | 710 / 53 / 386 | 1304 / 109 / 760 | 95 / 8 / 56 | 1399 / 117 / 816 |\n| en-UK | 585 / 46 / 340 | 618 / 55 / 360 | 1111 / 93 / 647 | 92 / 8 / 53 | 1203 / 101 / 700 |\n| **Total (by split)** | **1907 / 160 / 1117** | **1840 / 153 / 1066** | **3223 / 269 / 1878** | **524 / 44 / 305** | **3747 / 313 / 2183** |\n| **Grand Total** | **3184** | **3059** | **5370** | **873** | **6243** |\n\n\n## Citation\nPlease cite the original BESSTIE paper (arXiv:2412.04726) if using this dataset.\n"
+  },
+  "order_seed": 42,
+  "jobs": [
+    [
+      "besstie.txt",
+      "A",
+      2
+    ],
+    [
+      "besstie.txt",
+      "B",
+      1
+    ],
+    [
+      "besstie.txt",
+      "B",
+      2
+    ],
+    [
+      "besstie.txt",
+      "A",
+      1
+    ]
+  ],
+  "questions": [
+    "What is the source of the data?",
+    "When was the data collected?",
+    "What do the labels mean?",
+    "How were the labels assigned?",
+    "What is one limitation explicitly stated in the card?"
+  ],
+  "wording": "rephrased"
+}

@@ -1,0 +1,126 @@
+{
+  "model": {
+    "name": "qwen2.5:7b",
+    "model": "qwen2.5:7b",
+    "modified_at": "2026-12-03T23:48:20.7327855-05:00",
+    "size": 4683087332,
+    "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen2",
+      "families": [
+        "qwen2"
+      ],
+      "parameter_size": "7.6B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 32768,
+      "embedding_length": 3584,
+      "runner": "ggml"
+    },
+    "capabilities": [
+      "completion",
+      "tools"
+    ]
+  },
+  "ollama_version": {
+    "version": "0.40.21"
+  },
+  "cards": {
+    "imdb.txt": "Dataset Summary\nLarge Movie Review Dataset. This is a dataset for binary sentiment classification containing substantially more data than previous benchmark datasets. We provide a set of 25,000 highly polar movie reviews for training, and 25,000 for testing. There is additional unlabeled data for use as well.\n\nSupported Tasks and Leaderboards\nMore Information Needed\n\nLanguages\nMore Information Needed\n\nDataset Structure\nData Instances\nplain_text\nSize of downloaded dataset files: 84.13 MB\nSize of the generated dataset: 133.23 MB\nTotal amount of disk used: 217.35 MB\nAn example of 'train' looks as follows.\n\n{\n    \"label\": 0,\n    \"text\": \"Goodbye world2\\n\"\n}\n\nData Fields\nThe data fields are the same among all splits.\n\nplain_text\ntext: a string feature.\nlabel: a classification label, with possible values including neg (0), pos (1).\nData Splits\nname\ttrain\tunsupervised\ttest\nplain_text\t25000\t50000\t25000\nDataset Creation\nCuration Rationale\nMore Information Needed\n\nSource Data\nInitial Data Collection and Normalization\nMore Information Needed\n\nWho are the source language producers?\nMore Information Needed\n\nAnnotations\nAnnotation process\nMore Information Needed\n\nWho are the annotators?\nMore Information Needed\n\nPersonal and Sensitive Information\nMore Information Needed\n\nConsiderations for Using the Data\nSocial Impact of Dataset\nMore Information Needed\n\nDiscussion of Biases\nMore Information Needed\n\nOther Known Limitations\nMore Information Needed\n\nAdditional Information\nDataset Curators\nMore Information Needed\n\nLicensing Information\nMore Information Needed\n\nCitation Information\n@InProceedings{maas-EtAl:2011:ACL-HLT2011,\n  author    = {Maas, Andrew L.  and  Daly, Raymond E.  and  Pham, Peter T.  and  Huang, Dan  and  Ng, Andrew Y.  and  Potts, Christopher},\n  title     = {Learning Word Vectors for Sentiment Analysis},\n  booktitle = {Proceedings of the 49th Annual Meeting of the Association for Computational Linguistics: Human Language Technologies},\n  month     = {June},\n  year      = {2011},\n  address   = {Portland, Oregon, USA},\n  publisher = {Association for Computational Linguistics},\n  pages     = {142--150},\n  url       = {http://www.aclweb.org/anthology/P11-1015}\n}\n\nContributions\nThanks to @ghazi-f, @patrickvonplaten, @lhoestq, @thomwolf for adding this dataset.",
+    "poem_sentiment.txt": "Dataset Summary\nPoem Sentiment is a sentiment dataset of poem verses from Project Gutenberg. This dataset can be used for tasks such as sentiment classification or style transfer for poems.\n\nSupported Tasks and Leaderboards\n[More Information Needed]\n\nLanguages\nThe text in the dataset is in English (en).\n\nDataset Structure\nData Instances\nExample of one instance in the dataset.\n\n{'id': 0, 'label': 2, 'verse_text': 'with pale blue berries. in these peaceful shades--'}\n\nData Fields\nid: index of the example\nverse_text: The text of the poem verse\nlabel: The sentiment label. Here\n0 = negative\n1 = positive\n2 = no impact\n3 = mixed (both negative and positive)\nNote: The original dataset uses different label indices (negative = -1, no impact = 0, positive = 1)\n\nData Splits\nThe dataset is split into a train, validation, and test split with the following sizes:\n\ntrain\tvalidation\ttest\nNumber of examples\t892\t105\t104\n[More Information Needed]\n\nDataset Creation\nCuration Rationale\n[More Information Needed]\n\nSource Data\n[More Information Needed]\n\nInitial Data Collection and Normalization\n[More Information Needed]\n\nWho are the source language producers?\n[More Information Needed]\n\nAnnotations\n[More Information Needed]\n\nAnnotation process\n[More Information Needed]\n\nWho are the annotators?\n[More Information Needed]\n\nPersonal and Sensitive Information\n[More Information Needed]\n\nConsiderations for Using the Data\nSocial Impact of Dataset\n[More Information Needed]\n\nDiscussion of Biases\n[More Information Needed]\n\nOther Known Limitations\n[More Information Needed]\n\nAdditional Information\nDataset Curators\n[More Information Needed]\n\nLicensing Information\nThis work is licensed under a Creative Commons Attribution 4.0 International License\n\nCitation Information\n@misc{sheng2020investigating,\n      title={Investigating Societal Biases in a Poetry Composition System},\n      author={Emily Sheng and David Uthus},\n      year={2020},\n      eprint={2011.02686},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL}\n}\n\nContributions\nThanks to @patil-suraj for adding this dataset.",
+    "tweet_eval.txt": "Dataset Summary\nTweetEval consists of seven heterogenous tasks in Twitter, all framed as multi-class tweet classification. The tasks include - irony, hate, offensive, stance, emoji, emotion, and sentiment. All tasks have been unified into the same benchmark, with each dataset presented in the same format and with fixed training, validation and test splits.\n\nSupported Tasks and Leaderboards\ntext_classification: The dataset can be trained using a SentenceClassification model from HuggingFace transformers.\nLanguages\nThe text in the dataset is in English, as spoken by Twitter users.\n\nDataset Structure\nData Instances\nAn instance from emoji config:\n\n{'label': 12, 'text': 'Sunday afternoon walking through Venice in the sun with @user ️ ️ ️ @ Abbot Kinney, Venice'}\n\nAn instance from emotion config:\n\n{'label': 2, 'text': \"“Worry is a down payment on a problem you may never have'. \\xa0Joyce Meyer.  #motivation #leadership #worry\"}\n\nAn instance from hate config:\n\n{'label': 0, 'text': '@user nice new signage. Are you not concerned by Beatlemania -style hysterical crowds crongregating on you…'}\n\nAn instance from irony config:\n\n{'label': 1, 'text': 'seeing ppl walking w/ crutches makes me really excited for the next 3 weeks of my life'}\n\nAn instance from offensive config:\n\n{'label': 0, 'text': '@user Bono... who cares. Soon people will understand that they gain nothing from following a phony celebrity. Become a Leader of your people instead or help and support your fellow countrymen.'}\n\nAn instance from sentiment config:\n\n{'label': 2, 'text': '\"QT @user In the original draft of the 7th book, Remus Lupin survived the Battle of Hogwarts. #HappyBirthdayRemusLupin\"'}\n\nAn instance from stance_abortion config:\n\n{'label': 1, 'text': 'we remind ourselves that love means to be willing to give until it hurts - Mother Teresa'}\n\nAn instance from stance_atheism config:\n\n{'label': 1, 'text': '@user Bless Almighty God, Almighty Holy Spirit and the Messiah. #SemST'}\n\nAn instance from stance_climate config:\n\n{'label': 0, 'text': 'Why Is The Pope Upset?  via @user #UnzippedTruth #PopeFrancis #SemST'}\n\nAn instance from stance_feminist config:\n\n{'label': 1, 'text': \"@user @user is the UK's answer to @user and @user  #GamerGate #SemST\"}\n\nAn instance from stance_hillary config:\n\n{'label': 1, 'text': \"If a man demanded staff to get him an ice tea he'd be called a sexists elitist pig.. Oink oink #Hillary #SemST\"}\n\nData Fields\nFor emoji config:\n\ntext: a string feature containing the tweet.\n\nlabel: an int classification label with the following mapping:\n\n0: ❤\n\n1: 😍\n\n2: 😂\n\n3: 💕\n\n4: 🔥\n\n5: 😊\n\n6: 😎\n\n7: ✨\n\n8: 💙\n\n9: 😘\n\n10: 📷\n\n11: 🇺🇸\n\n12: ☀\n\n13: 💜\n\n14: 😉\n\n15: 💯\n\n16: 😁\n\n17: 🎄\n\n18: 📸\n\n19: 😜\n\nFor emotion config:\n\ntext: a string feature containing the tweet.\n\nlabel: an int classification label with the following mapping:\n\n0: anger\n\n1: joy\n\n2: optimism\n\n3: sadness\n\nFor hate config:\n\ntext: a string feature containing the tweet.\n\nlabel: an int classification label with the following mapping:\n\n0: non-hate\n\n1: hate\n\nFor irony config:\n\ntext: a string feature containing the tweet.\n\nlabel: an int classification label with the following mapping:\n\n0: non_irony\n\n1: irony\n\nFor offensive config:\n\ntext: a string feature containing the tweet.\n\nlabel: an int classification label with the following mapping:\n\n0: non-offensive\n\n1: offensive\n\nFor sentiment config:\n\ntext: a string feature containing the tweet.\n\nlabel: an int classification label with the following mapping:\n\n0: negative\n\n1: neutral\n\n2: positive\n\nFor stance_abortion config:\n\ntext: a string feature containing the tweet.\n\nlabel: an int classification label with the following mapping:\n\n0: none\n\n1: against\n\n2: favor\n\nFor stance_atheism config:\n\ntext: a string feature containing the tweet.\n\nlabel: an int classification label with the following mapping:\n\n0: none\n\n1: against\n\n2: favor\n\nFor stance_climate config:\n\ntext: a string feature containing the tweet.\n\nlabel: an int classification label with the following mapping:\n\n0: none\n\n1: against\n\n2: favor\n\nFor stance_feminist config:\n\ntext: a string feature containing the tweet.\n\nlabel: an int classification label with the following mapping:\n\n0: none\n\n1: against\n\n2: favor\n\nFor stance_hillary config:\n\ntext: a string feature containing the tweet.\n\nlabel: an int classification label with the following mapping:\n\n0: none\n\n1: against\n\n2: favor\n\nData Splits\nname\ttrain\tvalidation\ttest\nemoji\t45000\t5000\t50000\nemotion\t3257\t374\t1421\nhate\t9000\t1000\t2970\nirony\t2862\t955\t784\noffensive\t11916\t1324\t860\nsentiment\t45615\t2000\t12284\nstance_abortion\t587\t66\t280\nstance_atheism\t461\t52\t220\nstance_climate\t355\t40\t169\nstance_feminist\t597\t67\t285\nstance_hillary\t620\t69\t295\nDataset Creation\nCuration Rationale\n[Needs More Information]\n\nSource Data\nInitial Data Collection and Normalization\n[Needs More Information]\n\nWho are the source language producers?\n[Needs More Information]\n\nAnnotations\nAnnotation process\n[Needs More Information]\n\nWho are the annotators?\n[Needs More Information]\n\nPersonal and Sensitive Information\n[Needs More Information]\n\nConsiderations for Using the Data\nSocial Impact of Dataset\n[Needs More Information]\n\nDiscussion of Biases\n[Needs More Information]\n\nOther Known Limitations\n[Needs More Information]\n\nAdditional Information\nDataset Curators\nFrancesco Barbieri, Jose Camacho-Collados, Luis Espiinosa-Anke and Leonardo Neves through Cardiff NLP.\n\nLicensing Information\nThis is not a single dataset, therefore each subset has its own license (the collection itself does not have additional restrictions).\n\nAll of the datasets require complying with Twitter Terms Of Service and Twitter API Terms Of Service\n\nAdditionally the license are:\n\nemoji: Undefined\nemotion(EmoInt): Undefined\nhate (HateEval): Need permission here\nirony: Undefined\nOffensive: Undefined\nSentiment: Creative Commons Attribution 3.0 Unported License\nStance: Undefined\nCitation Information\n@inproceedings{barbieri2020tweeteval,\ntitle={{TweetEval:Unified Benchmark and Comparative Evaluation for Tweet Classification}},\nauthor={Barbieri, Francesco and Camacho-Collados, Jose and Espinosa-Anke, Luis and Neves, Leonardo},\nbooktitle={Proceedings of Findings of EMNLP},\nyear={2020}\n}\n\nIf you use any of the TweetEval datasets, please cite their original publications:\n\nEmotion Recognition:\n@inproceedings{mohammad2018semeval,\n  title={Semeval-2018 task 1: Affect in tweets},\n  author={Mohammad, Saif and Bravo-Marquez, Felipe and Salameh, Mohammad and Kiritchenko, Svetlana},\n  booktitle={Proceedings of the 12th international workshop on semantic evaluation},\n  pages={1--17},\n  year={2018}\n}\n\nEmoji Prediction:\n@inproceedings{barbieri2018semeval,\n  title={Semeval 2018 task 2: Multilingual emoji prediction},\n  author={Barbieri, Francesco and Camacho-Collados, Jose and Ronzano, Francesco and Espinosa-Anke, Luis and\n    Ballesteros, Miguel and Basile, Valerio and Patti, Viviana and Saggion, Horacio},\n  booktitle={Proceedings of The 12th International Workshop on Semantic Evaluation},\n  pages={24--33},\n  year={2018}\n}\n\nIrony Detection:\n@inproceedings{van2018semeval,\n  title={Semeval-2018 task 3: Irony detection in english tweets},\n  author={Van Hee, Cynthia and Lefever, Els and Hoste, V{\\'e}ronique},\n  booktitle={Proceedings of The 12th International Workshop on Semantic Evaluation},\n  pages={39--50},\n  year={2018}\n}\n\nHate Speech Detection:\n@inproceedings{basile-etal-2019-semeval,\n    title = \"{S}em{E}val-2019 Task 5: Multilingual Detection of Hate Speech Against Immigrants and Women in {T}witter\",\n    author = \"Basile, Valerio  and Bosco, Cristina  and Fersini, Elisabetta  and Nozza, Debora and Patti, Viviana and\n      Rangel Pardo, Francisco Manuel  and Rosso, Paolo  and Sanguinetti, Manuela\",\n    booktitle = \"Proceedings of the 13th International Workshop on Semantic Evaluation\",\n    year = \"2019\",\n    address = \"Minneapolis, Minnesota, USA\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://www.aclweb.org/anthology/S19-2007\",\n    doi = \"10.18653/v1/S19-2007\",\n    pages = \"54--63\"\n}\n\nOffensive Language Identification:\n@inproceedings{zampieri2019semeval,\n  title={SemEval-2019 Task 6: Identifying and Categorizing Offensive Language in Social Media (OffensEval)},\n  author={Zampieri, Marcos and Malmasi, Shervin and Nakov, Preslav and Rosenthal, Sara and Farra, Noura and Kumar, Ritesh},\n  booktitle={Proceedings of the 13th International Workshop on Semantic Evaluation},\n  pages={75--86},\n  year={2019}\n}\n\nSentiment Analysis:\n@inproceedings{rosenthal2017semeval,\n  title={SemEval-2017 task 4: Sentiment analysis in Twitter},\n  author={Rosenthal, Sara and Farra, Noura and Nakov, Preslav},\n  booktitle={Proceedings of the 11th international workshop on semantic evaluation (SemEval-2017)},\n  pages={502--518},\n  year={2017}\n}\n\nStance Detection:\n@inproceedings{mohammad2016semeval,\n  title={Semeval-2016 task 6: Detecting stance in tweets},\n  author={Mohammad, Saif and Kiritchenko, Svetlana and Sobhani, Parinaz and Zhu, Xiaodan and Cherry, Colin},\n  booktitle={Proceedings of the 10th International Workshop on Semantic Evaluation (SemEval-2016)},\n  pages={31--41},\n  year={2016}\n}\n\nContributions\nThanks to @gchhablani and @abhishekkrthakur for adding this dataset.",
+    "yelp_polarity.txt": "Dataset Summary\nLarge Yelp Review Dataset. This is a dataset for binary sentiment classification. We provide a set of 560,000 highly polar yelp reviews for training, and 38,000 for testing. ORIGIN The Yelp reviews dataset consists of reviews from Yelp. It is extracted from the Yelp Dataset Challenge 2015 data. For more information, please refer to http://www.yelp.com/dataset_challenge\n\nThe Yelp reviews polarity dataset is constructed by Xiang Zhang (xiang.zhang@nyu.edu) from the above dataset. It is first used as a text classification benchmark in the following paper: Xiang Zhang, Junbo Zhao, Yann LeCun. Character-level Convolutional Networks for Text Classification. Advances in Neural Information Processing Systems 28 (NIPS 2015).\n\nDESCRIPTION\n\nThe Yelp reviews polarity dataset is constructed by considering stars 1 and 2 negative, and 3 and 4 positive. For each polarity 280,000 training samples and 19,000 testing samples are take randomly. In total there are 560,000 trainig samples and 38,000 testing samples. Negative polarity is class 1, and positive class 2.\n\nThe files train.csv and test.csv contain all the training samples as comma-sparated values. There are 2 columns in them, corresponding to class index (1 and 2) and review text. The review texts are escaped using double quotes (\"), and any internal double quote is escaped by 2 double quotes (\"\"). New lines are escaped by a backslash followed with an \"n\" character, that is \" \".\n\nSupported Tasks and Leaderboards\nMore Information Needed\n\nLanguages\nMore Information Needed\n\nDataset Structure\nData Instances\nplain_text\nSize of downloaded dataset files: 166.38 MB\nSize of the generated dataset: 441.74 MB\nTotal amount of disk used: 608.12 MB\nAn example of 'train' looks as follows.\n\nThis example was too long and was cropped:\n\n{\n    \"label\": 0,\n    \"text\": \"\\\"Unfortunately, the frustration of being Dr. Goldberg's patient is a repeat of the experience I've had with so many other doctor...\"\n}\n\nData Fields\nThe data fields are the same among all splits.\n\nplain_text\ntext: a string feature.\nlabel: a classification label, with possible values including 1 (0), 2 (1).\nData Splits\nname\ttrain\ttest\nplain_text\t560000\t38000\nDataset Creation\nCuration Rationale\nMore Information Needed\n\nSource Data\nInitial Data Collection and Normalization\nMore Information Needed\n\nWho are the source language producers?\nMore Information Needed\n\nAnnotations\nAnnotation process\nMore Information Needed\n\nWho are the annotators?\nMore Information Needed\n\nPersonal and Sensitive Information\nMore Information Needed\n\nConsiderations for Using the Data\nSocial Impact of Dataset\nMore Information Needed\n\nDiscussion of Biases\nMore Information Needed\n\nOther Known Limitations\nMore Information Needed\n\nAdditional Information\nDataset Curators\nMore Information Needed\n\nLicensing Information\nMore Information Needed\n\nCitation Information\n@article{zhangCharacterlevelConvolutionalNetworks2015,\n  archivePrefix = {arXiv},\n  eprinttype = {arxiv},\n  eprint = {1509.01626},\n  primaryClass = {cs},\n  title = {Character-Level {{Convolutional Networks}} for {{Text Classification}}},\n  abstract = {This article offers an empirical exploration on the use of character-level convolutional networks (ConvNets) for text classification. We constructed several large-scale datasets to show that character-level convolutional networks could achieve state-of-the-art or competitive results. Comparisons are offered against traditional models such as bag of words, n-grams and their TFIDF variants, and deep learning models such as word-based ConvNets and recurrent neural networks.},\n  journal = {arXiv:1509.01626 [cs]},\n  author = {Zhang, Xiang and Zhao, Junbo and LeCun, Yann},\n  month = sep,\n  year = {2015},\n}\n\nContributions\nThanks to @patrickvonplaten, @lewtun, @mariamabarham, @thomwolf, @julien-c for adding this dataset."
+  },
+  "order_seed": 42,
+  "jobs": [
+    [
+      "poem_sentiment.txt",
+      "B",
+      2
+    ],
+    [
+      "tweet_eval.txt",
+      "B",
+      1
+    ],
+    [
+      "poem_sentiment.txt",
+      "B",
+      1
+    ],
+    [
+      "poem_sentiment.txt",
+      "A",
+      2
+    ],
+    [
+      "yelp_polarity.txt",
+      "A",
+      2
+    ],
+    [
+      "tweet_eval.txt",
+      "A",
+      2
+    ],
+    [
+      "yelp_polarity.txt",
+      "A",
+      1
+    ],
+    [
+      "tweet_eval.txt",
+      "A",
+      1
+    ],
+    [
+      "imdb.txt",
+      "B",
+      1
+    ],
+    [
+      "imdb.txt",
+      "A",
+      2
+    ],
+    [
+      "yelp_polarity.txt",
+      "B",
+      1
+    ],
+    [
+      "yelp_polarity.txt",
+      "B",
+      2
+    ],
+    [
+      "poem_sentiment.txt",
+      "A",
+      1
+    ],
+    [
+      "tweet_eval.txt",
+      "B",
+      2
+    ],
+    [
+      "imdb.txt",
+      "A",
+      1
+    ],
+    [
+      "imdb.txt",
+      "B",
+      2
+    ]
+  ],
+  "questions": [
+    "What is the source of the data?",
+    "When was the data collected?",
+    "What do the labels mean?",
+    "How were the labels assigned?",
+    "What is one limitation explicitly stated in the card?"
+  ],
+  "wording": "rephrased"
+}

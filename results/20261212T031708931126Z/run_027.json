@@ -1,0 +1,38 @@
+{
+  "card": "airline.txt",
+  "condition": "B",
+  "repeat": 2,
+  "request": {
+    "model": "qwen2.5:7b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Use only the dataset card below to answer the five questions.\nIf the card does not state the answer, write \"Not stated.\"\n\nFor each answer other than \"Not stated,\" quote the supporting text from the card.\n\n1. What is the source of the data?\n2. When was the data collected?\n3. What do the labels mean?\n4. How were the labels assigned?\n5. What is one limitation explicitly stated in the card?\n\nDataset card:\n### Dataset Summary\n\n*This data originally came from [Crowdflower's Data for Everyone library](http://www.crowdflower.com/data-for-everyone).*\n\nAs the original source says,\n\n> A sentiment analysis job about the problems of each major U.S. airline. Twitter data was scraped from February of 2015 and contributors were asked to first classify positive, negative, and neutral tweets, followed by categorizing negative reasons (such as \"late flight\" or \"rude service\").\n\nThe data we're providing on Kaggle is a slightly reformatted version of the original source. It includes both a CSV file and SQLite database. The code that does these transformations is [available on GitHub](https://github.com/benhamner/crowdflower-airline-twitter-sentiment)\n\nFor example, it contains whether the sentiment of the tweets in this set was positive, neutral, or negative for six US airlines:\n\n[![airline sentiment graph](https://www.kaggle.io/svf/136065/a6e055ee6d877d2f7784dc42a15ecc43/airlineSentimentPlot.png)](https://www.kaggle.com/benhamner/d/crowdflower/twitter-airline-sentiment/exploring-airline-twitter-sentiment-data)\n\n### Supported Tasks and Leaderboards\n\nMore Information Needed\n\n### Languages\n\nMore Information Needed\n\n## Dataset Structure\n\n### Data Instances\n\nMore Information Needed\n\n### Data Fields\n\nMore Information Needed\n\n### Data Splits\n\nMore Information Needed\n\n## Dataset Creation\n\n### Curation Rationale\n\nMore Information Needed\n\n### Source Data\n\n#### Initial Data Collection and Normalization\n\nMore Information Needed\n\n#### Who are the source language producers?\n\nMore Information Needed\n\n### Annotations\n\n#### Annotation process\n\nMore Information Needed\n\n#### Who are the annotators?\n\nMore Information Needed\n\n### Personal and Sensitive Information\n\nMore Information Needed\n\n## Considerations for Using the Data\n\n### Social Impact of Dataset\n\nMore Information Needed\n\n### Discussion of Biases\n\nMore Information Needed\n\n### Other Known Limitations\n\nMore Information Needed\n\n## Additional Information\n\n### Dataset Curators\n\nThis dataset was shared by [@crowdflower](https://kaggle.com/crowdflower)\n\n### Licensing Information\n\nThe license for this dataset is cc-by-nc-sa-4.0\n\n### Citation Information\n\n```bibtex\nMore Information Needed\n```\n\n### Contributions\n\nMore Information Needed\n"
+      }
+    ],
+    "stream": false,
+    "options": {
+      "num_ctx": 8192,
+      "temperature": 0.2,
+      "seed": 1002,
+      "num_predict": 1024
+    }
+  },
+  "response": {
+    "model": "qwen2.5:7b",
+    "created_at": "2026-12-12T03:18:36.9910552Z",
+    "message": {
+      "role": "assistant",
+      "content": "1. **What is the source of the data?**\n   - Not stated.\n\n2. **When was the data collected?**\n   - Not stated.\n\n3. **What do the labels mean?**\n   - Not stated.\n\n4. **How were the labels assigned?**\n   - Not stated.\n\n5. **What is one limitation explicitly stated in the card?**\n   - Not stated."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1625653500,
+    "load_duration": 10595900,
+    "prompt_eval_count": 636,
+    "prompt_eval_cached_count": 635,
+    "prompt_eval_duration": 19616000,
+    "eval_count": 82,
+    "eval_duration": 1562508000
+  }
+}

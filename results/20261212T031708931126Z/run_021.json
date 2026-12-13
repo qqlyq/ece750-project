@@ -1,0 +1,38 @@
+{
+  "card": "canadian_news.txt",
+  "condition": "A",
+  "repeat": 1,
+  "request": {
+    "model": "qwen2.5:7b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Use only the dataset card below to answer the five questions.\nIf the card does not state the answer, write \"Not stated.\"\n\n1. What is the source of the data?\n2. When was the data collected?\n3. What do the labels mean?\n4. How were the labels assigned?\n5. What is one limitation explicitly stated in the card?\n\nDataset card:\n# Dataset Card for \"financial_news_sentiment\"\n\nManually validated sentiment for ~2000 Canadian news articles.\n\nThe dataset also include a column topic which contains one of the following value:\n* acquisition\n* other\n* quaterly financial release\n* appointment to new position\n* dividend\n* corporate update\n* drillings results\n* conference\n* share repurchase program\n* grant of stocks\n\nThis was generated automatically using a zero-shot classification model and **was not** reviewed manually.\n"
+      }
+    ],
+    "stream": false,
+    "options": {
+      "num_ctx": 8192,
+      "temperature": 0.2,
+      "seed": 1001,
+      "num_predict": 1024
+    }
+  },
+  "response": {
+    "model": "qwen2.5:7b",
+    "created_at": "2026-12-12T03:18:23.2755746Z",
+    "message": {
+      "role": "assistant",
+      "content": "1. What is the source of the data?\n   - Not stated.\n\n2. When was the data collected?\n   - Not stated.\n\n3. What do the labels mean?\n   - The labels refer to the topics of the Canadian news articles included in the dataset. The possible values are: acquisition, other, quarterly financial release, appointment to new position, dividend, corporate update, drillings results, conference, share repurchase program, and grant of stocks.\n\n4. How were the labels assigned?\n   - The labels were assigned automatically using a zero-shot classification model and were not reviewed manually.\n\n5. What is one limitation explicitly stated in the card?\n   - The limitation explicitly stated is that the labels were generated automatically using a zero-shot classification model and were **not** reviewed manually."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 3158323700,
+    "load_duration": 11629900,
+    "prompt_eval_count": 206,
+    "prompt_eval_cached_count": 99,
+    "prompt_eval_duration": 48829000,
+    "eval_count": 160,
+    "eval_duration": 3058423000
+  }
+}

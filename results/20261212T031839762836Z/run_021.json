@@ -1,0 +1,38 @@
+{
+  "card": "canadian_news.txt",
+  "condition": "A",
+  "repeat": 1,
+  "request": {
+    "model": "qwen2.5:7b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the five questions using only information in the dataset card below.\nWrite \"Not stated.\" when the card does not provide an answer.\n\n1. What is the source of the data?\n2. When was the data collected?\n3. What do the labels mean?\n4. How were the labels assigned?\n5. What is one limitation explicitly stated in the card?\n\nDataset card:\n# Dataset Card for \"financial_news_sentiment\"\n\nManually validated sentiment for ~2000 Canadian news articles.\n\nThe dataset also include a column topic which contains one of the following value:\n* acquisition\n* other\n* quaterly financial release\n* appointment to new position\n* dividend\n* corporate update\n* drillings results\n* conference\n* share repurchase program\n* grant of stocks\n\nThis was generated automatically using a zero-shot classification model and **was not** reviewed manually.\n"
+      }
+    ],
+    "stream": false,
+    "options": {
+      "num_ctx": 8192,
+      "temperature": 0.2,
+      "seed": 1001,
+      "num_predict": 1024
+    }
+  },
+  "response": {
+    "model": "qwen2.5:7b",
+    "created_at": "2026-12-12T03:19:50.5279894Z",
+    "message": {
+      "role": "assistant",
+      "content": "1. The source of the data is not stated.\n2. The data was collected manually for ~2000 Canadian news articles.\n3. The labels mean sentiment for the articles, but the specific sentiment categories are not provided.\n4. The labels were assigned automatically using a zero-shot classification model and were not reviewed manually.\n5. One limitation explicitly stated in the card is that the labels were generated automatically using a zero-shot classification model and were **not** reviewed manually."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 2006235600,
+    "load_duration": 13801200,
+    "prompt_eval_count": 207,
+    "prompt_eval_cached_count": 100,
+    "prompt_eval_duration": 50070000,
+    "eval_count": 97,
+    "eval_duration": 1918484000
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "card": "sst-2.txt",
+  "condition": "A",
+  "repeat": 1,
+  "request": {
+    "model": "qwen2.5:7b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Use only the dataset card below to answer the five questions.\nIf the card does not state the answer, write \"Not stated.\"\n\n1. What is the source of the data?\n2. When was the data collected?\n3. What do the labels mean?\n4. How were the labels assigned?\n5. What is one limitation explicitly stated in the card?\n\nDataset card:\nDataset Summary\nThe Stanford Sentiment Treebank is a corpus with fully labeled parse trees that allows for a complete analysis of the compositional effects of sentiment in language. The corpus is based on the dataset introduced by Pang and Lee (2005) and consists of 11,855 single sentences extracted from movie reviews. It was parsed with the Stanford parser and includes a total of 215,154 unique phrases from those parse trees, each annotated by 3 human judges.\n\nBinary classification experiments on full sentences (negative or somewhat negative vs somewhat positive or positive with neutral sentences discarded) refer to the dataset as SST-2 or SST binary.\n\nSupported Tasks and Leaderboards\nsentiment-classification\nLanguages\nThe text in the dataset is in English (en).\n\nDataset Structure\nData Instances\n{'idx': 0,\n 'sentence': 'hide new secretions from the parental units ',\n 'label': 0}\n\nData Fields\nidx: Monotonically increasing index ID.\nsentence: Complete sentence expressing an opinion about a film.\nlabel: Sentiment of the opinion, either \"negative\" (0) or positive (1). The test set labels are hidden (-1).\nData Splits\ntrain\tvalidation\ttest\nNumber of examples\t67349\t872\t1821\nDataset Creation\nCuration Rationale\n[More Information Needed]\n\nSource Data\nInitial Data Collection and Normalization\n[More Information Needed]\n\nWho are the source language producers?\nRotten Tomatoes reviewers.\n\nAnnotations\nAnnotation process\n[More Information Needed]\n\nWho are the annotators?\n[More Information Needed]\n\nPersonal and Sensitive Information\n[More Information Needed]\n\nConsiderations for Using the Data\nSocial Impact of Dataset\n[More Information Needed]\n\nDiscussion of Biases\n[More Information Needed]\n\nOther Known Limitations\n[More Information Needed]\n\nAdditional Information\nDataset Curators\n[More Information Needed]\n\nLicensing Information\nUnknown.\n\nCitation Information\n@inproceedings{socher-etal-2013-recursive,\n    title = \"Recursive Deep Models for Semantic Compositionality Over a Sentiment Treebank\",\n    author = \"Socher, Richard  and\n      Perelygin, Alex  and\n      Wu, Jean  and\n      Chuang, Jason  and\n      Manning, Christopher D.  and\n      Ng, Andrew  and\n      Potts, Christopher\",\n    booktitle = \"Proceedings of the 2013 Conference on Empirical Methods in Natural Language Processing\",\n    month = oct,\n    year = \"2013\",\n    address = \"Seattle, Washington, USA\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://www.aclweb.org/anthology/D13-1170\",\n    pages = \"1631--1642\",\n}\n\nContributions\nThanks to @albertvillanova for adding this dataset."
+      }
+    ],
+    "stream": false,
+    "options": {
+      "num_ctx": 8192,
+      "temperature": 0.2,
+      "seed": 1001,
+      "num_predict": 1024
+    }
+  },
+  "response": {
+    "model": "qwen2.5:7b",
+    "created_at": "2026-12-04T19:27:49.3011732Z",
+    "message": {
+      "role": "assistant",
+      "content": "1. What is the source of the data?\n   - Rotten Tomatoes reviewers.\n\n2. When was the data collected?\n   - Not stated.\n\n3. What do the labels mean?\n   - label: Sentiment of the opinion, either \"negative\" (0) or positive (1).\n\n4. How were the labels assigned?\n   - Each sentence was annotated by 3 human judges.\n\n5. What is one limitation explicitly stated in the card?\n   - Other Known Limitations: [More Information Needed]"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 2112323700,
+    "load_duration": 6244600,
+    "prompt_eval_count": 712,
+    "prompt_eval_cached_count": 711,
+    "prompt_eval_duration": 20991000,
+    "eval_count": 106,
+    "eval_duration": 2027530000
+  }
+}

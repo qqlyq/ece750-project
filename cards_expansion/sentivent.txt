@@ -1,0 +1,57 @@
+## What SENTiVENT Provides
+
+SENTiVENT is intended for reproducible evaluation of information extraction and implicit sentiment in financial news.
+
+- Expert annotations for economic events, event arguments, sentiment expressions, sentiment targets, and event-implied sentiment.
+- A joint document-level target that links what happened, who or what it involved, and whether the news implies positive or negative sentiment.
+- Stable train/dev/test splits matching the SENTiVENT papers for benchmark comparison.
+- Ready-to-load document, sentence, token-label, ABSA, TextEE, UIE, OneIE, OmniEvent, DyGIE++, and LLM-evaluation views.
+
+Implicit sentiment captures cases where factual business-news content changes a reader-investor's attitude toward a company, asset, person, product, or event because readers know what is desirable or undesirable in financial markets, even without words like `great` or `bad`.
+Implicit sentiment in financial news is challenging because articles are written objectively and the evidence is lexically diverse and requires common-sense world knowledge to resolve.
+
+## Uses
+
+SENTiVENT is intended for researchers and ML practitioners evaluating financial NLP systems, information extraction models, sentiment models, and LLM agents on human-annotated financial news. The corpus covers English company-specific business-news articles about 30 S&P 500 companies from June 2016-May 2017, so results may not transfer directly to other languages, later market periods, informal text, non-US companies, or financial-advice settings.
+
+The anonymized raw WebAnno/UIMA XMI source export is included under `raw_webanno_export/` for users who need the original annotation files. It is a source artifact, not a recommended modeling or evaluation config.
+
+## Corpus And Annotations
+
+SENTiVENT contains company-specific English financial news about 30 S&P 500 companies from June 2016-May 2017. Articles were selected from diverse online business-news sources for sector balance, temporal spread, topical diversity, source quality, and suitability for detailed linguistic annotation; duplicate, low-relevance, templated, and non-company-specific items were removed.
+
+The annotations cover ACE/ERE-style economic events and implicit economic sentiment in one joint layer: event triggers, event types/subtypes, participants, fillers, event coreference, event attributes, sentiment expressions, entity/aspect/event targets, polarity, and event-implied sentiment.
+
+The holdout test set is a gold-standard expert-adjudicated reference set from a three-annotator agreement study. Reported agreement is almost-perfect for event main type (Fleiss kappa=0.877, Krippendorff alpha=0.874), substantial for event full type/subtype (kappa=0.813, alpha=0.809), and substantial for directly annotated sentiment polarity (kappa=0.778, alpha=0.782).
+
+| Item | Total | Train/Dev | Test |
+| --- | ---: | --- | ---: |
+| documents | 288 | 228 train / 30 dev | 30 |
+| sentences | 6,883 | 5,475 train / 681 dev | 727 |
+| tokens | 170,398 | 135,317 train / 17,955 dev | 17,126 |
+| event mentions | 6,245 | 4,636 train / 625 dev | 984 |
+| event arguments | 13,780 | 10,135 train / 1,346 dev | 2,299 |
+| participant arguments | 10,581 | 7,751 train / 1,048 dev | 1,782 |
+| filler arguments | 3,199 | 2,384 train / 298 dev | 517 |
+| event coreference links | 1,364 | 1,021 train / 125 dev | 218 |
+| event type labels | 18 | - | - |
+| event subtype labels | 42 | - | - |
+| sentiment expressions | 3,669 | 2,954 train / 387 dev | 328 |
+| sentiment-target tuples | 4,429 | 3,531 train / 483 dev | 415 |
+| event-sentiment links | 102 | 71 train / 11 dev | 20 |
+
+## Citation and License
+
+If you use SENTiVENT, please cite the dataset itself:
+
+```bibtex
+@dataset{jacobs2020sentivent,
+  title={SENTiVENT Bench: Economic Events and Implicit Sentiment in Financial News},
+  author={Jacobs, Gilles},
+  publisher={OSF},
+  year={2020},
+  version={1.1},
+  doi={10.17605/OSF.IO/8JEC2},
+  url={https://doi.org/10.17605/OSF.IO/8JEC2}
+}
+```

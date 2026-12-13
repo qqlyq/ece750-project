@@ -1,0 +1,26 @@
+# Local editor settings and build files
+.idea/
+.vscode/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.DS_Store
+Thumbs.db
+/tmp/
+*.log
+*.blg
+*.aux
+*.synctex.gz
+
+# Course submission includes personal details and local archives
+/final_submission/
+*.zip
+
+# Keep new runs separate from the study records
+/reruns/
+/expansion-check.csv
+
+# Superseded by the two combined tables in answers/
+/cards_expansion/omission-audit.csv
+/answerability_audit.csv

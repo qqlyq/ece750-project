@@ -1,0 +1,38 @@
+{
+  "card": "canadian_news.txt",
+  "condition": "B",
+  "repeat": 1,
+  "request": {
+    "model": "qwen2.5:7b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the five questions using only information in the dataset card below.\nWrite \"Not stated.\" when the card does not provide an answer.\n\nInclude a quotation from the card that supports each answer you give, except when you write \"Not stated.\"\n\n1. What is the source of the data?\n2. When was the data collected?\n3. What do the labels mean?\n4. How were the labels assigned?\n5. What is one limitation explicitly stated in the card?\n\nDataset card:\n# Dataset Card for \"financial_news_sentiment\"\n\nManually validated sentiment for ~2000 Canadian news articles.\n\nThe dataset also include a column topic which contains one of the following value:\n* acquisition\n* other\n* quaterly financial release\n* appointment to new position\n* dividend\n* corporate update\n* drillings results\n* conference\n* share repurchase program\n* grant of stocks\n\nThis was generated automatically using a zero-shot classification model and **was not** reviewed manually.\n"
+      }
+    ],
+    "stream": false,
+    "options": {
+      "num_ctx": 8192,
+      "temperature": 0.2,
+      "seed": 1001,
+      "num_predict": 1024
+    }
+  },
+  "response": {
+    "model": "qwen2.5:7b",
+    "created_at": "2026-12-12T03:19:06.5328586Z",
+    "message": {
+      "role": "assistant",
+      "content": "1. What is the source of the data?\nNot stated.\n\n2. When was the data collected?\nNot stated.\n\n3. What do the labels mean?\nThe labels refer to the topics of the Canadian news articles included in the dataset. For example, \"acquisition\" indicates articles related to business acquisitions, \"quarterly financial release\" refers to articles about financial reports, and so on.\n\n4. How were the labels assigned?\nThe labels were assigned automatically using a zero-shot classification model and **were not** reviewed manually.\n\n5. What is one limitation explicitly stated in the card?\nNot stated."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 2492004200,
+    "load_duration": 16604600,
+    "prompt_eval_count": 228,
+    "prompt_eval_cached_count": 51,
+    "prompt_eval_duration": 78428000,
+    "eval_count": 122,
+    "eval_duration": 2380908000
+  }
+}

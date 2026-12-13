@@ -1,0 +1,38 @@
+{
+  "card": "yelp_polarity.txt",
+  "condition": "A",
+  "repeat": 1,
+  "request": {
+    "model": "qwen2.5:7b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the five questions using only information in the dataset card below.\nWrite \"Not stated.\" when the card does not provide an answer.\n\n1. What is the source of the data?\n2. When was the data collected?\n3. What do the labels mean?\n4. How were the labels assigned?\n5. What is one limitation explicitly stated in the card?\n\nDataset card:\nDataset Summary\nLarge Yelp Review Dataset. This is a dataset for binary sentiment classification. We provide a set of 560,000 highly polar yelp reviews for training, and 38,000 for testing. ORIGIN The Yelp reviews dataset consists of reviews from Yelp. It is extracted from the Yelp Dataset Challenge 2015 data. For more information, please refer to http://www.yelp.com/dataset_challenge\n\nThe Yelp reviews polarity dataset is constructed by Xiang Zhang (xiang.zhang@nyu.edu) from the above dataset. It is first used as a text classification benchmark in the following paper: Xiang Zhang, Junbo Zhao, Yann LeCun. Character-level Convolutional Networks for Text Classification. Advances in Neural Information Processing Systems 28 (NIPS 2015).\n\nDESCRIPTION\n\nThe Yelp reviews polarity dataset is constructed by considering stars 1 and 2 negative, and 3 and 4 positive. For each polarity 280,000 training samples and 19,000 testing samples are take randomly. In total there are 560,000 trainig samples and 38,000 testing samples. Negative polarity is class 1, and positive class 2.\n\nThe files train.csv and test.csv contain all the training samples as comma-sparated values. There are 2 columns in them, corresponding to class index (1 and 2) and review text. The review texts are escaped using double quotes (\"), and any internal double quote is escaped by 2 double quotes (\"\"). New lines are escaped by a backslash followed with an \"n\" character, that is \" \".\n\nSupported Tasks and Leaderboards\nMore Information Needed\n\nLanguages\nMore Information Needed\n\nDataset Structure\nData Instances\nplain_text\nSize of downloaded dataset files: 166.38 MB\nSize of the generated dataset: 441.74 MB\nTotal amount of disk used: 608.12 MB\nAn example of 'train' looks as follows.\n\nThis example was too long and was cropped:\n\n{\n    \"label\": 0,\n    \"text\": \"\\\"Unfortunately, the frustration of being Dr. Goldberg's patient is a repeat of the experience I've had with so many other doctor...\"\n}\n\nData Fields\nThe data fields are the same among all splits.\n\nplain_text\ntext: a string feature.\nlabel: a classification label, with possible values including 1 (0), 2 (1).\nData Splits\nname\ttrain\ttest\nplain_text\t560000\t38000\nDataset Creation\nCuration Rationale\nMore Information Needed\n\nSource Data\nInitial Data Collection and Normalization\nMore Information Needed\n\nWho are the source language producers?\nMore Information Needed\n\nAnnotations\nAnnotation process\nMore Information Needed\n\nWho are the annotators?\nMore Information Needed\n\nPersonal and Sensitive Information\nMore Information Needed\n\nConsiderations for Using the Data\nSocial Impact of Dataset\nMore Information Needed\n\nDiscussion of Biases\nMore Information Needed\n\nOther Known Limitations\nMore Information Needed\n\nAdditional Information\nDataset Curators\nMore Information Needed\n\nLicensing Information\nMore Information Needed\n\nCitation Information\n@article{zhangCharacterlevelConvolutionalNetworks2015,\n  archivePrefix = {arXiv},\n  eprinttype = {arxiv},\n  eprint = {1509.01626},\n  primaryClass = {cs},\n  title = {Character-Level {{Convolutional Networks}} for {{Text Classification}}},\n  abstract = {This article offers an empirical exploration on the use of character-level convolutional networks (ConvNets) for text classification. We constructed several large-scale datasets to show that character-level convolutional networks could achieve state-of-the-art or competitive results. Comparisons are offered against traditional models such as bag of words, n-grams and their TFIDF variants, and deep learning models such as word-based ConvNets and recurrent neural networks.},\n  journal = {arXiv:1509.01626 [cs]},\n  author = {Zhang, Xiang and Zhao, Junbo and LeCun, Yann},\n  month = sep,\n  year = {2015},\n}\n\nContributions\nThanks to @patrickvonplaten, @lewtun, @mariamabarham, @thomwolf, @julien-c for adding this dataset."
+      }
+    ],
+    "stream": false,
+    "options": {
+      "num_ctx": 8192,
+      "temperature": 0.2,
+      "seed": 1001,
+      "num_predict": 1024
+    }
+  },
+  "response": {
+    "model": "qwen2.5:7b",
+    "created_at": "2026-12-05T00:32:20.8089851Z",
+    "message": {
+      "role": "assistant",
+      "content": "1. What is the source of the data?\nThe data is sourced from Yelp reviews.\n\n2. When was the data collected?\nNot stated.\n\n3. What do the labels mean?\nNegative polarity is class 1, and positive class 2.\n\n4. How were the labels assigned?\nNot stated.\n\n5. What is one limitation explicitly stated in the card?\nNot stated."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1572695700,
+    "load_duration": 7399800,
+    "prompt_eval_count": 1040,
+    "prompt_eval_cached_count": 1039,
+    "prompt_eval_duration": 21117000,
+    "eval_count": 77,
+    "eval_duration": 1472262000
+  }
+}

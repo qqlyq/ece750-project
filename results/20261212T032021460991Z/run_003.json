@@ -1,0 +1,38 @@
+{
+  "card": "besstie.txt",
+  "condition": "B",
+  "repeat": 2,
+  "request": {
+    "model": "qwen2.5:7b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Use only the dataset card below to answer the five questions.\nIf the card does not state the answer, write \"Not stated.\"\n\nFor each answer other than \"Not stated,\" quote the supporting text from the card.\n\n1. What is the source of the data?\n2. When was the data collected?\n3. What do the labels mean?\n4. How were the labels assigned?\n5. What is one limitation explicitly stated in the card?\n\nDataset card:\nThis dataset is a curated split of the BESSTIE dataset (arXiv:2412.04726).\n\n## Summary\nThis dataset contains English user-generated text annotated for:\n\n- **Sentiment** (binary: 0 = negative, 1 = positive)\n- **Sarcasm** (binary: 0 = non-sarcastic, 1 = sarcastic)\n\nThe data originates from:\n\n- **Google** (locale-based reviews)\n- **Reddit** (subreddit posts and comments)\n\nTexts are categorised into three English varieties:\n\n- **en-AU** — Australian English  \n- **en-IN** — Indian English  \n- **en-UK** — British English\n\n### Data Fields\nEach row contains:\n- `text` (string): the raw text\n- `variety` (string): one of `en-AU`, `en-IN`, `en-UK`\n- `source` (string): e.g. `Google` or `Reddit`\n- `Sentiment` (int/float): 0 or 1\n- `Sarcasm` (int/float): 0 or 1 \n \n### Split sizes\n**Format:** Train / Validation / Test  \nSplit ratio: 60% / 5% / 35%\n\n| Locale | Sentiment:0 | Sentiment: 1 | Sarcasm: 0 | Sarcasm: 1 | Total |\n|:--:|:--:|:--:|:--:|:--:|:--:|\n| en-AU | 633 / 50 / 347 | 512 / 45 / 320 | 808 / 67 / 471 | 337 / 28 / 196 | 1145 / 95 / 667 |\n| en-IN | 689 / 64 / 430 | 710 / 53 / 386 | 1304 / 109 / 760 | 95 / 8 / 56 | 1399 / 117 / 816 |\n| en-UK | 585 / 46 / 340 | 618 / 55 / 360 | 1111 / 93 / 647 | 92 / 8 / 53 | 1203 / 101 / 700 |\n| **Total (by split)** | **1907 / 160 / 1117** | **1840 / 153 / 1066** | **3223 / 269 / 1878** | **524 / 44 / 305** | **3747 / 313 / 2183** |\n| **Grand Total** | **3184** | **3059** | **5370** | **873** | **6243** |\n\n\n## Citation\nPlease cite the original BESSTIE paper (arXiv:2412.04726) if using this dataset.\n"
+      }
+    ],
+    "stream": false,
+    "options": {
+      "num_ctx": 8192,
+      "temperature": 0.2,
+      "seed": 1002,
+      "num_predict": 1024
+    }
+  },
+  "response": {
+    "model": "qwen2.5:7b",
+    "created_at": "2026-12-12T03:20:29.6025012Z",
+    "message": {
+      "role": "assistant",
+      "content": "1. What is the source of the data?\n   - The data originates from: **Google (locale-based reviews) and Reddit (subreddit posts and comments)**. \n\n2. When was the data collected?\n   - Not stated.\n\n3. What do the labels mean?\n   - **Sentiment** (binary: 0 = negative, 1 = positive)\n   - **Sarcasm** (binary: 0 = non-sarcastic, 1 = sarcastic)\n\n4. How were the labels assigned?\n   - Not stated.\n\n5. What is one limitation explicitly stated in the card?\n   - Not stated."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 2616646900,
+    "load_duration": 13401200,
+    "prompt_eval_count": 841,
+    "prompt_eval_cached_count": 840,
+    "prompt_eval_duration": 20218000,
+    "eval_count": 131,
+    "eval_duration": 2570943000
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "card": "climate.txt",
+  "condition": "A",
+  "repeat": 2,
+  "request": {
+    "model": "qwen2.5:7b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the five questions using only information in the dataset card below.\nWrite \"Not stated.\" when the card does not provide an answer.\n\n1. What is the source of the data?\n2. When was the data collected?\n3. What do the labels mean?\n4. How were the labels assigned?\n5. What is one limitation explicitly stated in the card?\n\nDataset card:\n### Dataset Summary\n\nWe introduce an expert-annotated dataset for classifying climate-related sentiment of climate-related paragraphs in corporate disclosures.\n\n### Supported Tasks and Leaderboards\n\nThe dataset supports a ternary sentiment classification task of whether a given climate-related paragraph has sentiment opportunity, neutral, or risk.\n\n### Languages\n\nThe text in the dataset is in English.\n\n## Dataset Structure\n\n### Data Instances\n\n```\n{\n  'text': '− Scope 3: Optional scope that includes indirect emissions associated with the goods and services supply chain produced outside the organization. Included are emissions from the transport of products from our logistics centres to stores (downstream) performed by external logistics operators (air, land and sea transport) as well as the emissions associated with electricity consumption in franchise stores.',\n  'label': 1\n}\n```\n\n### Data Fields\n\n- text: a climate-related paragraph extracted from corporate annual reports and sustainability reports\n- label: the label (0 -> risk, 1 -> neutral, 2 -> opportunity)\n\n### Data Splits\n\nThe dataset is split into:\n- train: 1,000\n- test: 320\n\n## Dataset Creation\n\n### Curation Rationale\n\nMore Information Needed\n\n### Source Data\n\n#### Initial Data Collection and Normalization\n\nOur dataset contains climate-related paragraphs extracted from financial disclosures by firms. We collect text from corporate annual reports and sustainability reports.\n\nFor more information regarding our sample selection, please refer to the Appendix of our paper (see [citation](#citation-information)).\n\n#### Who are the source language producers?\n\nMainly large listed companies.\n\n### Annotations\n\n#### Annotation process\n\nFor more information on our annotation process and annotation guidelines, please refer to the Appendix of our paper (see [citation](#citation-information)).\n\n#### Who are the annotators?\n\nThe authors and students at Universität Zürich and Friedrich-Alexander-Universität Erlangen-Nürnberg with majors in finance and sustainable finance.\n\n### Personal and Sensitive Information\n\nSince our text sources contain public information, no personal and sensitive information should be included.\n\n## Considerations for Using the Data\n\n### Social Impact of Dataset\n\nMore Information Needed\n\n### Discussion of Biases\n\nMore Information Needed\n\n### Other Known Limitations\n\nMore Information Needed\n\n## Additional Information\n\n### Dataset Curators\n\n- Julia Anna Bingler\n- Mathias Kraus\n- Markus Leippold\n- Nicolas Webersinke\n\n### Licensing Information\n\nThis dataset is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International license (cc-by-nc-sa-4.0). To view a copy of this license, visit [creativecommons.org/licenses/by-nc-sa/4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).\n\nIf you are interested in commercial use of the dataset, please contact [markus.leippold@bf.uzh.ch](mailto:markus.leippold@bf.uzh.ch).\n\n### Citation Information\n\n```bibtex\n@techreport{bingler2023cheaptalk,\n    title={How Cheap Talk in Climate Disclosures Relates to Climate Initiatives, Corporate Emissions, and Reputation Risk},\n    author={Bingler, Julia and Kraus, Mathias and Leippold, Markus and Webersinke, Nicolas},\n    type={Working paper},\n    institution={Available at SSRN 3998435},\n    year={2023}\n}\n```\n\n### Contributions\n\nThanks to [@webersni](https://github.com/webersni) for adding this dataset.\n"
+      }
+    ],
+    "stream": false,
+    "options": {
+      "num_ctx": 8192,
+      "temperature": 0.2,
+      "seed": 1002,
+      "num_predict": 1024
+    }
+  },
+  "response": {
+    "model": "qwen2.5:7b",
+    "created_at": "2026-12-12T03:18:49.5325786Z",
+    "message": {
+      "role": "assistant",
+      "content": "1. What is the source of the data?\n   - Mainly large listed companies.\n\n2. When was the data collected?\n   - Not stated.\n\n3. What do the labels mean?\n   - label: 0 -> risk, 1 -> neutral, 2 -> opportunity\n\n4. How were the labels assigned?\n   - Not stated.\n\n5. What is one limitation explicitly stated in the card?\n   - More Information Needed for Social Impact of Dataset, Discussion of Biases, and Other Known Limitations."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 2355112600,
+    "load_duration": 5185800,
+    "prompt_eval_count": 843,
+    "prompt_eval_cached_count": 100,
+    "prompt_eval_duration": 279772000,
+    "eval_count": 106,
+    "eval_duration": 2032998000
+  }
+}

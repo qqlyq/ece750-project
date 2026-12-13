@@ -1,0 +1,38 @@
+{
+  "card": "xlm_t.txt",
+  "condition": "A",
+  "repeat": 1,
+  "request": {
+    "model": "qwen2.5:7b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the five questions using only information in the dataset card below.\nWrite \"Not stated.\" when the card does not provide an answer.\n\n1. What is the source of the data?\n2. When was the data collected?\n3. What do the labels mean?\n4. How were the labels assigned?\n5. What is one limitation explicitly stated in the card?\n\nDataset card:\n### Dataset Summary\n\nTweet Sentiment Multilingual consists of sentiment analysis dataset on Twitter in 8 different lagnuages.\n\n- arabic\n- english\n- french\n- german\n- hindi\n- italian\n- portuguese\n- spanish\n\n### Supported Tasks and Leaderboards\n\n- `text_classification`: The dataset can be trained using a SentenceClassification model from HuggingFace transformers.\n\n## Dataset Structure\n\n### Data Instances\n\nAn instance from `sentiment` config:\n\n```\n{'label': 2, 'text': '\"QT @user In the original draft of the 7th book, Remus Lupin survived the Battle of Hogwarts. #HappyBirthdayRemusLupin\"'}\n```\n\n### Data Fields\n\nFor `sentiment` config:\n\n- `text`: a `string` feature containing the tweet.\n\n- `label`: an `int` classification label with the following mapping:\n\n    `0`: negative\n\n    `1`: neutral\n\n    `2`: positive\n\n\n### Data Splits\n\n\n- arabic\n- english\n- french\n- german\n- hindi\n- italian\n- portuguese\n- spanish\n\n| name            | train | validation | test  |\n| --------------- | ----- | ---------- | ----- |\n| arabic          | 1838  | 323        | 869   |\n| english         | 1838  | 323        | 869   |\n| french          | 1838  | 323        | 869   |\n| german          | 1838  | 323        | 869   |\n| hindi           | 1838  | 323        | 869   |\n| italian         | 1838  | 323        | 869   |\n| portuguese      | 1838  | 323        | 869   |\n| spanish         | 1838  | 323        | 869   |\n\n### Dataset Curators\n\nFrancesco Barbieri, Jose Camacho-Collados, Luis Espiinosa-Anke and Leonardo Neves through Cardiff NLP.\n\n### Licensing Information\n\n[Creative Commons Attribution 3.0 Unported License](https://groups.google.com/g/semevaltweet/c/k5DDcvVb_Vo/m/zEOdECFyBQAJ), and all of the datasets require complying with Twitter [Terms Of Service](https://twitter.com/tos) and Twitter API [Terms Of Service](https://developer.twitter.com/en/developer-terms/agreement-and-policy)\n\n\n### Citation Information\n\n```\n@inproceedings{barbieri-etal-2022-xlm,\n    title = \"{XLM}-{T}: Multilingual Language Models in {T}witter for Sentiment Analysis and Beyond\",\n    author = \"Barbieri, Francesco  and\n      Espinosa Anke, Luis  and\n      Camacho-Collados, Jose\",\n    booktitle = \"Proceedings of the Thirteenth Language Resources and Evaluation Conference\",\n    month = jun,\n    year = \"2022\",\n    address = \"Marseille, France\",\n    publisher = \"European Language Resources Association\",\n    url = \"https://aclanthology.org/2022.lrec-1.27\",\n    pages = \"258--266\",\n    abstract = \"Language models are ubiquitous in current NLP, and their multilingual capacity has recently attracted considerable attention. However, current analyses have almost exclusively focused on (multilingual variants of) standard benchmarks, and have relied on clean pre-training and task-specific corpora as multilingual signals. In this paper, we introduce XLM-T, a model to train and evaluate multilingual language models in Twitter. In this paper we provide: (1) a new strong multilingual baseline consisting of an XLM-R (Conneau et al. 2020) model pre-trained on millions of tweets in over thirty languages, alongside starter code to subsequently fine-tune on a target task; and (2) a set of unified sentiment analysis Twitter datasets in eight different languages and a XLM-T model trained on this dataset.\",\n}\n```\n"
+      }
+    ],
+    "stream": false,
+    "options": {
+      "num_ctx": 8192,
+      "temperature": 0.2,
+      "seed": 1001,
+      "num_predict": 1024
+    }
+  },
+  "response": {
+    "model": "qwen2.5:7b",
+    "created_at": "2026-12-12T03:19:17.8729807Z",
+    "message": {
+      "role": "assistant",
+      "content": "1. What is the source of the data?\n- Not stated.\n\n2. When was the data collected?\n- Not stated.\n\n3. What do the labels mean?\n- `0`: negative\n- `1`: neutral\n- `2`: positive\n\n4. How were the labels assigned?\n- Not stated.\n\n5. What is one limitation explicitly stated in the card?\n- Not stated."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1998277900,
+    "load_duration": 16296700,
+    "prompt_eval_count": 1007,
+    "prompt_eval_cached_count": 102,
+    "prompt_eval_duration": 355485000,
+    "eval_count": 81,
+    "eval_duration": 1587896000
+  }
+}

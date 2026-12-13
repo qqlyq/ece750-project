@@ -1,0 +1,125 @@
+{
+  "model": {
+    "name": "qwen2.5:7b",
+    "model": "qwen2.5:7b",
+    "modified_at": "2026-12-03T23:48:20.7327855-05:00",
+    "size": 4683087332,
+    "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen2",
+      "families": [
+        "qwen2"
+      ],
+      "parameter_size": "7.6B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 32768,
+      "embedding_length": 3584,
+      "runner": "ggml"
+    },
+    "capabilities": [
+      "completion",
+      "tools"
+    ]
+  },
+  "ollama_version": {
+    "version": "0.40.21"
+  },
+  "cards": {
+    "amazon.txt": "Dataset Summary\nThe Amazon reviews dataset consists of reviews from amazon. The data span a period of 18 years, including ~35 million reviews up to March 2013. Reviews include product and user information, ratings, and a plaintext review.\n\nSupported Tasks and Leaderboards\ntext-classification, sentiment-classification: The dataset is mainly used for text classification: given the content and the title, predict the correct star rating.\nLanguages\nMainly English.\n\nDataset Structure\nData Instances\nA typical data point, comprises of a title, a content and the corresponding label.\n\nAn example from the AmazonPolarity test set looks as follows:\n\n{\n    'title':'Great CD',\n    'content':\"My lovely Pat has one of the GREAT voices of her generation. I have listened to this CD for YEARS and I still LOVE IT. When I'm in a good mood it makes me feel better. A bad mood just evaporates like sugar in the rain. This CD just oozes LIFE. Vocals are jusat STUUNNING and lyrics just kill. One of life's hidden gems. This is a desert isle CD in my book. Why she never made it big is just beyond me. Everytime I play this, no matter black, white, young, old, male, female EVERYBODY says one thing \"\"Who was that singing ?\"\"\",\n    'label':1\n}\n\nData Fields\n'title': a string containing the title of the review - escaped using double quotes (\") and any internal double quote is escaped by 2 double quotes (\"\"). New lines are escaped by a backslash followed with an \"n\" character, that is \"\\n\".\n'content': a string containing the body of the document - escaped using double quotes (\") and any internal double quote is escaped by 2 double quotes (\"\"). New lines are escaped by a backslash followed with an \"n\" character, that is \"\\n\".\n'label': either 1 (positive) or 0 (negative) rating.\nData Splits\nThe Amazon reviews polarity dataset is constructed by taking review score 1 and 2 as negative, and 4 and 5 as positive. Samples of score 3 is ignored. Each class has 1,800,000 training samples and 200,000 testing samples.\n\nDataset Creation\nCuration Rationale\nThe Amazon reviews polarity dataset is constructed by Xiang Zhang (xiang.zhang@nyu.edu). It is used as a text classification benchmark in the following paper: Xiang Zhang, Junbo Zhao, Yann LeCun. Character-level Convolutional Networks for Text Classification. Advances in Neural Information Processing Systems 28 (NIPS 2015).\n\nSource Data\nInitial Data Collection and Normalization\n[Needs More Information]\n\nWho are the source language producers?\n[Needs More Information]\n\nAnnotations\nAnnotation process\n[Needs More Information]\n\nWho are the annotators?\n[Needs More Information]\n\nPersonal and Sensitive Information\n[Needs More Information]\n\nConsiderations for Using the Data\nSocial Impact of Dataset\n[Needs More Information]\n\nDiscussion of Biases\n[Needs More Information]\n\nOther Known Limitations\n[Needs More Information]\n\nAdditional Information\nDataset Curators\n[Needs More Information]\n\nLicensing Information\nApache License 2.0\n\nCitation Information\nMcAuley, Julian, and Jure Leskovec. \"Hidden factors and hidden topics: understanding rating dimensions with review text.\" In Proceedings of the 7th ACM conference on Recommender systems, pp. 165-172. 2013.\n\nXiang Zhang, Junbo Zhao, Yann LeCun. Character-level Convolutional Networks for Text Classification. Advances in Neural Information Processing Systems 28 (NIPS 2015)\n\nContributions\nThanks to @hfawaz for adding this dataset.",
+    "financial.txt": "Dataset Summary\nPolar sentiment dataset of sentences from financial news. The dataset consists of 4840 sentences from English language financial news categorised by sentiment. The dataset is divided by agreement rate of 5-8 annotators.\n\nSupported Tasks and Leaderboards\nSentiment Classification\n\nLanguages\nEnglish\n\nDataset Structure\nData Instances\n{ \"sentence\": \"Pharmaceuticals group Orion Corp reported a fall in its third-quarter earnings that were hit by larger expenditures on R&D and marketing .\",\n  \"label\": \"negative\"\n}\n\nData Fields\nEach example contains:\n\nsentence: a tokenized line from the dataset\nlabel: a label corresponding to the class as a string: 'positive', 'negative' or 'neutral'\nData Splits\nThere's no train/validation/test split.\n\nHowever the dataset is available in four possible configurations depending on the percentage of agreement of annotators:\n\nsentences_50agree; Number of instances with >=50% annotator agreement: 4846\nsentences_66agree: Number of instances with >=66% annotator agreement: 4217\nsentences_75agree: Number of instances with >=75% annotator agreement: 3453\nsentences_allagree: Number of instances with 100% annotator agreement: 2264\nUsage\nfrom datasets import load_dataset\n\n# Load the highest-agreement configuration\nds = load_dataset(\"takala/financial_phrasebank\", \"sentences_allagree\")\n\nprint(ds)\nprint(ds[\"train\"][0])\n\nOther configurations (e.g. sentences_75agree, sentences_66agree) can be loaded by changing the second argument.\n\nQuick baseline (Transformers)\nfrom datasets import load_dataset\nfrom transformers import pipeline\n\nds = load_dataset(\"takala/financial_phrasebank\", \"sentences_allagree\")[\"train\"]\nclf = pipeline(\"text-classification\", model=\"distilbert-base-uncased-finetuned-sst-2-english\")\n\nprint(ds[0][\"sentence\"])\nprint(clf(ds[0][\"sentence\"]))\n\nDataset Creation\nCuration Rationale\nThe key arguments for the low utilization of statistical techniques in financial sentiment analysis have been the difficulty of implementation for practical applications and the lack of high quality training data for building such models. Especially in the case of finance and economic texts, annotated collections are a scarce resource and many are reserved for proprietary use only. To resolve the missing training data problem, we present a collection of ∼ 5000 sentences to establish human-annotated standards for benchmarking alternative modeling techniques.\n\nThe objective of the phrase level annotation task was to classify each example sentence into a positive, negative or neutral category by considering only the information explicitly available in the given sentence. Since the study is focused only on financial and economic domains, the annotators were asked to consider the sentences from the view point of an investor only; i.e. whether the news may have positive, negative or neutral influence on the stock price. As a result, sentences which have a sentiment that is not relevant from an economic or financial perspective are considered neutral.\n\nSource Data\nInitial Data Collection and Normalization\nThe corpus used in this paper is made out of English news on all listed companies in OMX Helsinki. The news has been downloaded from the LexisNexis database using an automated web scraper. Out of this news database, a random subset of 10,000 articles was selected to obtain good coverage across small and large companies, companies in different industries, as well as different news sources. Following the approach taken by Maks and Vossen (2010), we excluded all sentences which did not contain any of the lexicon entities. This reduced the overall sample to 53,400 sentences, where each has at least one or more recognized lexicon entity. The sentences were then classified according to the types of entity sequences detected. Finally, a random sample of ∼5000 sentences was chosen to represent the overall news database.\n\nWho are the source language producers?\nThe source data was written by various financial journalists.\n\nAnnotations\nAnnotation process\nThis release of the financial phrase bank covers a collection of 4840 sentences. The selected collection of phrases was annotated by 16 people with adequate background knowledge on financial markets.\n\nGiven the large number of overlapping annotations (5 to 8 annotations per sentence), there are several ways to define a majority vote based gold standard. To provide an objective comparison, we have formed 4 alternative reference datasets based on the strength of majority agreement:\n\nWho are the annotators?\nThree of the annotators were researchers and the remaining 13 annotators were master's students at Aalto University School of Business with majors primarily in finance, accounting, and economics.\n\nPersonal and Sensitive Information\n[More Information Needed]\n\nConsiderations for Using the Data\nSocial Impact of Dataset\n[More Information Needed]\n\nDiscussion of Biases\nAll annotators were from the same institution and so interannotator agreement should be understood with this taken into account.\n\nOther Known Limitations\n[More Information Needed]\n\nAdditional Information\nDataset Curators\n[More Information Needed]\n\nLicensing Information\nThis work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported License. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-sa/3.0/.\n\nIf you are interested in commercial use of the data, please contact the following authors for an appropriate license:\n\nPekka Malo\nAnkur Sinha\nCitation Information\n@article{Malo2014GoodDO,\n  title={Good debt or bad debt: Detecting semantic orientations in economic texts},\n  author={P. Malo and A. Sinha and P. Korhonen and J. Wallenius and P. Takala},\n  journal={Journal of the Association for Information Science and Technology},\n  year={2014},\n  volume={65}\n}\n\nContributions\nThanks to @frankier for adding this dataset.",
+    "sentiment140.txt": "Dataset Summary\nSentiment140 is a large-scale Twitter sentiment classification dataset containing 1.6 million tweets automatically labelled using emoticons as a form of distant supervision. Tweets containing positive emoticons (e.g., :), :-)) are labelled positive (sentiment=4), and tweets containing negative emoticons (e.g., :(, :-( ) are labelled negative (sentiment=0). The dataset is widely used as a benchmark for binary and multi-class sentiment classification in NLP research.\n\nSupported Tasks and Leaderboards\nText Classification / Sentiment Analysis: The dataset is designed for binary sentiment classification (negative vs. positive). The sentiment field serves as the label. Models are typically evaluated on the 498-example test split using accuracy and F1 score.\nLeaderboard and benchmark results can be found on Papers With Code — Sentiment140.\nLanguages\nThe dataset contains English-language (en) tweets collected from the Twitter platform.\n\nDataset Structure\nData Instances\nsentiment140\nSize of downloaded dataset files: 81.36 MB\nSize of the generated dataset: 225.82 MB\nTotal amount of disk used: 307.18 MB\nAn example of 'train' looks as follows.\n\n{\n    \"date\": \"23-04-2010\",\n    \"query\": \"NO_QUERY\",\n    \"sentiment\": 3,\n    \"text\": \"train message\",\n    \"user\": \"train user\"\n}\n\nData Fields\nThe data fields are the same among all splits.\n\nsentiment140\ntext: a string feature. The raw text content of the tweet.\ndate: a string feature. The date and time the tweet was posted.\nuser: a string feature. The Twitter username of the author.\nsentiment: a int32 feature. Sentiment label: 0 = negative, 2 = neutral, 4 = positive.\nquery: a string feature. The query keyword used to retrieve the tweet, or NO_QUERY if none.\nData Splits\nname\ttrain\ttest\nsentiment140\t1600000\t498\nDataset Creation\nCuration Rationale\nThe dataset was created to address the lack of large-scale labelled data for Twitter sentiment analysis. Rather than relying on manual annotation, the authors used a distant supervision approach: emoticons in tweets serve as noisy but scalable sentiment labels. This allowed the collection of 1.6 million labelled examples without human annotators.\n\nSource Data\nInitial Data Collection and Normalization\nTweets were collected using the Twitter API by querying for tweets containing positive or negative emoticons. Tweets with both positive and negative emoticons were discarded. Usernames and URLs were replaced with consistent placeholders (@user, URL) to reduce noise. The resulting dataset was split into a large training set (1.6M tweets) and a manually-labelled test set (498 tweets).\n\nWho are the source language producers?\nThe text was produced by general Twitter users writing in English. The dataset was collected and processed by researchers at Stanford University: Alec Go, Richa Bhayani, and Lei Huang as part of the CS224N course project.\n\nAnnotations\nAnnotation process\nTraining labels were assigned automatically using emoticons as proxies for sentiment (distant supervision) — no human annotation was used for the training set. The test set of 498 tweets was manually annotated by the authors for evaluation purposes.\n\nWho are the annotators?\nTraining set: no human annotators — labels derived automatically from emoticons. Test set: manually labelled by the paper's authors (Go, Bhayani, Huang) at Stanford University.\n\nPersonal and Sensitive Information\nThe dataset contains real Twitter usernames and tweet content from public accounts. While the data was publicly available at the time of collection, users may not have been aware their tweets would be used for research. Researchers using this dataset should be mindful of potential privacy implications, particularly when working with the user field.\n\nConsiderations for Using the Data\nSocial Impact of Dataset\nSentiment140 has been widely used to train and benchmark NLP models for social media sentiment analysis. Models trained on this data have applications in brand monitoring, public opinion research, and crisis detection. However, since labels are derived from emoticons, the dataset may not capture nuanced or ambiguous sentiment, which could affect the reliability of downstream models.\n\nDiscussion of Biases\nEmoticon bias: Labels are derived from emoticons, which are more commonly used by certain demographics, potentially underrepresenting users who express sentiment through language alone.\nTopic bias: Tweets were collected via keyword queries, meaning certain topics and events are overrepresented.\nTemporal bias: Tweets were collected in 2009–2010; language use, slang, and topics on Twitter have evolved significantly since then.\nClass imbalance in test set: The 498-example test set is small and may not be representative of real-world distributions.\nOther Known Limitations\nThe training set contains no neutral tweets (only positive and negative via emoticons); the sentiment=2 (neutral) class only appears in the test set.\nTweet text may contain noise including misspellings, abbreviations, and platform-specific formatting.\nThe dataset is from 2009–2010 and may not generalise well to contemporary social media text.\nAdditional Information\nDataset Curators\nThe dataset was created by Alec Go, Richa Bhayani, and Lei Huang at Stanford University as part of the CS224N Natural Language Processing course. It is hosted on the HuggingFace Hub by @patrickvonplaten and @thomwolf.\n\nLicensing Information\nThe dataset was made freely available by the authors for research purposes. No explicit open-source license is attached. Users should refer to Twitter's Developer Policy regarding use of tweet content.\n\nCitation Information\n@article{go2009twitter,\n  title={Twitter sentiment classification using distant supervision},\n  author={Go, Alec and Bhayani, Richa and Huang, Lei},\n  journal={CS224N project report, Stanford},\n  volume={1},\n  number={12},\n  pages={2009},\n  year={2009}\n}\n\nContributions\nThanks to @patrickvonplaten, @thomwolf for adding this dataset.",
+    "sst-2.txt": "Dataset Summary\nThe Stanford Sentiment Treebank is a corpus with fully labeled parse trees that allows for a complete analysis of the compositional effects of sentiment in language. The corpus is based on the dataset introduced by Pang and Lee (2005) and consists of 11,855 single sentences extracted from movie reviews. It was parsed with the Stanford parser and includes a total of 215,154 unique phrases from those parse trees, each annotated by 3 human judges.\n\nBinary classification experiments on full sentences (negative or somewhat negative vs somewhat positive or positive with neutral sentences discarded) refer to the dataset as SST-2 or SST binary.\n\nSupported Tasks and Leaderboards\nsentiment-classification\nLanguages\nThe text in the dataset is in English (en).\n\nDataset Structure\nData Instances\n{'idx': 0,\n 'sentence': 'hide new secretions from the parental units ',\n 'label': 0}\n\nData Fields\nidx: Monotonically increasing index ID.\nsentence: Complete sentence expressing an opinion about a film.\nlabel: Sentiment of the opinion, either \"negative\" (0) or positive (1). The test set labels are hidden (-1).\nData Splits\ntrain\tvalidation\ttest\nNumber of examples\t67349\t872\t1821\nDataset Creation\nCuration Rationale\n[More Information Needed]\n\nSource Data\nInitial Data Collection and Normalization\n[More Information Needed]\n\nWho are the source language producers?\nRotten Tomatoes reviewers.\n\nAnnotations\nAnnotation process\n[More Information Needed]\n\nWho are the annotators?\n[More Information Needed]\n\nPersonal and Sensitive Information\n[More Information Needed]\n\nConsiderations for Using the Data\nSocial Impact of Dataset\n[More Information Needed]\n\nDiscussion of Biases\n[More Information Needed]\n\nOther Known Limitations\n[More Information Needed]\n\nAdditional Information\nDataset Curators\n[More Information Needed]\n\nLicensing Information\nUnknown.\n\nCitation Information\n@inproceedings{socher-etal-2013-recursive,\n    title = \"Recursive Deep Models for Semantic Compositionality Over a Sentiment Treebank\",\n    author = \"Socher, Richard  and\n      Perelygin, Alex  and\n      Wu, Jean  and\n      Chuang, Jason  and\n      Manning, Christopher D.  and\n      Ng, Andrew  and\n      Potts, Christopher\",\n    booktitle = \"Proceedings of the 2013 Conference on Empirical Methods in Natural Language Processing\",\n    month = oct,\n    year = \"2013\",\n    address = \"Seattle, Washington, USA\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://www.aclweb.org/anthology/D13-1170\",\n    pages = \"1631--1642\",\n}\n\nContributions\nThanks to @albertvillanova for adding this dataset."
+  },
+  "order_seed": 42,
+  "jobs": [
+    [
+      "financial.txt",
+      "B",
+      2
+    ],
+    [
+      "sentiment140.txt",
+      "B",
+      1
+    ],
+    [
+      "financial.txt",
+      "B",
+      1
+    ],
+    [
+      "financial.txt",
+      "A",
+      2
+    ],
+    [
+      "sst-2.txt",
+      "A",
+      2
+    ],
+    [
+      "sentiment140.txt",
+      "A",
+      2
+    ],
+    [
+      "sst-2.txt",
+      "A",
+      1
+    ],
+    [
+      "sentiment140.txt",
+      "A",
+      1
+    ],
+    [
+      "amazon.txt",
+      "B",
+      1
+    ],
+    [
+      "amazon.txt",
+      "A",
+      2
+    ],
+    [
+      "sst-2.txt",
+      "B",
+      1
+    ],
+    [
+      "sst-2.txt",
+      "B",
+      2
+    ],
+    [
+      "financial.txt",
+      "A",
+      1
+    ],
+    [
+      "sentiment140.txt",
+      "B",
+      2
+    ],
+    [
+      "amazon.txt",
+      "A",
+      1
+    ],
+    [
+      "amazon.txt",
+      "B",
+      2
+    ]
+  ],
+  "questions": [
+    "What is the source of the data?",
+    "When was the data collected?",
+    "What do the labels mean?",
+    "How were the labels assigned?",
+    "What is one limitation explicitly stated in the card?"
+  ]
+}

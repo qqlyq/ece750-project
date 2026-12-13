@@ -1,0 +1,16 @@
+﻿card,1. Source,2. Collection period,3. Label meanings,4. How labels were assigned,5. Limitation
+amazon,Amazon reviews,18 years through March 2013,"0 negative, 1 positive","1-2 stars negative, 4-5 positive; 3 excluded",Not stated
+financial,English financial news about OMX Helsinki companies from LexisNexis,Not stated,"positive, negative or neutral","16 human annotators, 5-8 per sentence; agreement subsets",Annotators were from the same institution
+sentiment140,Tweets from Twitter users via the Twitter API,2009-2010 as stated in the card,"0 negative, 2 neutral, 4 positive",Training labels from emoticons; test labels manually assigned,Neutral labels occur only in the test set; other explicit limitations also qualify
+sst-2,Movie reviews by Rotten Tomatoes reviewers,Not stated,"0 negative, 1 positive",Three judges per unique SST phrase; SST-2 groups polarity and excludes neutral sentences,Not stated
+imdb,Movie reviews,Not stated,"0 negative, 1 positive",Not stated,Not stated
+yelp_polarity,Yelp reviews from the Yelp Dataset Challenge 2015,Not stated,"Negative class 1 (stored 0), positive class 2 (stored 1)","1-2 stars negative and 3-4 stars positive, as stated in the card",Not stated
+poem_sentiment,Poem verses from Project Gutenberg,Not stated,"0 negative, 1 positive, 2 no impact, 3 mixed",Not stated,Not stated
+tweet_eval,English tweets by Twitter users,Not stated,"Sentiment subset: 0 negative, 1 neutral, 2 positive",Not stated,Not stated
+airline,"Tweets about major U.S. airlines, from CrowdFlower",February 2015,"Positive, negative, neutral",Contributors classified tweet sentiment and then categorized negative reasons,Not stated
+besstie,Google reviews and Reddit posts/comments,Not stated,"Sentiment: 0 negative, 1 positive",Not stated,Not stated
+canadian_news,Canadian news articles,Not stated,Not stated,The sentiment was manually validated; initial sentiment assignment is unspecified,Not stated
+climate,Corporate annual and sustainability reports,Not stated,"0 risk, 1 neutral, 2 opportunity",Expert human annotation by authors and finance students; full procedure is referred to the paper,Not stated
+financial_tweets,Finance-related tweets collected through the Twitter API,Not stated,"0 bearish, 1 bullish, 2 neutral",Not stated,Not stated
+finbert_news,Sentences from English financial news articles,The source articles are from the 2010s and 2020s; no exact scraping date is given,"Positive, negative, neutral based on investor/price impact",DeepSeek classified sentences individually from an investor perspective,LLM labels were not independently verified against human gold labels
+sentivent,English online business news on 30 S&P 500 firms,June 2016 through May 2017,Positive or negative economic sentiment implied by events,Expert human annotation; three-annotator agreement study and adjudicated test set,"Results may not transfer to other languages, periods, informal text or non-US firms"

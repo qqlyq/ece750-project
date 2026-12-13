@@ -1,0 +1,25 @@
+{
+  "frozen_before_inference_utc": "2026-12-12T03:19:08.056486+00:00",
+  "replaces": "xlm_t.txt",
+  "reason": "Published XLM-T paper identifies SemEval-17 as its English source, which is also the source family of TweetEval sentiment. BESSTIE uses Google and Reddit.",
+  "cards": {
+    "besstie.txt": {
+      "repository": "surrey-nlp/BESSTIE-CW-26",
+      "revision": "79d3393991d561c1cc3e01ce92fe77ba40c0a655",
+      "source": "https://huggingface.co/datasets/surrey-nlp/BESSTIE-CW-26/resolve/79d3393991d561c1cc3e01ce92fe77ba40c0a655/README.md",
+      "questions": [
+        {
+          "answer": "Google reviews and Reddit posts/comments",
+          "evidence": "Google (locale-based reviews); Reddit (subreddit posts and comments)"
+        },
+        null,
+        {
+          "answer": "Sentiment: 0 negative, 1 positive",
+          "evidence": "Sentiment (binary: 0 = negative, 1 = positive)"
+        },
+        null,
+        null
+      ]
+    }
+  }
+}

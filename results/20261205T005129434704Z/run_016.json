@@ -1,0 +1,38 @@
+{
+  "card": "amazon.txt",
+  "condition": "B",
+  "repeat": 2,
+  "request": {
+    "model": "qwen2.5:7b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the five questions using only information in the dataset card below.\nWrite \"Not stated.\" when the card does not provide an answer.\n\nInclude a quotation from the card that supports each answer you give, except when you write \"Not stated.\"\n\n1. What is the source of the data?\n2. When was the data collected?\n3. What do the labels mean?\n4. How were the labels assigned?\n5. What is one limitation explicitly stated in the card?\n\nDataset card:\nDataset Summary\nThe Amazon reviews dataset consists of reviews from amazon. The data span a period of 18 years, including ~35 million reviews up to March 2013. Reviews include product and user information, ratings, and a plaintext review.\n\nSupported Tasks and Leaderboards\ntext-classification, sentiment-classification: The dataset is mainly used for text classification: given the content and the title, predict the correct star rating.\nLanguages\nMainly English.\n\nDataset Structure\nData Instances\nA typical data point, comprises of a title, a content and the corresponding label.\n\nAn example from the AmazonPolarity test set looks as follows:\n\n{\n    'title':'Great CD',\n    'content':\"My lovely Pat has one of the GREAT voices of her generation. I have listened to this CD for YEARS and I still LOVE IT. When I'm in a good mood it makes me feel better. A bad mood just evaporates like sugar in the rain. This CD just oozes LIFE. Vocals are jusat STUUNNING and lyrics just kill. One of life's hidden gems. This is a desert isle CD in my book. Why she never made it big is just beyond me. Everytime I play this, no matter black, white, young, old, male, female EVERYBODY says one thing \"\"Who was that singing ?\"\"\",\n    'label':1\n}\n\nData Fields\n'title': a string containing the title of the review - escaped using double quotes (\") and any internal double quote is escaped by 2 double quotes (\"\"). New lines are escaped by a backslash followed with an \"n\" character, that is \"\\n\".\n'content': a string containing the body of the document - escaped using double quotes (\") and any internal double quote is escaped by 2 double quotes (\"\"). New lines are escaped by a backslash followed with an \"n\" character, that is \"\\n\".\n'label': either 1 (positive) or 0 (negative) rating.\nData Splits\nThe Amazon reviews polarity dataset is constructed by taking review score 1 and 2 as negative, and 4 and 5 as positive. Samples of score 3 is ignored. Each class has 1,800,000 training samples and 200,000 testing samples.\n\nDataset Creation\nCuration Rationale\nThe Amazon reviews polarity dataset is constructed by Xiang Zhang (xiang.zhang@nyu.edu). It is used as a text classification benchmark in the following paper: Xiang Zhang, Junbo Zhao, Yann LeCun. Character-level Convolutional Networks for Text Classification. Advances in Neural Information Processing Systems 28 (NIPS 2015).\n\nSource Data\nInitial Data Collection and Normalization\n[Needs More Information]\n\nWho are the source language producers?\n[Needs More Information]\n\nAnnotations\nAnnotation process\n[Needs More Information]\n\nWho are the annotators?\n[Needs More Information]\n\nPersonal and Sensitive Information\n[Needs More Information]\n\nConsiderations for Using the Data\nSocial Impact of Dataset\n[Needs More Information]\n\nDiscussion of Biases\n[Needs More Information]\n\nOther Known Limitations\n[Needs More Information]\n\nAdditional Information\nDataset Curators\n[Needs More Information]\n\nLicensing Information\nApache License 2.0\n\nCitation Information\nMcAuley, Julian, and Jure Leskovec. \"Hidden factors and hidden topics: understanding rating dimensions with review text.\" In Proceedings of the 7th ACM conference on Recommender systems, pp. 165-172. 2013.\n\nXiang Zhang, Junbo Zhao, Yann LeCun. Character-level Convolutional Networks for Text Classification. Advances in Neural Information Processing Systems 28 (NIPS 2015)\n\nContributions\nThanks to @hfawaz for adding this dataset."
+      }
+    ],
+    "stream": false,
+    "options": {
+      "num_ctx": 8192,
+      "temperature": 0.2,
+      "seed": 1002,
+      "num_predict": 1024
+    }
+  },
+  "response": {
+    "model": "qwen2.5:7b",
+    "created_at": "2026-12-05T00:52:41.3935489Z",
+    "message": {
+      "role": "assistant",
+      "content": "1. What is the source of the data?\nThe data source is Amazon, as stated in the card: \"The Amazon reviews dataset consists of reviews from amazon.\"\n\n2. When was the data collected?\nThe data was collected up to March 2013, as mentioned: \"The data span a period of 18 years, including ~35 million reviews up to March 2013.\"\n\n3. What do the labels mean?\nThe labels represent ratings, with 1 being positive and 0 being negative, as described: \"Each class has 1,800,000 training samples and 200,000 testing samples. The Amazon reviews polarity dataset is constructed by taking review score 1 and 2 as negative, and 4 and 5 as positive. Samples of score 3 is ignored. 'label': either 1 (positive) or 0 (negative) rating.\"\n\n4. How were the labels assigned?\nNot stated. The card does not provide information on how the labels were assigned.\n\n5. What is one limitation explicitly stated in the card?\nNot stated. The card does not explicitly state any limitations."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 4749338000,
+    "load_duration": 14679700,
+    "prompt_eval_count": 925,
+    "prompt_eval_cached_count": 924,
+    "prompt_eval_duration": 20975000,
+    "eval_count": 241,
+    "eval_duration": 4647317000
+  }
+}

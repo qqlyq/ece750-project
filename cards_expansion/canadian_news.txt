@@ -1,0 +1,17 @@
+# Dataset Card for "financial_news_sentiment"
+
+Manually validated sentiment for ~2000 Canadian news articles.
+
+The dataset also include a column topic which contains one of the following value:
+* acquisition
+* other
+* quaterly financial release
+* appointment to new position
+* dividend
+* corporate update
+* drillings results
+* conference
+* share repurchase program
+* grant of stocks
+
+This was generated automatically using a zero-shot classification model and **was not** reviewed manually.

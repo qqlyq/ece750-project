@@ -1,0 +1,158 @@
+{
+  "frozen_before_inference_utc": "2026-12-12T03:16:39.618650+00:00",
+  "cards": {
+    "airline.txt": {
+      "repository": "osanseviero/twitter-airline-sentiment",
+      "revision": "dec17e9391b767791e3808a655654467605a9d49",
+      "source": "https://huggingface.co/datasets/osanseviero/twitter-airline-sentiment/resolve/dec17e9391b767791e3808a655654467605a9d49/README.md",
+      "questions": [
+        {
+          "answer": "Tweets about major U.S. airlines, from CrowdFlower",
+          "evidence": "*This data originally came from [Crowdflower's Data for Everyone library](http://www.crowdflower.com/data-for-everyone).*"
+        },
+        {
+          "answer": "February 2015",
+          "evidence": "> A sentiment analysis job about the problems of each major U.S. airline. Twitter data was scraped from February of 2015 and contributors were asked to first classify positive, negative, and neutral tweets, followed by categorizing negative reasons (such as \"late flight\" or \"rude service\")."
+        },
+        {
+          "answer": "Positive, negative, neutral",
+          "evidence": "> A sentiment analysis job about the problems of each major U.S. airline. Twitter data was scraped from February of 2015 and contributors were asked to first classify positive, negative, and neutral tweets, followed by categorizing negative reasons (such as \"late flight\" or \"rude service\")."
+        },
+        {
+          "answer": "Contributors classified tweet sentiment and then categorized negative reasons",
+          "evidence": "> A sentiment analysis job about the problems of each major U.S. airline. Twitter data was scraped from February of 2015 and contributors were asked to first classify positive, negative, and neutral tweets, followed by categorizing negative reasons (such as \"late flight\" or \"rude service\")."
+        },
+        null
+      ]
+    },
+    "climate.txt": {
+      "repository": "climatebert/climate_sentiment",
+      "revision": "f261b1fd1af11195db3bdfd809a37a85e0d9fbc2",
+      "source": "https://huggingface.co/datasets/climatebert/climate_sentiment/resolve/f261b1fd1af11195db3bdfd809a37a85e0d9fbc2/README.md",
+      "questions": [
+        {
+          "answer": "Corporate annual and sustainability reports",
+          "evidence": "- text: a climate-related paragraph extracted from corporate annual reports and sustainability reports"
+        },
+        null,
+        {
+          "answer": "0 risk, 1 neutral, 2 opportunity",
+          "evidence": "- label: the label (0 -> risk, 1 -> neutral, 2 -> opportunity)"
+        },
+        {
+          "answer": "Expert human annotation by authors and finance students; full procedure is referred to the paper",
+          "evidence": "The authors and students at Universität Zürich and Friedrich-Alexander-Universität Erlangen-Nürnberg with majors in finance and sustainable finance."
+        },
+        null
+      ]
+    },
+    "canadian_news.txt": {
+      "repository": "Jean-Baptiste/financial_news_sentiment",
+      "revision": "547fa98342d2c80734a1c841dbf3de2cfcaaab95",
+      "source": "https://huggingface.co/datasets/Jean-Baptiste/financial_news_sentiment/resolve/547fa98342d2c80734a1c841dbf3de2cfcaaab95/README.md",
+      "questions": [
+        {
+          "answer": "Canadian news articles",
+          "evidence": "Manually validated sentiment for ~2000 Canadian news articles."
+        },
+        null,
+        null,
+        {
+          "answer": "The sentiment was manually validated; initial sentiment assignment is unspecified",
+          "evidence": "Manually validated sentiment for ~2000 Canadian news articles."
+        },
+        null
+      ]
+    },
+    "finbert_news.txt": {
+      "repository": "gamug/FinBERT-financial-news-data",
+      "revision": "e968ab503fb36b55a8071f2cfbc56f2767ac03be",
+      "source": "https://huggingface.co/datasets/gamug/FinBERT-financial-news-data/resolve/e968ab503fb36b55a8071f2cfbc56f2767ac03be/README.md",
+      "questions": [
+        {
+          "answer": "Sentences from English financial news articles",
+          "evidence": "5,865 sentences from real, English-language financial-news articles (2010s-2020s), each"
+        },
+        {
+          "answer": "The source articles are from the 2010s and 2020s; no exact scraping date is given",
+          "evidence": "5,865 sentences from real, English-language financial-news articles (2010s-2020s), each"
+        },
+        {
+          "answer": "Positive, negative, neutral based on investor/price impact",
+          "evidence": "labeled `positive`/`negative`/`neutral` from an investor/price-impact perspective by an LLM"
+        },
+        {
+          "answer": "DeepSeek classified sentences individually from an investor perspective",
+          "evidence": "labeled `positive`/`negative`/`neutral` from an investor/price-impact perspective by an LLM"
+        },
+        {
+          "answer": "LLM labels were not independently verified against human gold labels",
+          "evidence": "human-annotated ground truth -- not independently verified against a human-labeled reference"
+        }
+      ]
+    },
+    "financial_tweets.txt": {
+      "repository": "zeroshot/twitter-financial-news-sentiment",
+      "revision": "ccbe24de388e287beb92dd393a335c376b350ac3",
+      "source": "https://huggingface.co/datasets/zeroshot/twitter-financial-news-sentiment/resolve/ccbe24de388e287beb92dd393a335c376b350ac3/README.md",
+      "questions": [
+        {
+          "answer": "Finance-related tweets collected through the Twitter API",
+          "evidence": "The data was collected using the Twitter API. The current dataset supports the multi-class classification task."
+        },
+        null,
+        {
+          "answer": "0 bearish, 1 bullish, 2 neutral",
+          "evidence": "\"LABEL_0\": \"Bearish\","
+        },
+        null,
+        null
+      ]
+    },
+    "sentivent.txt": {
+      "repository": "GillesJacobs/sentivent",
+      "revision": "6a9e8f9fc11ba7db3d8dffe3e5df9e7b062e6441",
+      "source": "https://huggingface.co/datasets/GillesJacobs/sentivent/resolve/6a9e8f9fc11ba7db3d8dffe3e5df9e7b062e6441/README.md",
+      "questions": [
+        {
+          "answer": "English online business news on 30 S&P 500 firms",
+          "evidence": "SENTiVENT contains company-specific English financial news about 30 S&P 500 companies from June 2016-May 2017. Articles were selected from diverse online business-news sources for sector balance, temporal spread, topical diversity, source quality, and suitability for detailed linguistic annotation; duplicate, low-relevance, templated, and non-company-specific items were removed."
+        },
+        {
+          "answer": "June 2016 through May 2017",
+          "evidence": "SENTiVENT is intended for researchers and ML practitioners evaluating financial NLP systems, information extraction models, sentiment models, and LLM agents on human-annotated financial news. The corpus covers English company-specific business-news articles about 30 S&P 500 companies from June 2016-May 2017, so results may not transfer directly to other languages, later market periods, informal text, non-US companies, or financial-advice settings."
+        },
+        {
+          "answer": "Positive or negative economic sentiment implied by events",
+          "evidence": "- A joint document-level target that links what happened, who or what it involved, and whether the news implies positive or negative sentiment."
+        },
+        {
+          "answer": "Expert human annotation; three-annotator agreement study and adjudicated test set",
+          "evidence": "The holdout test set is a gold-standard expert-adjudicated reference set from a three-annotator agreement study. Reported agreement is almost-perfect for event main type (Fleiss kappa=0.877, Krippendorff alpha=0.874), substantial for event full type/subtype (kappa=0.813, alpha=0.809), and substantial for directly annotated sentiment polarity (kappa=0.778, alpha=0.782)."
+        },
+        {
+          "answer": "Results may not transfer to other languages, periods, informal text or non-US firms",
+          "evidence": "SENTiVENT is intended for researchers and ML practitioners evaluating financial NLP systems, information extraction models, sentiment models, and LLM agents on human-annotated financial news. The corpus covers English company-specific business-news articles about 30 S&P 500 companies from June 2016-May 2017, so results may not transfer directly to other languages, later market periods, informal text, non-US companies, or financial-advice settings."
+        }
+      ]
+    },
+    "xlm_t.txt": {
+      "repository": "cardiffnlp/tweet_sentiment_multilingual",
+      "revision": "14b13edfbc4046892f6011d114c29c0f83170589",
+      "source": "https://huggingface.co/datasets/cardiffnlp/tweet_sentiment_multilingual/resolve/14b13edfbc4046892f6011d114c29c0f83170589/README.md",
+      "questions": [
+        {
+          "answer": "Tweets from Twitter, including the English subset",
+          "evidence": "Tweet Sentiment Multilingual consists of sentiment analysis dataset on Twitter in 8 different lagnuages."
+        },
+        null,
+        {
+          "answer": "0 negative, 1 neutral, 2 positive",
+          "evidence": "`0`: negative"
+        },
+        null,
+        null
+      ]
+    }
+  }
+}

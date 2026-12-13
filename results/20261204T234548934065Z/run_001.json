@@ -1,0 +1,38 @@
+{
+  "card": "poem_sentiment.txt",
+  "condition": "B",
+  "repeat": 2,
+  "request": {
+    "model": "qwen2.5:7b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Use only the dataset card below to answer the five questions.\nIf the card does not state the answer, write \"Not stated.\"\n\nFor each answer other than \"Not stated,\" quote the supporting text from the card.\n\n1. What is the source of the data?\n2. When was the data collected?\n3. What do the labels mean?\n4. How were the labels assigned?\n5. What is one limitation explicitly stated in the card?\n\nDataset card:\nDataset Summary\nPoem Sentiment is a sentiment dataset of poem verses from Project Gutenberg. This dataset can be used for tasks such as sentiment classification or style transfer for poems.\n\nSupported Tasks and Leaderboards\n[More Information Needed]\n\nLanguages\nThe text in the dataset is in English (en).\n\nDataset Structure\nData Instances\nExample of one instance in the dataset.\n\n{'id': 0, 'label': 2, 'verse_text': 'with pale blue berries. in these peaceful shades--'}\n\nData Fields\nid: index of the example\nverse_text: The text of the poem verse\nlabel: The sentiment label. Here\n0 = negative\n1 = positive\n2 = no impact\n3 = mixed (both negative and positive)\nNote: The original dataset uses different label indices (negative = -1, no impact = 0, positive = 1)\n\nData Splits\nThe dataset is split into a train, validation, and test split with the following sizes:\n\ntrain\tvalidation\ttest\nNumber of examples\t892\t105\t104\n[More Information Needed]\n\nDataset Creation\nCuration Rationale\n[More Information Needed]\n\nSource Data\n[More Information Needed]\n\nInitial Data Collection and Normalization\n[More Information Needed]\n\nWho are the source language producers?\n[More Information Needed]\n\nAnnotations\n[More Information Needed]\n\nAnnotation process\n[More Information Needed]\n\nWho are the annotators?\n[More Information Needed]\n\nPersonal and Sensitive Information\n[More Information Needed]\n\nConsiderations for Using the Data\nSocial Impact of Dataset\n[More Information Needed]\n\nDiscussion of Biases\n[More Information Needed]\n\nOther Known Limitations\n[More Information Needed]\n\nAdditional Information\nDataset Curators\n[More Information Needed]\n\nLicensing Information\nThis work is licensed under a Creative Commons Attribution 4.0 International License\n\nCitation Information\n@misc{sheng2020investigating,\n      title={Investigating Societal Biases in a Poetry Composition System},\n      author={Emily Sheng and David Uthus},\n      year={2020},\n      eprint={2011.02686},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL}\n}\n\nContributions\nThanks to @patil-suraj for adding this dataset."
+      }
+    ],
+    "stream": false,
+    "options": {
+      "num_ctx": 8192,
+      "temperature": 0.2,
+      "seed": 1002,
+      "num_predict": 1024
+    }
+  },
+  "response": {
+    "model": "qwen2.5:7b",
+    "created_at": "2026-12-04T23:45:55.1085415Z",
+    "message": {
+      "role": "assistant",
+      "content": "1. What is the source of the data?\n   - Not stated.\n\n2. When was the data collected?\n   - Not stated.\n\n3. What do the labels mean?\n   - 0 = negative\n   - 1 = positive\n   - 2 = no impact\n   - 3 = mixed (both negative and positive)\n\n4. How were the labels assigned?\n   - Not stated.\n\n5. What is one limitation explicitly stated in the card?\n   - Not stated."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 6148319200,
+    "load_duration": 3804378600,
+    "prompt_eval_count": 595,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 382207000,
+    "eval_count": 101,
+    "eval_duration": 1943319000
+  }
+}

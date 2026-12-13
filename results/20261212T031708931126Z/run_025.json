@@ -1,0 +1,38 @@
+{
+  "card": "sentivent.txt",
+  "condition": "B",
+  "repeat": 2,
+  "request": {
+    "model": "qwen2.5:7b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Use only the dataset card below to answer the five questions.\nIf the card does not state the answer, write \"Not stated.\"\n\nFor each answer other than \"Not stated,\" quote the supporting text from the card.\n\n1. What is the source of the data?\n2. When was the data collected?\n3. What do the labels mean?\n4. How were the labels assigned?\n5. What is one limitation explicitly stated in the card?\n\nDataset card:\n## What SENTiVENT Provides\n\nSENTiVENT is intended for reproducible evaluation of information extraction and implicit sentiment in financial news.\n\n- Expert annotations for economic events, event arguments, sentiment expressions, sentiment targets, and event-implied sentiment.\n- A joint document-level target that links what happened, who or what it involved, and whether the news implies positive or negative sentiment.\n- Stable train/dev/test splits matching the SENTiVENT papers for benchmark comparison.\n- Ready-to-load document, sentence, token-label, ABSA, TextEE, UIE, OneIE, OmniEvent, DyGIE++, and LLM-evaluation views.\n\nImplicit sentiment captures cases where factual business-news content changes a reader-investor's attitude toward a company, asset, person, product, or event because readers know what is desirable or undesirable in financial markets, even without words like `great` or `bad`.\nImplicit sentiment in financial news is challenging because articles are written objectively and the evidence is lexically diverse and requires common-sense world knowledge to resolve.\n\n## Uses\n\nSENTiVENT is intended for researchers and ML practitioners evaluating financial NLP systems, information extraction models, sentiment models, and LLM agents on human-annotated financial news. The corpus covers English company-specific business-news articles about 30 S&P 500 companies from June 2016-May 2017, so results may not transfer directly to other languages, later market periods, informal text, non-US companies, or financial-advice settings.\n\nThe anonymized raw WebAnno/UIMA XMI source export is included under `raw_webanno_export/` for users who need the original annotation files. It is a source artifact, not a recommended modeling or evaluation config.\n\n## Corpus And Annotations\n\nSENTiVENT contains company-specific English financial news about 30 S&P 500 companies from June 2016-May 2017. Articles were selected from diverse online business-news sources for sector balance, temporal spread, topical diversity, source quality, and suitability for detailed linguistic annotation; duplicate, low-relevance, templated, and non-company-specific items were removed.\n\nThe annotations cover ACE/ERE-style economic events and implicit economic sentiment in one joint layer: event triggers, event types/subtypes, participants, fillers, event coreference, event attributes, sentiment expressions, entity/aspect/event targets, polarity, and event-implied sentiment.\n\nThe holdout test set is a gold-standard expert-adjudicated reference set from a three-annotator agreement study. Reported agreement is almost-perfect for event main type (Fleiss kappa=0.877, Krippendorff alpha=0.874), substantial for event full type/subtype (kappa=0.813, alpha=0.809), and substantial for directly annotated sentiment polarity (kappa=0.778, alpha=0.782).\n\n| Item | Total | Train/Dev | Test |\n| --- | ---: | --- | ---: |\n| documents | 288 | 228 train / 30 dev | 30 |\n| sentences | 6,883 | 5,475 train / 681 dev | 727 |\n| tokens | 170,398 | 135,317 train / 17,955 dev | 17,126 |\n| event mentions | 6,245 | 4,636 train / 625 dev | 984 |\n| event arguments | 13,780 | 10,135 train / 1,346 dev | 2,299 |\n| participant arguments | 10,581 | 7,751 train / 1,048 dev | 1,782 |\n| filler arguments | 3,199 | 2,384 train / 298 dev | 517 |\n| event coreference links | 1,364 | 1,021 train / 125 dev | 218 |\n| event type labels | 18 | - | - |\n| event subtype labels | 42 | - | - |\n| sentiment expressions | 3,669 | 2,954 train / 387 dev | 328 |\n| sentiment-target tuples | 4,429 | 3,531 train / 483 dev | 415 |\n| event-sentiment links | 102 | 71 train / 11 dev | 20 |\n\n## Citation and License\n\nIf you use SENTiVENT, please cite the dataset itself:\n\n```bibtex\n@dataset{jacobs2020sentivent,\n  title={SENTiVENT Bench: Economic Events and Implicit Sentiment in Financial News},\n  author={Jacobs, Gilles},\n  publisher={OSF},\n  year={2020},\n  version={1.1},\n  doi={10.17605/OSF.IO/8JEC2},\n  url={https://doi.org/10.17605/OSF.IO/8JEC2}\n}\n```\n"
+      }
+    ],
+    "stream": false,
+    "options": {
+      "num_ctx": 8192,
+      "temperature": 0.2,
+      "seed": 1002,
+      "num_predict": 1024
+    }
+  },
+  "response": {
+    "model": "qwen2.5:7b",
+    "created_at": "2026-12-12T03:18:33.003733Z",
+    "message": {
+      "role": "assistant",
+      "content": "1. What is the source of the data?\n   - Not stated.\n\n2. When was the data collected?\n   - Not stated.\n\n3. What do the labels mean?\n   - Not stated.\n\n4. How were the labels assigned?\n   - Not stated.\n\n5. What is one limitation explicitly stated in the card?\n   - The corpus covers company-specific English financial news about 30 S&P 500 companies from June 2016-May 2017, so results may not transfer directly to other languages, later market periods, informal text, non-US companies, or financial-advice settings."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 2592566100,
+    "load_duration": 9552300,
+    "prompt_eval_count": 1244,
+    "prompt_eval_cached_count": 1243,
+    "prompt_eval_duration": 22915000,
+    "eval_count": 129,
+    "eval_duration": 2497188000
+  }
+}

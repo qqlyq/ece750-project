@@ -21,6 +21,20 @@ INTRO = (
     'If the card does not state the answer, write "Not stated."'
 )
 QUOTE = 'For each answer other than "Not stated," quote the supporting text from the card.'
+ANSWER_THEN_QUOTE = (
+    'Answer each question first. For each answer other than "Not stated," then look for '
+    'supporting text to quote from the card. If you cannot find a suitable passage, '
+    'keep your answer and add "Supporting quote not found."'
+)
+CONDITION_INSTRUCTIONS = {"A": "", "B": QUOTE, "C": ANSWER_THEN_QUOTE}
+REPHRASED_INTRO = (
+    'Answer the five questions using only information in the dataset card below.\n'
+    'Write "Not stated." when the card does not provide an answer.'
+)
+REPHRASED_QUOTE = (
+    'Include a quotation from the card that supports each answer you give, '
+    'except when you write "Not stated."'
+)
 FIELDS = (
     "run_id", "card", "condition", "repeat", "question_number", "question",
     "raw_response_file", "reference_answer", "reference_evidence", "model_answer",
@@ -40,8 +54,12 @@ def api(endpoint, payload=None):
         return json.load(response)
 
 
-def prompt(card, condition):
-    instructions = INTRO if condition == "A" else INTRO + "\n\n" + QUOTE
+def prompt(card, condition, wording="original"):
+    intro = REPHRASED_INTRO if wording == "rephrased" else INTRO
+    extra = CONDITION_INSTRUCTIONS[condition]
+    if condition == "B" and wording in ("rephrased", "quote-only"):
+        extra = REPHRASED_QUOTE
+    instructions = f"{intro}\n\n{extra}" if extra else intro
     questions = "\n".join(f"{i}. {q}" for i, q in enumerate(QUESTIONS, 1))
     return f"{instructions}\n\n{questions}\n\nDataset card:\n{card}"
 
@@ -56,11 +74,22 @@ def main():
     parser.add_argument("--out", type=Path, default=Path("results"))
     parser.add_argument("--model", default="qwen2.5:7b")
     parser.add_argument("--repeats", type=int, default=2)
+    parser.add_argument("--conditions", nargs="+", choices=tuple(CONDITION_INSTRUCTIONS),
+                        default=["A", "B"], help="Conditions to run (default: A B).")
+    parser.add_argument("--wording", choices=("original", "rephrased", "quote-only"),
+                        default="original",
+                        help="Use quote-only to change B's quote request while keeping the original shared instructions.")
     parser.add_argument("--order-seed", type=int, default=42)
     parser.add_argument("--dry-run", action="store_true")
     args = parser.parse_args()
     if args.repeats < 1:
         parser.error("--repeats must be at least 1")
+    if len(args.conditions) != len(set(args.conditions)):
+        parser.error("--conditions cannot contain duplicates")
+    if args.wording == "rephrased" and "C" in args.conditions:
+        parser.error("--wording rephrased is only available for A and B")
+    if args.wording == "quote-only" and args.conditions != ["B"]:
+        parser.error("--wording quote-only requires --conditions B")
     cards = {p.name: p.read_text(encoding="utf-8-sig")
              for p in sorted(args.cards.glob("*.txt"))}
     if not cards or any(not card.strip() for card in cards.values()):
@@ -68,7 +97,7 @@ def main():
     jobs = [(name, condition, repeat)
             for name in cards
             for repeat in range(1, args.repeats + 1)
-            for condition in ("A", "B")]
+            for condition in args.conditions]
     random.Random(args.order_seed).shuffle(jobs)
     print(f"{len(cards)} cards, {len(jobs)} calls, {len(jobs) * len(QUESTIONS)} question slots.")
     if args.dry_run:
@@ -85,6 +114,7 @@ def main():
     save_json(batch / "manifest.json", {
         "model": model, "ollama_version": api("version"), "cards": cards,
         "order_seed": args.order_seed, "jobs": jobs, "questions": QUESTIONS,
+        "wording": args.wording,
     })
     print(f"Saving to {batch.resolve()}", flush=True)
     failures = 0
@@ -95,7 +125,7 @@ def main():
             run_id = f"{i:03d}"
             payload = {
                 "model": args.model,
-                "messages": [{"role": "user", "content": prompt(cards[name], condition)}],
+                "messages": [{"role": "user", "content": prompt(cards[name], condition, args.wording)}],
                 "stream": False,
                 "options": {"num_ctx": 8192, "temperature": 0.2,
                             "seed": 1000 + repeat, "num_predict": 1024},

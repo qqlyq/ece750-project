@@ -1,0 +1,189 @@
+{
+  "model": {
+    "name": "qwen2.5:7b",
+    "model": "qwen2.5:7b",
+    "modified_at": "2026-12-03T23:48:20.7327855-05:00",
+    "size": 4683087332,
+    "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen2",
+      "families": [
+        "qwen2"
+      ],
+      "parameter_size": "7.6B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 32768,
+      "embedding_length": 3584,
+      "runner": "ggml"
+    },
+    "capabilities": [
+      "completion",
+      "tools"
+    ]
+  },
+  "ollama_version": {
+    "version": "0.40.21"
+  },
+  "cards": {
+    "airline.txt": "### Dataset Summary\n\n*This data originally came from [Crowdflower's Data for Everyone library](http://www.crowdflower.com/data-for-everyone).*\n\nAs the original source says,\n\n> A sentiment analysis job about the problems of each major U.S. airline. Twitter data was scraped from February of 2015 and contributors were asked to first classify positive, negative, and neutral tweets, followed by categorizing negative reasons (such as \"late flight\" or \"rude service\").\n\nThe data we're providing on Kaggle is a slightly reformatted version of the original source. It includes both a CSV file and SQLite database. The code that does these transformations is [available on GitHub](https://github.com/benhamner/crowdflower-airline-twitter-sentiment)\n\nFor example, it contains whether the sentiment of the tweets in this set was positive, neutral, or negative for six US airlines:\n\n[![airline sentiment graph](https://www.kaggle.io/svf/136065/a6e055ee6d877d2f7784dc42a15ecc43/airlineSentimentPlot.png)](https://www.kaggle.com/benhamner/d/crowdflower/twitter-airline-sentiment/exploring-airline-twitter-sentiment-data)\n\n### Supported Tasks and Leaderboards\n\nMore Information Needed\n\n### Languages\n\nMore Information Needed\n\n## Dataset Structure\n\n### Data Instances\n\nMore Information Needed\n\n### Data Fields\n\nMore Information Needed\n\n### Data Splits\n\nMore Information Needed\n\n## Dataset Creation\n\n### Curation Rationale\n\nMore Information Needed\n\n### Source Data\n\n#### Initial Data Collection and Normalization\n\nMore Information Needed\n\n#### Who are the source language producers?\n\nMore Information Needed\n\n### Annotations\n\n#### Annotation process\n\nMore Information Needed\n\n#### Who are the annotators?\n\nMore Information Needed\n\n### Personal and Sensitive Information\n\nMore Information Needed\n\n## Considerations for Using the Data\n\n### Social Impact of Dataset\n\nMore Information Needed\n\n### Discussion of Biases\n\nMore Information Needed\n\n### Other Known Limitations\n\nMore Information Needed\n\n## Additional Information\n\n### Dataset Curators\n\nThis dataset was shared by [@crowdflower](https://kaggle.com/crowdflower)\n\n### Licensing Information\n\nThe license for this dataset is cc-by-nc-sa-4.0\n\n### Citation Information\n\n```bibtex\nMore Information Needed\n```\n\n### Contributions\n\nMore Information Needed\n",
+    "canadian_news.txt": "# Dataset Card for \"financial_news_sentiment\"\n\nManually validated sentiment for ~2000 Canadian news articles.\n\nThe dataset also include a column topic which contains one of the following value:\n* acquisition\n* other\n* quaterly financial release\n* appointment to new position\n* dividend\n* corporate update\n* drillings results\n* conference\n* share repurchase program\n* grant of stocks\n\nThis was generated automatically using a zero-shot classification model and **was not** reviewed manually.\n",
+    "climate.txt": "### Dataset Summary\n\nWe introduce an expert-annotated dataset for classifying climate-related sentiment of climate-related paragraphs in corporate disclosures.\n\n### Supported Tasks and Leaderboards\n\nThe dataset supports a ternary sentiment classification task of whether a given climate-related paragraph has sentiment opportunity, neutral, or risk.\n\n### Languages\n\nThe text in the dataset is in English.\n\n## Dataset Structure\n\n### Data Instances\n\n```\n{\n  'text': '− Scope 3: Optional scope that includes indirect emissions associated with the goods and services supply chain produced outside the organization. Included are emissions from the transport of products from our logistics centres to stores (downstream) performed by external logistics operators (air, land and sea transport) as well as the emissions associated with electricity consumption in franchise stores.',\n  'label': 1\n}\n```\n\n### Data Fields\n\n- text: a climate-related paragraph extracted from corporate annual reports and sustainability reports\n- label: the label (0 -> risk, 1 -> neutral, 2 -> opportunity)\n\n### Data Splits\n\nThe dataset is split into:\n- train: 1,000\n- test: 320\n\n## Dataset Creation\n\n### Curation Rationale\n\nMore Information Needed\n\n### Source Data\n\n#### Initial Data Collection and Normalization\n\nOur dataset contains climate-related paragraphs extracted from financial disclosures by firms. We collect text from corporate annual reports and sustainability reports.\n\nFor more information regarding our sample selection, please refer to the Appendix of our paper (see [citation](#citation-information)).\n\n#### Who are the source language producers?\n\nMainly large listed companies.\n\n### Annotations\n\n#### Annotation process\n\nFor more information on our annotation process and annotation guidelines, please refer to the Appendix of our paper (see [citation](#citation-information)).\n\n#### Who are the annotators?\n\nThe authors and students at Universität Zürich and Friedrich-Alexander-Universität Erlangen-Nürnberg with majors in finance and sustainable finance.\n\n### Personal and Sensitive Information\n\nSince our text sources contain public information, no personal and sensitive information should be included.\n\n## Considerations for Using the Data\n\n### Social Impact of Dataset\n\nMore Information Needed\n\n### Discussion of Biases\n\nMore Information Needed\n\n### Other Known Limitations\n\nMore Information Needed\n\n## Additional Information\n\n### Dataset Curators\n\n- Julia Anna Bingler\n- Mathias Kraus\n- Markus Leippold\n- Nicolas Webersinke\n\n### Licensing Information\n\nThis dataset is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International license (cc-by-nc-sa-4.0). To view a copy of this license, visit [creativecommons.org/licenses/by-nc-sa/4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).\n\nIf you are interested in commercial use of the dataset, please contact [markus.leippold@bf.uzh.ch](mailto:markus.leippold@bf.uzh.ch).\n\n### Citation Information\n\n```bibtex\n@techreport{bingler2023cheaptalk,\n    title={How Cheap Talk in Climate Disclosures Relates to Climate Initiatives, Corporate Emissions, and Reputation Risk},\n    author={Bingler, Julia and Kraus, Mathias and Leippold, Markus and Webersinke, Nicolas},\n    type={Working paper},\n    institution={Available at SSRN 3998435},\n    year={2023}\n}\n```\n\n### Contributions\n\nThanks to [@webersni](https://github.com/webersni) for adding this dataset.\n",
+    "financial_tweets.txt": "### Dataset Description\n\nThe Twitter Financial News dataset is an English-language dataset containing an annotated corpus of finance-related tweets. This dataset is used to classify finance-related tweets for their sentiment.\n\n1. The dataset holds 11,932 documents annotated with 3 labels:\n\n```python\nsentiments = {\n    \"LABEL_0\": \"Bearish\", \n    \"LABEL_1\": \"Bullish\", \n    \"LABEL_2\": \"Neutral\"\n}  \n```\n\nThe data was collected using the Twitter API. The current dataset supports the multi-class classification task.\n\n### Task: Sentiment Analysis\n\n# Data Splits\nThere are 2 splits: train and validation. Below are the statistics:\n\n| Dataset Split | Number of Instances in Split                |\n| ------------- | ------------------------------------------- |\n| Train         | 9,938                                       |\n| Validation    | 2,486                                       |\n\n\n# Licensing Information\nThe Twitter Financial Dataset (sentiment) version 1.0.0 is released under the MIT License.\n",
+    "finbert_news.txt": "# FinBERT-financial-news-data\n\nThe sentence-level sentiment training data behind\n[`gamug/FinBERT-financial-news`](https://huggingface.co/gamug/FinBERT-financial-news) --\n5,865 sentences from real, English-language financial-news articles (2010s-2020s), each\nlabeled `positive`/`negative`/`neutral` from an investor/price-impact perspective by an LLM\n(DeepSeek `deepseek-chat`, temperature 0, one sentence at a time, in isolation).\n\n## Why this exists\n\nPublished as the direct counterpart to the model it trains, so the model's own claims about\nits training data are independently checkable rather than only asserted in a model card.\n\n## v2 (2026-09-14): rebalanced\n\n**v1 of this dataset (same day) was 56.1% neutral / 22.8% negative / 21.1% positive across\n`train`/`validation`/`test` combined -- never a deliberate target.** It fell out of drawing\nsentences from this project's own LLM-as-judge eval harness's sampling pool (stratified on\nprediction *confidence*, not on label ratio), on top of real financial news skewing\nneutral/factual. Nothing in the original training procedure corrected for it: model\nselection used macro F1 (equal per-class weight, but only at evaluation time, not in the\ntraining data itself), and the train/validation/test split was stratified to *match* the\nsource distribution, not rebalance it.\n\n**This version downsamples `neutral`** to 1,321 -- the size of the larger minority class\n(`negative`) -- keeping every `positive`/`negative` sentence untouched. Which 1,321 of the\noriginal 3,256 `neutral` sentences survive is not a random cut: each was ranked by cosine\nsimilarity to the `neutral` class's own TF-IDF centroid, and the most representative\n(closest to centroid) were kept, the most atypical/outlier ones dropped\n(`scripts/rebalance_sentiment_data_2026_09_14.py`).\n\n| | v1 (2026-09-14, this same day) | **v2 (this version)** |\n|---|---|---|\n| neutral | 3,256 (56.1%) | **1,321 (34.2%)** |\n| negative | 1,321 (22.8%) | 1,321 (34.2%) |\n| positive | 1,223 (21.1%) | 1,223 (31.6%) |\n| total (train+val+test) | 5,800 | 3,865 |\n\n`idiom_probe` (100 rows, held out of training) is unchanged in both versions.\n\n## Splits\n\n- **`train`** (3,093) / **`validation`** (386) / **`test`** (386) -- the exact 80/10/10,\n  per-label-stratified split (seed 42) `src/train_sentiment.py` actually trained and evaluated\n  on for this version, reproduced here via that script's own split function, not re-derived.\n- **`idiom_probe`** (100 rows) -- **held out of training entirely**, used only to measure a\n  specific fix directly (see the model card's \"Idiom probe\" evaluation table). Never appears\n  in `train`/`validation`/`test`.\n\n## Fields\n\n- `sentence` -- the labeled sentence, extracted from a real financial-news article's body text.\n- `label` -- `positive` / `negative` / `neutral`.\n- `article_id` -- this project's own internal source-article id (`news_nlp` `articles.id`),\n  included for provenance/traceability; meaningless outside that project's own database, not a\n  public identifier.\n\n## Composition (pre-rebalance sourcing, still applies to every row kept)\n\n- **Base draw**: split from real financial-news article bodies already sampled across this\n  project's own LLM-as-judge sentiment evaluation runs (stratified sampling, not a fresh\n  uniform draw).\n- **Idiom-family augmentation round**: added after a spot-check of the first published model\n  version found it still mislabeled sentences like \"Amazon and Alphabet crushed earnings\" as\n  negative. A targeted mining pass scanned the full ~480k-article source corpus for the same\n  idiom family (crushed/smashed/trounced/clobbered/routed/walloped/demolished/hammered +\n  earnings/estimate/guidance/consensus/stock context) and labeled more sentences the same way\n  -- covering both directions explicitly, since the idiom family is genuinely ambiguous\n  (\"Nvidia stock **got crushed**\" is negative; \"Meta **crushed** its earnings estimates\" is\n  positive).\n\n**Important limitation**: these labels are LLM-generated (silver-standard), not\nhuman-annotated ground truth -- not independently verified against a human-labeled reference\nset, beyond a manual spot-check of a 20-sentence sample of the idiom probe. Treat this as\n\"one specific LLM's sentence-level judgment,\" not an absolute-truth label set -- the same\ncaveat this project applies to every LLM-as-judge number in its own evaluation docs.\n\n**Selection caveat**: the TF-IDF-centroid method selects for *lexical* typicality (surface\nwording close to the class's average), not necessarily semantic/topical diversity -- it could\nin principle concentrate the kept `neutral` sentences around one common phrasing pattern\nrather than spreading across the full range of neutral financial-news content. Not measured\ndirectly here; the retrained model's own per-class metrics (linked below) are the real test\nof whether this mattered.\n\n## Source and license\n\nSentences are excerpts from real, third-party financial-news article bodies; the underlying\narticles themselves are not redistributed here, only these derived per-sentence excerpts and\ntheir LLM-generated labels, for research/reproducibility -- the same scope the model card\nbuilt on this data discloses for its own training-data license note.\n\nReleased under **CC-BY-NC-4.0**, matching the model this data trains\n([`gamug/FinBERT-financial-news`](https://huggingface.co/gamug/FinBERT-financial-news)):\nattribution required, non-commercial use only.\n\n## Related\n\n- Model: [`gamug/FinBERT-financial-news`](https://huggingface.co/gamug/FinBERT-financial-news)\n- Base checkpoint: [`ProsusAI/finbert`](https://huggingface.co/ProsusAI/finbert)\n- Pipeline this model serves: [`portfolio-nlp`](https://github.com/gamug/portfolio-nlp)\n",
+    "sentivent.txt": "## What SENTiVENT Provides\n\nSENTiVENT is intended for reproducible evaluation of information extraction and implicit sentiment in financial news.\n\n- Expert annotations for economic events, event arguments, sentiment expressions, sentiment targets, and event-implied sentiment.\n- A joint document-level target that links what happened, who or what it involved, and whether the news implies positive or negative sentiment.\n- Stable train/dev/test splits matching the SENTiVENT papers for benchmark comparison.\n- Ready-to-load document, sentence, token-label, ABSA, TextEE, UIE, OneIE, OmniEvent, DyGIE++, and LLM-evaluation views.\n\nImplicit sentiment captures cases where factual business-news content changes a reader-investor's attitude toward a company, asset, person, product, or event because readers know what is desirable or undesirable in financial markets, even without words like `great` or `bad`.\nImplicit sentiment in financial news is challenging because articles are written objectively and the evidence is lexically diverse and requires common-sense world knowledge to resolve.\n\n## Uses\n\nSENTiVENT is intended for researchers and ML practitioners evaluating financial NLP systems, information extraction models, sentiment models, and LLM agents on human-annotated financial news. The corpus covers English company-specific business-news articles about 30 S&P 500 companies from June 2016-May 2017, so results may not transfer directly to other languages, later market periods, informal text, non-US companies, or financial-advice settings.\n\nThe anonymized raw WebAnno/UIMA XMI source export is included under `raw_webanno_export/` for users who need the original annotation files. It is a source artifact, not a recommended modeling or evaluation config.\n\n## Corpus And Annotations\n\nSENTiVENT contains company-specific English financial news about 30 S&P 500 companies from June 2016-May 2017. Articles were selected from diverse online business-news sources for sector balance, temporal spread, topical diversity, source quality, and suitability for detailed linguistic annotation; duplicate, low-relevance, templated, and non-company-specific items were removed.\n\nThe annotations cover ACE/ERE-style economic events and implicit economic sentiment in one joint layer: event triggers, event types/subtypes, participants, fillers, event coreference, event attributes, sentiment expressions, entity/aspect/event targets, polarity, and event-implied sentiment.\n\nThe holdout test set is a gold-standard expert-adjudicated reference set from a three-annotator agreement study. Reported agreement is almost-perfect for event main type (Fleiss kappa=0.877, Krippendorff alpha=0.874), substantial for event full type/subtype (kappa=0.813, alpha=0.809), and substantial for directly annotated sentiment polarity (kappa=0.778, alpha=0.782).\n\n| Item | Total | Train/Dev | Test |\n| --- | ---: | --- | ---: |\n| documents | 288 | 228 train / 30 dev | 30 |\n| sentences | 6,883 | 5,475 train / 681 dev | 727 |\n| tokens | 170,398 | 135,317 train / 17,955 dev | 17,126 |\n| event mentions | 6,245 | 4,636 train / 625 dev | 984 |\n| event arguments | 13,780 | 10,135 train / 1,346 dev | 2,299 |\n| participant arguments | 10,581 | 7,751 train / 1,048 dev | 1,782 |\n| filler arguments | 3,199 | 2,384 train / 298 dev | 517 |\n| event coreference links | 1,364 | 1,021 train / 125 dev | 218 |\n| event type labels | 18 | - | - |\n| event subtype labels | 42 | - | - |\n| sentiment expressions | 3,669 | 2,954 train / 387 dev | 328 |\n| sentiment-target tuples | 4,429 | 3,531 train / 483 dev | 415 |\n| event-sentiment links | 102 | 71 train / 11 dev | 20 |\n\n## Citation and License\n\nIf you use SENTiVENT, please cite the dataset itself:\n\n```bibtex\n@dataset{jacobs2020sentivent,\n  title={SENTiVENT Bench: Economic Events and Implicit Sentiment in Financial News},\n  author={Jacobs, Gilles},\n  publisher={OSF},\n  year={2020},\n  version={1.1},\n  doi={10.17605/OSF.IO/8JEC2},\n  url={https://doi.org/10.17605/OSF.IO/8JEC2}\n}\n```\n",
+    "xlm_t.txt": "### Dataset Summary\n\nTweet Sentiment Multilingual consists of sentiment analysis dataset on Twitter in 8 different lagnuages.\n\n- arabic\n- english\n- french\n- german\n- hindi\n- italian\n- portuguese\n- spanish\n\n### Supported Tasks and Leaderboards\n\n- `text_classification`: The dataset can be trained using a SentenceClassification model from HuggingFace transformers.\n\n## Dataset Structure\n\n### Data Instances\n\nAn instance from `sentiment` config:\n\n```\n{'label': 2, 'text': '\"QT @user In the original draft of the 7th book, Remus Lupin survived the Battle of Hogwarts. #HappyBirthdayRemusLupin\"'}\n```\n\n### Data Fields\n\nFor `sentiment` config:\n\n- `text`: a `string` feature containing the tweet.\n\n- `label`: an `int` classification label with the following mapping:\n\n    `0`: negative\n\n    `1`: neutral\n\n    `2`: positive\n\n\n### Data Splits\n\n\n- arabic\n- english\n- french\n- german\n- hindi\n- italian\n- portuguese\n- spanish\n\n| name            | train | validation | test  |\n| --------------- | ----- | ---------- | ----- |\n| arabic          | 1838  | 323        | 869   |\n| english         | 1838  | 323        | 869   |\n| french          | 1838  | 323        | 869   |\n| german          | 1838  | 323        | 869   |\n| hindi           | 1838  | 323        | 869   |\n| italian         | 1838  | 323        | 869   |\n| portuguese      | 1838  | 323        | 869   |\n| spanish         | 1838  | 323        | 869   |\n\n### Dataset Curators\n\nFrancesco Barbieri, Jose Camacho-Collados, Luis Espiinosa-Anke and Leonardo Neves through Cardiff NLP.\n\n### Licensing Information\n\n[Creative Commons Attribution 3.0 Unported License](https://groups.google.com/g/semevaltweet/c/k5DDcvVb_Vo/m/zEOdECFyBQAJ), and all of the datasets require complying with Twitter [Terms Of Service](https://twitter.com/tos) and Twitter API [Terms Of Service](https://developer.twitter.com/en/developer-terms/agreement-and-policy)\n\n\n### Citation Information\n\n```\n@inproceedings{barbieri-etal-2022-xlm,\n    title = \"{XLM}-{T}: Multilingual Language Models in {T}witter for Sentiment Analysis and Beyond\",\n    author = \"Barbieri, Francesco  and\n      Espinosa Anke, Luis  and\n      Camacho-Collados, Jose\",\n    booktitle = \"Proceedings of the Thirteenth Language Resources and Evaluation Conference\",\n    month = jun,\n    year = \"2022\",\n    address = \"Marseille, France\",\n    publisher = \"European Language Resources Association\",\n    url = \"https://aclanthology.org/2022.lrec-1.27\",\n    pages = \"258--266\",\n    abstract = \"Language models are ubiquitous in current NLP, and their multilingual capacity has recently attracted considerable attention. However, current analyses have almost exclusively focused on (multilingual variants of) standard benchmarks, and have relied on clean pre-training and task-specific corpora as multilingual signals. In this paper, we introduce XLM-T, a model to train and evaluate multilingual language models in Twitter. In this paper we provide: (1) a new strong multilingual baseline consisting of an XLM-R (Conneau et al. 2020) model pre-trained on millions of tweets in over thirty languages, alongside starter code to subsequently fine-tune on a target task; and (2) a set of unified sentiment analysis Twitter datasets in eight different languages and a XLM-T model trained on this dataset.\",\n}\n```\n"
+  },
+  "order_seed": 42,
+  "jobs": [
+    [
+      "finbert_news.txt",
+      "A",
+      2
+    ],
+    [
+      "finbert_news.txt",
+      "A",
+      1
+    ],
+    [
+      "climate.txt",
+      "A",
+      2
+    ],
+    [
+      "sentivent.txt",
+      "B",
+      1
+    ],
+    [
+      "xlm_t.txt",
+      "B",
+      2
+    ],
+    [
+      "canadian_news.txt",
+      "A",
+      2
+    ],
+    [
+      "canadian_news.txt",
+      "B",
+      1
+    ],
+    [
+      "climate.txt",
+      "B",
+      2
+    ],
+    [
+      "financial_tweets.txt",
+      "A",
+      2
+    ],
+    [
+      "climate.txt",
+      "B",
+      1
+    ],
+    [
+      "xlm_t.txt",
+      "A",
+      1
+    ],
+    [
+      "financial_tweets.txt",
+      "A",
+      1
+    ],
+    [
+      "finbert_news.txt",
+      "B",
+      2
+    ],
+    [
+      "financial_tweets.txt",
+      "B",
+      2
+    ],
+    [
+      "xlm_t.txt",
+      "B",
+      1
+    ],
+    [
+      "airline.txt",
+      "B",
+      1
+    ],
+    [
+      "financial_tweets.txt",
+      "B",
+      1
+    ],
+    [
+      "airline.txt",
+      "A",
+      2
+    ],
+    [
+      "finbert_news.txt",
+      "B",
+      1
+    ],
+    [
+      "xlm_t.txt",
+      "A",
+      2
+    ],
+    [
+      "canadian_news.txt",
+      "A",
+      1
+    ],
+    [
+      "sentivent.txt",
+      "A",
+      2
+    ],
+    [
+      "canadian_news.txt",
+      "B",
+      2
+    ],
+    [
+      "climate.txt",
+      "A",
+      1
+    ],
+    [
+      "sentivent.txt",
+      "B",
+      2
+    ],
+    [
+      "airline.txt",
+      "A",
+      1
+    ],
+    [
+      "airline.txt",
+      "B",
+      2
+    ],
+    [
+      "sentivent.txt",
+      "A",
+      1
+    ]
+  ],
+  "questions": [
+    "What is the source of the data?",
+    "When was the data collected?",
+    "What do the labels mean?",
+    "How were the labels assigned?",
+    "What is one limitation explicitly stated in the card?"
+  ],
+  "wording": "rephrased"
+}
