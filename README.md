@@ -40,18 +40,34 @@ TweetEval shared an English data source.
 
 ## Rerun the experiment (optional)
 
+### Model and environment
+
+- Python 3.9 or later
+- Ollama 0.40.21 (version used in this study)
+- Model: Qwen2.5-7B-Instruct (`qwen2.5:7b`)
+- Temperature: 0.2
+- Context window: 8,192 tokens
+- Maximum output: 1,024 tokens per call
+
+### Run the batches
+
 Preview the first batch without installing Ollama.
 
 ```sh
 python run_experiment.py --cards cards --dry-run
 ```
 
-To generate new replies, install and start Ollama, then run the commands
-below. Each command runs prompts A and B twice per card and saves a new
-batch in `reruns/`. The original runs used Ollama 0.40.21.
+To generate new replies, install [Ollama](https://ollama.com/download),
+start the application, and download the model.
 
 ```sh
 ollama pull qwen2.5:7b
+```
+
+Run the following commands from the repository root. Each command runs
+prompts A and B twice per card and saves a new batch in `reruns/`.
+
+```sh
 python run_experiment.py --cards cards --wording original --out reruns
 python run_experiment.py --cards cards --wording rephrased --out reruns
 python run_experiment.py --cards cards_followup --wording original --out reruns
