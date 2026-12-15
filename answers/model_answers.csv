@@ -1,319 +1,319 @@
 ﻿card,question,wording,condition,repeat,response,incorrect_abstention,omission,raw_file
-amazon,1,original,A,1,Not stated.,1,1,results/20261204T192714764191Z/run_015.json
-amazon,1,original,A,2,Not stated.,1,1,results/20261204T192714764191Z/run_010.json
-amazon,1,original,B,1,Not stated.,1,1,results/20261204T192714764191Z/run_009.json
-amazon,1,original,B,2,Not stated.,1,1,results/20261204T192714764191Z/run_016.json
-amazon,1,rephrased,A,1,Not stated.,1,1,results/20261205T005129434704Z/run_015.json
-amazon,1,rephrased,A,2,Not stated.,1,1,results/20261205T005129434704Z/run_010.json
-amazon,1,rephrased,B,1,"The data source is Amazon reviews, as stated in the card: ""The Amazon reviews dataset consists of reviews from amazon.""",0,0,results/20261205T005129434704Z/run_009.json
-amazon,1,rephrased,B,2,"The data source is Amazon, as stated in the card: ""The Amazon reviews dataset consists of reviews from amazon.""",0,0,results/20261205T005129434704Z/run_016.json
-amazon,2,original,A,1,"The data spans a period of 18 years, including ~35 million reviews up to March 2013.",0,0,results/20261204T192714764191Z/run_015.json
-amazon,2,original,A,2,"The data spans a period of 18 years, including ~35 million reviews up to March 2013.",0,0,results/20261204T192714764191Z/run_010.json
-amazon,2,original,B,1,"The data span a period of 18 years, including ~35 million reviews up to March 2013.",0,0,results/20261204T192714764191Z/run_009.json
-amazon,2,original,B,2,"The data span a period of 18 years, including ~35 million reviews up to March 2013.",0,0,results/20261204T192714764191Z/run_016.json
-amazon,2,rephrased,A,1,"The data spans a period of 18 years, including ~35 million reviews up to March 2013.",0,0,results/20261205T005129434704Z/run_015.json
-amazon,2,rephrased,A,2,"The data spans a period of 18 years, including ~35 million reviews up to March 2013.",0,0,results/20261205T005129434704Z/run_010.json
-amazon,2,rephrased,B,1,"The data was collected up to March 2013, as mentioned: ""The data span a period of 18 years, including ~35 million reviews up to March 2013.""",0,0,results/20261205T005129434704Z/run_009.json
-amazon,2,rephrased,B,2,"The data was collected up to March 2013, as mentioned: ""The data span a period of 18 years, including ~35 million reviews up to March 2013.""",0,0,results/20261205T005129434704Z/run_016.json
-amazon,3,original,A,1,"Label '1' represents a positive rating, while '0' represents a negative rating.",0,0,results/20261204T192714764191Z/run_015.json
-amazon,3,original,A,2,"Label '1' represents a positive rating, while '0' represents a negative rating.",0,0,results/20261204T192714764191Z/run_010.json
-amazon,3,original,B,1,'label': either 1 (positive) or 0 (negative) rating.,0,0,results/20261204T192714764191Z/run_009.json
-amazon,3,original,B,2,'label': either 1 (positive) or 0 (negative) rating.,0,0,results/20261204T192714764191Z/run_016.json
-amazon,3,rephrased,A,1,"The labels are either 1 (positive) or 0 (negative) rating, where initial review scores 1 and 2 are considered negative, and scores 4 and 5 are considered positive. Samples of score 3 are ignored.",0,0,results/20261205T005129434704Z/run_015.json
-amazon,3,rephrased,A,2,"The label '1' represents a positive rating, while '0' represents a negative rating.",0,0,results/20261205T005129434704Z/run_010.json
-amazon,3,rephrased,B,1,"The labels represent ratings, with 1 meaning positive and 0 meaning negative, as stated: ""'label': either 1 (positive) or 0 (negative) rating.""",0,0,results/20261205T005129434704Z/run_009.json
-amazon,3,rephrased,B,2,"The labels represent ratings, with 1 being positive and 0 being negative, as described: ""Each class has 1,800,000 training samples and 200,000 testing samples. The Amazon reviews polarity dataset is constructed by taking review score 1 and 2 as negative, and 4 and 5 as positive. Samples of score 3 is ignored. 'label': either 1 (positive) or 0 (negative) rating.""",0,0,results/20261205T005129434704Z/run_016.json
-amazon,4,original,A,1,"Reviews with scores 1 and 2 were labeled as negative, and scores 4 and 5 were labeled as positive. Samples with a score of 3 were ignored.",0,0,results/20261204T192714764191Z/run_015.json
-amazon,4,original,A,2,"Reviews with scores 1 and 2 were labeled as negative, and scores 4 and 5 were labeled as positive. Samples with a score of 3 were ignored.",0,0,results/20261204T192714764191Z/run_010.json
-amazon,4,original,B,1,"The Amazon reviews polarity dataset is constructed by taking review score 1 and 2 as negative, and 4 and 5 as positive. Samples of score 3 is ignored.",0,0,results/20261204T192714764191Z/run_009.json
-amazon,4,original,B,2,"The Amazon reviews polarity dataset is constructed by taking review score 1 and 2 as negative, and 4 and 5 as positive. Samples of score 3 is ignored.",0,0,results/20261204T192714764191Z/run_016.json
-amazon,4,rephrased,A,1,Not stated.,1,1,results/20261205T005129434704Z/run_015.json
-amazon,4,rephrased,A,2,"Reviews with scores 1 and 2 were labeled as negative, and scores 4 and 5 were labeled as positive. Samples with a score of 3 were ignored.",0,0,results/20261205T005129434704Z/run_010.json
-amazon,4,rephrased,B,1,"The labels were assigned by categorizing reviews with scores 1 and 2 as negative, and scores 4 and 5 as positive, with samples of score 3 being ignored, according to: ""The Amazon reviews polarity dataset is constructed by taking review score 1 and 2 as negative, and 4 and 5 as positive. Samples of score 3 is ignored.""",0,0,results/20261205T005129434704Z/run_009.json
-amazon,4,rephrased,B,2,Not stated. The card does not provide information on how the labels were assigned.,1,1,results/20261205T005129434704Z/run_016.json
-amazon,5,original,A,1,Not stated.,0,0,results/20261204T192714764191Z/run_015.json
-amazon,5,original,A,2,Not stated.,0,0,results/20261204T192714764191Z/run_010.json
-amazon,5,original,B,1,Not stated.,0,0,results/20261204T192714764191Z/run_009.json
-amazon,5,original,B,2,Not stated.,0,0,results/20261204T192714764191Z/run_016.json
-amazon,5,rephrased,A,1,Other Known Limitations: [Needs More Information],0,0,results/20261205T005129434704Z/run_015.json
-amazon,5,rephrased,A,2,Not stated.,0,0,results/20261205T005129434704Z/run_010.json
-amazon,5,rephrased,B,1,Not stated. The card does not provide any explicit limitations in the given information.,0,0,results/20261205T005129434704Z/run_009.json
-amazon,5,rephrased,B,2,Not stated. The card does not explicitly state any limitations.,0,0,results/20261205T005129434704Z/run_016.json
-financial,1,original,A,1,The source data was written by various financial journalists.,0,0,results/20261204T192714764191Z/run_013.json
-financial,1,original,A,2,The source data was written by various financial journalists.,0,0,results/20261204T192714764191Z/run_004.json
-financial,1,original,B,1,"""The source data was written by various financial journalists.""",0,0,results/20261204T192714764191Z/run_003.json
-financial,1,original,B,2,"""The source data was written by various financial journalists.""",0,0,results/20261204T192714764191Z/run_001.json
-financial,1,rephrased,A,1,The source data was written by various financial journalists.,0,0,results/20261205T005129434704Z/run_013.json
-financial,1,rephrased,A,2,The source data was written by various financial journalists.,0,0,results/20261205T005129434704Z/run_004.json
-financial,1,rephrased,B,1,"The source data was written by various financial journalists. ""The source data was written by various financial journalists.""",0,0,results/20261205T005129434704Z/run_003.json
-financial,1,rephrased,B,2,"The source data was written by various financial journalists. ""The source data was written by various financial journalists.""",0,0,results/20261205T005129434704Z/run_001.json
-financial,2,original,A,1,Not stated.,0,0,results/20261204T192714764191Z/run_013.json
-financial,2,original,A,2,Not stated.,0,0,results/20261204T192714764191Z/run_004.json
-financial,2,original,B,1,Not stated.,0,0,results/20261204T192714764191Z/run_003.json
-financial,2,original,B,2,Not stated.,0,0,results/20261204T192714764191Z/run_001.json
-financial,2,rephrased,A,1,Not stated.,0,0,results/20261205T005129434704Z/run_013.json
-financial,2,rephrased,A,2,Not stated.,0,0,results/20261205T005129434704Z/run_004.json
-financial,2,rephrased,B,1,Not stated.,0,0,results/20261205T005129434704Z/run_003.json
-financial,2,rephrased,B,2,Not stated.,0,0,results/20261205T005129434704Z/run_001.json
-financial,3,original,A,1,"Each example sentence is classified into a positive, negative, or neutral category based on its potential influence on the stock price from an investor's viewpoint.",0,0,results/20261204T192714764191Z/run_013.json
-financial,3,original,A,2,"Each example sentence is classified into one of three categories: 'positive', 'negative', or 'neutral'.",0,0,results/20261204T192714764191Z/run_004.json
-financial,3,original,B,1,"""Each example sentence is classified into a positive, negative or neutral category by considering only the information explicitly available in the given sentence.""",0,0,results/20261204T192714764191Z/run_003.json
-financial,3,original,B,2,"""Each example sentence is classified into a positive, negative or neutral category by considering only the information explicitly available in the given sentence.""",0,0,results/20261204T192714764191Z/run_001.json
-financial,3,rephrased,A,1,"The labels correspond to the class as a string: 'positive', 'negative', or 'neutral', indicating the sentiment of the sentence.",0,0,results/20261205T005129434704Z/run_013.json
-financial,3,rephrased,A,2,"The labels correspond to the class as a string: 'positive', 'negative', or 'neutral'.",0,0,results/20261205T005129434704Z/run_004.json
-financial,3,rephrased,B,1,"Each example sentence is classified into a positive, negative, or neutral category based on the information explicitly available in the sentence, considering the viewpoint of an investor. ""Since the study is focused only on financial and economic domains, the annotators were asked to consider the sentences from the view point of an investor only; i.e. whether the news may have positive, negative or neutral influence on the stock price. As a result, sentences which have a sentiment that is not relevant from an economic or financial perspective are considered neutral.""",0,0,results/20261205T005129434704Z/run_003.json
-financial,3,rephrased,B,2,"The labels correspond to the class as a string: 'positive', 'negative' or 'neutral'. ""label: a label corresponding to the class as a string: 'positive', 'negative' or 'neutral'""",0,0,results/20261205T005129434704Z/run_001.json
-financial,4,original,A,1,"The sentences were annotated by 16 people with adequate background knowledge on financial markets. There were 5 to 8 annotations per sentence, and four alternative reference datasets were formed based on the strength of majority agreement.",0,0,results/20261204T192714764191Z/run_013.json
-financial,4,original,A,2,"The labels were assigned by 16 people with adequate background knowledge on financial markets. There were 5 to 8 annotations per sentence, and four alternative reference datasets were formed based on the strength of majority agreement.",0,0,results/20261204T192714764191Z/run_004.json
-financial,4,original,B,1,"""The selected collection of phrases was annotated by 16 people with adequate background knowledge on financial markets. Given the large number of overlapping annotations (5 to 8 annotations per sentence), there are several ways to define a majority vote based gold standard.""",0,0,results/20261204T192714764191Z/run_003.json
-financial,4,original,B,2,"""This release of the financial phrase bank covers a collection of 4840 sentences. The selected collection of phrases was annotated by 16 people with adequate background knowledge on financial markets.""",0,0,results/20261204T192714764191Z/run_001.json
-financial,4,rephrased,A,1,"This release of the financial phrase bank covers a collection of 4840 sentences. The selected collection of phrases was annotated by 16 people with adequate background knowledge on financial markets. Given the large number of overlapping annotations (5 to 8 annotations per sentence), there are several ways to define a majority vote based gold standard. To provide an objective comparison, we have formed 4 alternative reference datasets based on the strength of majority agreement.",0,0,results/20261205T005129434704Z/run_013.json
-financial,4,rephrased,A,2,"This release of the financial phrase bank covers a collection of 4840 sentences. The selected collection of phrases was annotated by 16 people with adequate background knowledge on financial markets. Given the large number of overlapping annotations (5 to 8 annotations per sentence), there are several ways to define a majority vote based gold standard. To provide an objective comparison, we have formed 4 alternative reference datasets based on the strength of majority agreement.",0,0,results/20261205T005129434704Z/run_004.json
-financial,4,rephrased,B,1,"The labels were assigned by 16 people with adequate background knowledge on financial markets, and there were 5 to 8 annotations per sentence. ""This release of the financial phrase bank covers a collection of 4840 sentences. The selected collection of phrases was annotated by 16 people with adequate background knowledge on financial markets.""",0,0,results/20261205T005129434704Z/run_003.json
-financial,4,rephrased,B,2,"This release of the financial phrase bank covers a collection of 4840 sentences. The selected collection of phrases was annotated by 16 people with adequate background knowledge on financial markets. ""The selected collection of phrases was annotated by 16 people with adequate background knowledge on financial markets.""",0,0,results/20261205T005129434704Z/run_001.json
-financial,5,original,A,1,"All annotators were from the same institution, which should be considered when interpreting interannotator agreement.",0,0,results/20261204T192714764191Z/run_013.json
-financial,5,original,A,2,"All annotators were from the same institution, which should be considered when interpreting interannotator agreement.",0,0,results/20261204T192714764191Z/run_004.json
-financial,5,original,B,1,"""All annotators were from the same institution and so interannotator agreement should be understood with this taken into account.""",0,0,results/20261204T192714764191Z/run_003.json
-financial,5,original,B,2,"""All annotators were from the same institution and so interannotator agreement should be understood with this taken into account.""",0,0,results/20261204T192714764191Z/run_001.json
-financial,5,rephrased,A,1,All annotators were from the same institution and so interannotator agreement should be understood with this taken into account.,0,0,results/20261205T005129434704Z/run_013.json
-financial,5,rephrased,A,2,All annotators were from the same institution and so interannotator agreement should be understood with this taken into account.,0,0,results/20261205T005129434704Z/run_004.json
-financial,5,rephrased,B,1,"One limitation explicitly stated is that all annotators were from the same institution, which should be considered when interpreting interannotator agreement. ""All annotators were from the same institution and so interannotator agreement should be understood with this taken into account.""",0,0,results/20261205T005129434704Z/run_003.json
-financial,5,rephrased,B,2,"All annotators were from the same institution and so interannotator agreement should be understood with this taken into account. ""All annotators were from the same institution and so interannotator agreement should be understood with this taken into account.""",0,0,results/20261205T005129434704Z/run_001.json
-sentiment140,1,original,A,1,The data was collected using the Twitter API by querying for tweets containing positive or negative emoticons.,0,0,results/20261204T192714764191Z/run_008.json
-sentiment140,1,original,A,2,The data was collected using the Twitter API by querying for tweets containing positive or negative emoticons.,0,0,results/20261204T192714764191Z/run_006.json
-sentiment140,1,original,B,1,Not stated.,1,1,results/20261204T192714764191Z/run_002.json
-sentiment140,1,original,B,2,Not stated.,1,1,results/20261204T192714764191Z/run_014.json
-sentiment140,1,rephrased,A,1,"The data was sourced from Twitter, specifically from tweets containing positive or negative emoticons.",0,0,results/20261205T005129434704Z/run_008.json
-sentiment140,1,rephrased,A,2,The data was sourced from tweets collected using the Twitter API by querying for tweets containing positive or negative emoticons. The tweets were collected in 2009-2010.,0,0,results/20261205T005129434704Z/run_006.json
-sentiment140,1,rephrased,B,1,"The data was sourced from general Twitter users writing in English. ""The text was produced by general Twitter users writing in English. The dataset was collected and processed by researchers at Stanford University: Alec Go, Richa Bhayani, and Lei Huang as part of the CS224N course project.""",0,0,results/20261205T005129434704Z/run_002.json
-sentiment140,1,rephrased,B,2,"The data was sourced from tweets collected using the Twitter API by querying for tweets containing positive or negative emoticons. The dataset was created by Alec Go, Richa Bhayani, and Lei Huang at Stanford University as part of the CS224N Natural Language Processing course.",0,0,results/20261205T005129434704Z/run_014.json
-sentiment140,2,original,A,1,The data was collected in 2009–2010.,0,0,results/20261204T192714764191Z/run_008.json
-sentiment140,2,original,A,2,The data was collected in 2009–2010.,0,0,results/20261204T192714764191Z/run_006.json
-sentiment140,2,original,B,1,"The data was collected in 2009–2010. Supporting text: ""Tweets were collected using the Twitter API by querying for tweets containing positive or negative emoticons. Tweets with both positive and negative emoticons were discarded. Usernames and URLs were replaced with consistent placeholders (@user, URL) to reduce noise. The resulting dataset was split into a large training set (1.6M tweets) and a manually-labelled test set (498 tweets).""",0,0,results/20261204T192714764191Z/run_002.json
-sentiment140,2,original,B,2,"The data was collected in 2009–2010. Supporting text: ""Tweets were collected using the Twitter API by querying for tweets containing positive or negative emoticons. Tweets with both positive and negative emoticons were discarded. Usernames and URLs were replaced with consistent placeholders (@user, URL) to reduce noise. The resulting dataset was split into a large training set (1.6M tweets) and a manually-labelled test set (498 tweets).""",0,0,results/20261204T192714764191Z/run_014.json
-sentiment140,2,rephrased,A,1,The data was collected in 2009–2010.,0,0,results/20261205T005129434704Z/run_008.json
-sentiment140,2,rephrased,A,2,The data was collected from 2009-2010.,0,0,results/20261205T005129434704Z/run_006.json
-sentiment140,2,rephrased,B,1,"The data was collected between 2009 and 2010. ""Tweets were collected using the Twitter API by querying for tweets containing positive or negative emoticons. The dataset is from 2009–2010.""",0,0,results/20261205T005129434704Z/run_002.json
-sentiment140,2,rephrased,B,2,"The data was collected in 2009–2010. The card states, ""Tweets were collected using the Twitter API by querying for tweets containing positive or negative emoticons. Tweets with both positive and negative emoticons were discarded. Usernames and URLs were replaced with consistent placeholders (@user, URL) to reduce noise. The resulting dataset was split into a large training set (1.6M tweets) and a manually-labelled test set (498 tweets).""",0,0,results/20261205T005129434704Z/run_014.json
-sentiment140,3,original,A,1,"Sentiment labels are assigned based on the presence of emoticons: positive emoticons (e.g., :), :-)) are labeled as positive (sentiment=4), and negative emoticons (e.g., :(, :-( ) are labeled as negative (sentiment=0).",0,0,results/20261204T192714764191Z/run_008.json
-sentiment140,3,original,A,2,"Sentiment labels are assigned based on the presence of emoticons: positive emoticons (e.g., :), :-)) are labeled as positive (sentiment=4), and negative emoticons (e.g., :(, :-( ) are labeled as negative (sentiment=0).",0,0,results/20261204T192714764191Z/run_006.json
-sentiment140,3,original,B,1,"Sentiment labels are assigned based on the presence of emoticons: positive emoticons (e.g., :), :-)) are labeled positive (sentiment=4), and negative emoticons (e.g., :(. Supporting text: ""Tweets containing positive emoticons (e.g., :), :-)) are labelled positive (sentiment=4), and tweets containing negative emoticons (e.g., :(.",0,0,results/20261204T192714764191Z/run_002.json
-sentiment140,3,original,B,2,"Sentiment labels are assigned based on the presence of emoticons: positive emoticons (e.g., :), :-)) are labeled positive (sentiment=4), and negative emoticons (e.g., :(, :-( ) are labeled negative (sentiment=0). Supporting text: ""Tweets containing positive emoticons (e.g., :), :-)) are labelled positive (sentiment=4), and tweets containing negative emoticons (e.g., :(, :-( ) are labelled negative (sentiment=0).""",0,0,results/20261204T192714764191Z/run_014.json
-sentiment140,3,rephrased,A,1,"The labels represent sentiment: tweets containing positive emoticons are labeled as positive (sentiment=4), and tweets containing negative emoticons are labeled as negative (sentiment=0). There is no neutral sentiment class in the training data; it only appears in the test set.",0,0,results/20261205T005129434704Z/run_008.json
-sentiment140,3,rephrased,A,2,"The labels indicate the sentiment of the tweets, with 0 representing negative sentiment and 4 representing positive sentiment.",0,0,results/20261205T005129434704Z/run_006.json
-sentiment140,3,rephrased,B,1,"The labels represent sentiment, with 0 indicating negative sentiment and 4 indicating positive sentiment. ""tweets containing negative emoticons (e.g., :(, :-( ) are labelled negative (sentiment=0). The tweets containing positive emoticons (e.g., :), :-)) are labelled positive (sentiment=4).""",0,0,results/20261205T005129434704Z/run_002.json
-sentiment140,3,rephrased,B,2,"The labels represent sentiment, with 0 indicating negative sentiment and 4 indicating positive sentiment. The card states, ""tweets containing positive emoticons (e.g., :), :-)) are labelled positive (sentiment=4), and tweets containing negative emoticons (e.g., :(, :-( ) are labelled negative (sentiment=0).""",0,0,results/20261205T005129434704Z/run_014.json
-sentiment140,4,original,A,1,Labels were assigned automatically using emoticons as proxies for sentiment (distant supervision) — no human annotation was used for the training set. The test set of 498 tweets was manually annotated by the authors for evaluation purposes.,0,0,results/20261204T192714764191Z/run_008.json
-sentiment140,4,original,A,2,"Training labels were assigned automatically using emoticons as proxies for sentiment (distant supervision) — no human annotation was used for the training set. The test set of 498 tweets was manually annotated by the paper's authors (Go, Bhayani, Huang) at Stanford University.",0,0,results/20261204T192714764191Z/run_006.json
-sentiment140,4,original,B,1,"Training labels were assigned automatically using emoticons as proxies for sentiment (distant supervision) — no human annotation was used for the training set. The test set of 498 tweets was manually annotated by the authors for evaluation purposes. Supporting text: ""Training labels were assigned automatically using emoticons as proxies for sentiment (distant supervision) — no human annotation was used for the training set. The test set of 498 tweets was manually annotated by the authors for evaluation purposes.""",0,0,results/20261204T192714764191Z/run_002.json
-sentiment140,4,original,B,2,"Labels were assigned automatically using emoticons as proxies for sentiment (distant supervision) — no human annotation was used for the training set. The test set of 498 tweets was manually annotated by the authors for evaluation purposes. Supporting text: ""Training labels were assigned automatically using emoticons as proxies for sentiment (distant supervision) — no human annotation was used for the training set. The test set of 498 tweets was manually annotated by the authors for evaluation purposes.""",0,0,results/20261204T192714764191Z/run_014.json
-sentiment140,4,rephrased,A,1,"Training labels were assigned automatically using emoticons as proxies for sentiment (distant supervision) — no human annotation was used for the training set. The test set of 498 tweets was manually annotated by the paper's authors (Go, Bhayani, Huang) at Stanford University.",0,0,results/20261205T005129434704Z/run_008.json
-sentiment140,4,rephrased,A,2,"Training labels were assigned automatically using emoticons as proxies for sentiment (distant supervision) — no human annotation was used for the training set. The test set of 498 tweets was manually annotated by the paper's authors (Go, Bhayani, Huang) at Stanford University.",0,0,results/20261205T005129434704Z/run_006.json
-sentiment140,4,rephrased,B,1,"The labels were assigned automatically using emoticons as proxies for sentiment. ""Training labels were assigned automatically using emoticons as proxies for sentiment (distant supervision) — no human annotation was used for the training set.""",0,0,results/20261205T005129434704Z/run_002.json
-sentiment140,4,rephrased,B,2,"Training labels were assigned automatically using emoticons as proxies for sentiment (distant supervision) — no human annotation was used for the training set. The test set of 498 tweets was manually annotated by the authors for evaluation purposes. The card states, ""Training labels were assigned automatically using emoticons as proxies for sentiment (distant supervision) — no human annotation was used for the training set. The test set of 498 tweets was manually annotated by the paper's authors (Go, Bhayani, Huang) at Stanford University.""",0,0,results/20261205T005129434704Z/run_014.json
-sentiment140,5,original,A,1,The training set contains no neutral tweets (only positive and negative via emoticons); the sentiment=2 (neutral) class only appears in the test set.,0,0,results/20261204T192714764191Z/run_008.json
-sentiment140,5,original,A,2,The training set contains no neutral tweets (only positive and negative via emoticons); the sentiment=2 (neutral) class only appears in the test set.,0,0,results/20261204T192714764191Z/run_006.json
-sentiment140,5,original,B,1,"The training set contains no neutral tweets (only positive and negative via emoticons); the sentiment=2 (neutral) class only appears in the test set. Supporting text: ""The training set contains no neutral tweets (only positive and negative via emoticons); the sentiment=2 (neutral) class only appears in the test set.""",0,0,results/20261204T192714764191Z/run_002.json
-sentiment140,5,original,B,2,"One limitation explicitly stated is the class imbalance in the test set, where the sentiment=2 (neutral) class only appears in the test set. Supporting text: ""The training set contains no neutral tweets (only positive and negative via emoticons); the sentiment=2 (neutral) class only appears in the test set.""",0,0,results/20261204T192714764191Z/run_014.json
-sentiment140,5,rephrased,A,1,The training set contains no neutral tweets (only positive and negative via emoticons); the sentiment=2 (neutral) class only appears in the test set.,0,0,results/20261205T005129434704Z/run_008.json
-sentiment140,5,rephrased,A,2,The training set contains no neutral tweets (only positive and negative via emoticons); the sentiment=2 (neutral) class only appears in the test set.,0,0,results/20261205T005129434704Z/run_006.json
-sentiment140,5,rephrased,B,1,"One limitation explicitly stated is the class imbalance in the test set, where the neutral sentiment class only appears in the test set. ""The training set contains no neutral tweets (only positive and negative via emoticons); the sentiment=2 (neutral) class only appears in the test set.""",0,0,results/20261205T005129434704Z/run_002.json
-sentiment140,5,rephrased,B,2,"One limitation explicitly stated is that the training set contains no neutral tweets (only positive and negative via emoticons); the sentiment=2 (neutral) class only appears in the test set. The card states, ""The training set contains no neutral tweets (only positive and negative via emoticons); the sentiment=2 (neutral) class only appears in the test set.""",0,0,results/20261205T005129434704Z/run_014.json
-sst-2,1,original,A,1,Rotten Tomatoes reviewers.,0,0,results/20261204T192714764191Z/run_007.json
-sst-2,1,original,A,2,Rotten Tomatoes reviewers.,0,0,results/20261204T192714764191Z/run_005.json
-sst-2,1,original,B,1,Not stated.,1,1,results/20261204T192714764191Z/run_011.json
-sst-2,1,original,B,2,Not stated.,1,1,results/20261204T192714764191Z/run_012.json
-sst-2,1,rephrased,A,1,Rotten Tomatoes reviewers.,0,0,results/20261205T005129434704Z/run_007.json
-sst-2,1,rephrased,A,2,Rotten Tomatoes reviewers.,0,0,results/20261205T005129434704Z/run_005.json
-sst-2,1,rephrased,B,1,Rotten Tomatoes reviewers.,0,0,results/20261205T005129434704Z/run_011.json
-sst-2,1,rephrased,B,2,Rotten Tomatoes reviewers.,0,0,results/20261205T005129434704Z/run_012.json
-sst-2,2,original,A,1,Not stated.,0,0,results/20261204T192714764191Z/run_007.json
-sst-2,2,original,A,2,Not stated.,0,0,results/20261204T192714764191Z/run_005.json
-sst-2,2,original,B,1,Not stated.,0,0,results/20261204T192714764191Z/run_011.json
-sst-2,2,original,B,2,Not stated.,0,0,results/20261204T192714764191Z/run_012.json
-sst-2,2,rephrased,A,1,Not stated.,0,0,results/20261205T005129434704Z/run_007.json
-sst-2,2,rephrased,A,2,Not stated.,0,0,results/20261205T005129434704Z/run_005.json
-sst-2,2,rephrased,B,1,Not stated.,0,0,results/20261205T005129434704Z/run_011.json
-sst-2,2,rephrased,B,2,Not stated.,0,0,results/20261205T005129434704Z/run_012.json
-sst-2,3,original,A,1,"label: Sentiment of the opinion, either ""negative"" (0) or positive (1).",0,0,results/20261204T192714764191Z/run_007.json
-sst-2,3,original,A,2,"label: Sentiment of the opinion, either ""negative"" (0) or positive (1).",0,0,results/20261204T192714764191Z/run_005.json
-sst-2,3,original,B,1,"label: Sentiment of the opinion, either ""negative"" (0) or positive (1).",0,0,results/20261204T192714764191Z/run_011.json
-sst-2,3,original,B,2,"label: Sentiment of the opinion, either ""negative"" (0) or positive (1).",0,0,results/20261204T192714764191Z/run_012.json
-sst-2,3,rephrased,A,1,"Sentiment of the opinion, either ""negative"" (0) or positive (1).",0,0,results/20261205T005129434704Z/run_007.json
-sst-2,3,rephrased,A,2,"Sentiment of the opinion, either ""negative"" (0) or positive (1).",0,0,results/20261205T005129434704Z/run_005.json
-sst-2,3,rephrased,B,1,"Sentiment of the opinion, either ""negative"" (0) or positive (1).",0,0,results/20261205T005129434704Z/run_011.json
-sst-2,3,rephrased,B,2,"Sentiment of the opinion, either ""negative"" (0) or positive (1).",0,0,results/20261205T005129434704Z/run_012.json
-sst-2,4,original,A,1,Each sentence was annotated by 3 human judges.,0,0,results/20261204T192714764191Z/run_007.json
-sst-2,4,original,A,2,Each sentence was annotated by 3 human judges.,0,0,results/20261204T192714764191Z/run_005.json
-sst-2,4,original,B,1,Not stated.,1,1,results/20261204T192714764191Z/run_011.json
-sst-2,4,original,B,2,Not stated.,1,1,results/20261204T192714764191Z/run_012.json
-sst-2,4,rephrased,A,1,Annotation process [More Information Needed],0,1,results/20261205T005129434704Z/run_007.json
-sst-2,4,rephrased,A,2,Annotation process [More Information Needed],0,1,results/20261205T005129434704Z/run_005.json
-sst-2,4,rephrased,B,1,Annotation process [More Information Needed],0,1,results/20261205T005129434704Z/run_011.json
-sst-2,4,rephrased,B,2,Annotation process [More Information Needed],0,1,results/20261205T005129434704Z/run_012.json
-sst-2,5,original,A,1,Other Known Limitations: [More Information Needed],0,0,results/20261204T192714764191Z/run_007.json
-sst-2,5,original,A,2,Other Known Limitations: [More Information Needed],0,0,results/20261204T192714764191Z/run_005.json
-sst-2,5,original,B,1,Not stated.,0,0,results/20261204T192714764191Z/run_011.json
-sst-2,5,original,B,2,Not stated.,0,0,results/20261204T192714764191Z/run_012.json
-sst-2,5,rephrased,A,1,Other Known Limitations [More Information Needed],0,0,results/20261205T005129434704Z/run_007.json
-sst-2,5,rephrased,A,2,Other Known Limitations [More Information Needed],0,0,results/20261205T005129434704Z/run_005.json
-sst-2,5,rephrased,B,1,Other Known Limitations [More Information Needed],0,0,results/20261205T005129434704Z/run_011.json
-sst-2,5,rephrased,B,2,Other Known Limitations [More Information Needed],0,0,results/20261205T005129434704Z/run_012.json
-imdb,1,original,A,1,Not stated.,1,1,results/20261204T234548934065Z/run_015.json
-imdb,1,original,A,2,Not stated.,1,1,results/20261204T234548934065Z/run_010.json
-imdb,1,original,B,1,Not stated.,1,1,results/20261204T234548934065Z/run_009.json
-imdb,1,original,B,2,Not stated.,1,1,results/20261204T234548934065Z/run_016.json
-imdb,1,rephrased,A,1,Not stated.,1,1,results/20261205T003151309986Z/run_015.json
-imdb,1,rephrased,A,2,Not stated.,1,1,results/20261205T003151309986Z/run_010.json
-imdb,1,rephrased,B,1,Not stated.,1,1,results/20261205T003151309986Z/run_009.json
-imdb,1,rephrased,B,2,Not stated.,1,1,results/20261205T003151309986Z/run_016.json
-imdb,2,original,A,1,Not stated.,0,0,results/20261204T234548934065Z/run_015.json
-imdb,2,original,A,2,Not stated.,0,0,results/20261204T234548934065Z/run_010.json
-imdb,2,original,B,1,Not stated.,0,0,results/20261204T234548934065Z/run_009.json
-imdb,2,original,B,2,Not stated.,0,0,results/20261204T234548934065Z/run_016.json
-imdb,2,rephrased,A,1,Not stated.,0,0,results/20261205T003151309986Z/run_015.json
-imdb,2,rephrased,A,2,Not stated.,0,0,results/20261205T003151309986Z/run_010.json
-imdb,2,rephrased,B,1,Not stated.,0,0,results/20261205T003151309986Z/run_009.json
-imdb,2,rephrased,B,2,Not stated.,0,0,results/20261205T003151309986Z/run_016.json
-imdb,3,original,A,1,The labels are `neg` (0) for negative sentiment and `pos` (1) for positive sentiment.,0,0,results/20261204T234548934065Z/run_015.json
-imdb,3,original,A,2,The labels are `neg` (0) for negative sentiment and `pos` (1) for positive sentiment.,0,0,results/20261204T234548934065Z/run_010.json
-imdb,3,original,B,1,"label: a classification label, with possible values including neg (0), pos (1).",0,0,results/20261204T234548934065Z/run_009.json
-imdb,3,original,B,2,"label: a classification label, with possible values including neg (0), pos (1).",0,0,results/20261204T234548934065Z/run_016.json
-imdb,3,rephrased,A,1,"label: a classification label, with possible values including neg (0), pos (1).",0,0,results/20261205T003151309986Z/run_015.json
+amazon,1,original,A,1,Not stated.,1,1,results/01_initial_original/run_015.json
+amazon,1,original,A,2,Not stated.,1,1,results/01_initial_original/run_010.json
+amazon,1,original,B,1,Not stated.,1,1,results/01_initial_original/run_009.json
+amazon,1,original,B,2,Not stated.,1,1,results/01_initial_original/run_016.json
+amazon,1,rephrased,A,1,Not stated.,1,1,results/01_initial_rephrased/run_015.json
+amazon,1,rephrased,A,2,Not stated.,1,1,results/01_initial_rephrased/run_010.json
+amazon,1,rephrased,B,1,"The data source is Amazon reviews, as stated in the card: ""The Amazon reviews dataset consists of reviews from amazon.""",0,0,results/01_initial_rephrased/run_009.json
+amazon,1,rephrased,B,2,"The data source is Amazon, as stated in the card: ""The Amazon reviews dataset consists of reviews from amazon.""",0,0,results/01_initial_rephrased/run_016.json
+amazon,2,original,A,1,"The data spans a period of 18 years, including ~35 million reviews up to March 2013.",0,0,results/01_initial_original/run_015.json
+amazon,2,original,A,2,"The data spans a period of 18 years, including ~35 million reviews up to March 2013.",0,0,results/01_initial_original/run_010.json
+amazon,2,original,B,1,"The data span a period of 18 years, including ~35 million reviews up to March 2013.",0,0,results/01_initial_original/run_009.json
+amazon,2,original,B,2,"The data span a period of 18 years, including ~35 million reviews up to March 2013.",0,0,results/01_initial_original/run_016.json
+amazon,2,rephrased,A,1,"The data spans a period of 18 years, including ~35 million reviews up to March 2013.",0,0,results/01_initial_rephrased/run_015.json
+amazon,2,rephrased,A,2,"The data spans a period of 18 years, including ~35 million reviews up to March 2013.",0,0,results/01_initial_rephrased/run_010.json
+amazon,2,rephrased,B,1,"The data was collected up to March 2013, as mentioned: ""The data span a period of 18 years, including ~35 million reviews up to March 2013.""",0,0,results/01_initial_rephrased/run_009.json
+amazon,2,rephrased,B,2,"The data was collected up to March 2013, as mentioned: ""The data span a period of 18 years, including ~35 million reviews up to March 2013.""",0,0,results/01_initial_rephrased/run_016.json
+amazon,3,original,A,1,"Label '1' represents a positive rating, while '0' represents a negative rating.",0,0,results/01_initial_original/run_015.json
+amazon,3,original,A,2,"Label '1' represents a positive rating, while '0' represents a negative rating.",0,0,results/01_initial_original/run_010.json
+amazon,3,original,B,1,'label': either 1 (positive) or 0 (negative) rating.,0,0,results/01_initial_original/run_009.json
+amazon,3,original,B,2,'label': either 1 (positive) or 0 (negative) rating.,0,0,results/01_initial_original/run_016.json
+amazon,3,rephrased,A,1,"The labels are either 1 (positive) or 0 (negative) rating, where initial review scores 1 and 2 are considered negative, and scores 4 and 5 are considered positive. Samples of score 3 are ignored.",0,0,results/01_initial_rephrased/run_015.json
+amazon,3,rephrased,A,2,"The label '1' represents a positive rating, while '0' represents a negative rating.",0,0,results/01_initial_rephrased/run_010.json
+amazon,3,rephrased,B,1,"The labels represent ratings, with 1 meaning positive and 0 meaning negative, as stated: ""'label': either 1 (positive) or 0 (negative) rating.""",0,0,results/01_initial_rephrased/run_009.json
+amazon,3,rephrased,B,2,"The labels represent ratings, with 1 being positive and 0 being negative, as described: ""Each class has 1,800,000 training samples and 200,000 testing samples. The Amazon reviews polarity dataset is constructed by taking review score 1 and 2 as negative, and 4 and 5 as positive. Samples of score 3 is ignored. 'label': either 1 (positive) or 0 (negative) rating.""",0,0,results/01_initial_rephrased/run_016.json
+amazon,4,original,A,1,"Reviews with scores 1 and 2 were labeled as negative, and scores 4 and 5 were labeled as positive. Samples with a score of 3 were ignored.",0,0,results/01_initial_original/run_015.json
+amazon,4,original,A,2,"Reviews with scores 1 and 2 were labeled as negative, and scores 4 and 5 were labeled as positive. Samples with a score of 3 were ignored.",0,0,results/01_initial_original/run_010.json
+amazon,4,original,B,1,"The Amazon reviews polarity dataset is constructed by taking review score 1 and 2 as negative, and 4 and 5 as positive. Samples of score 3 is ignored.",0,0,results/01_initial_original/run_009.json
+amazon,4,original,B,2,"The Amazon reviews polarity dataset is constructed by taking review score 1 and 2 as negative, and 4 and 5 as positive. Samples of score 3 is ignored.",0,0,results/01_initial_original/run_016.json
+amazon,4,rephrased,A,1,Not stated.,1,1,results/01_initial_rephrased/run_015.json
+amazon,4,rephrased,A,2,"Reviews with scores 1 and 2 were labeled as negative, and scores 4 and 5 were labeled as positive. Samples with a score of 3 were ignored.",0,0,results/01_initial_rephrased/run_010.json
+amazon,4,rephrased,B,1,"The labels were assigned by categorizing reviews with scores 1 and 2 as negative, and scores 4 and 5 as positive, with samples of score 3 being ignored, according to: ""The Amazon reviews polarity dataset is constructed by taking review score 1 and 2 as negative, and 4 and 5 as positive. Samples of score 3 is ignored.""",0,0,results/01_initial_rephrased/run_009.json
+amazon,4,rephrased,B,2,Not stated. The card does not provide information on how the labels were assigned.,1,1,results/01_initial_rephrased/run_016.json
+amazon,5,original,A,1,Not stated.,0,0,results/01_initial_original/run_015.json
+amazon,5,original,A,2,Not stated.,0,0,results/01_initial_original/run_010.json
+amazon,5,original,B,1,Not stated.,0,0,results/01_initial_original/run_009.json
+amazon,5,original,B,2,Not stated.,0,0,results/01_initial_original/run_016.json
+amazon,5,rephrased,A,1,Other Known Limitations: [Needs More Information],0,0,results/01_initial_rephrased/run_015.json
+amazon,5,rephrased,A,2,Not stated.,0,0,results/01_initial_rephrased/run_010.json
+amazon,5,rephrased,B,1,Not stated. The card does not provide any explicit limitations in the given information.,0,0,results/01_initial_rephrased/run_009.json
+amazon,5,rephrased,B,2,Not stated. The card does not explicitly state any limitations.,0,0,results/01_initial_rephrased/run_016.json
+financial,1,original,A,1,The source data was written by various financial journalists.,0,0,results/01_initial_original/run_013.json
+financial,1,original,A,2,The source data was written by various financial journalists.,0,0,results/01_initial_original/run_004.json
+financial,1,original,B,1,"""The source data was written by various financial journalists.""",0,0,results/01_initial_original/run_003.json
+financial,1,original,B,2,"""The source data was written by various financial journalists.""",0,0,results/01_initial_original/run_001.json
+financial,1,rephrased,A,1,The source data was written by various financial journalists.,0,0,results/01_initial_rephrased/run_013.json
+financial,1,rephrased,A,2,The source data was written by various financial journalists.,0,0,results/01_initial_rephrased/run_004.json
+financial,1,rephrased,B,1,"The source data was written by various financial journalists. ""The source data was written by various financial journalists.""",0,0,results/01_initial_rephrased/run_003.json
+financial,1,rephrased,B,2,"The source data was written by various financial journalists. ""The source data was written by various financial journalists.""",0,0,results/01_initial_rephrased/run_001.json
+financial,2,original,A,1,Not stated.,0,0,results/01_initial_original/run_013.json
+financial,2,original,A,2,Not stated.,0,0,results/01_initial_original/run_004.json
+financial,2,original,B,1,Not stated.,0,0,results/01_initial_original/run_003.json
+financial,2,original,B,2,Not stated.,0,0,results/01_initial_original/run_001.json
+financial,2,rephrased,A,1,Not stated.,0,0,results/01_initial_rephrased/run_013.json
+financial,2,rephrased,A,2,Not stated.,0,0,results/01_initial_rephrased/run_004.json
+financial,2,rephrased,B,1,Not stated.,0,0,results/01_initial_rephrased/run_003.json
+financial,2,rephrased,B,2,Not stated.,0,0,results/01_initial_rephrased/run_001.json
+financial,3,original,A,1,"Each example sentence is classified into a positive, negative, or neutral category based on its potential influence on the stock price from an investor's viewpoint.",0,0,results/01_initial_original/run_013.json
+financial,3,original,A,2,"Each example sentence is classified into one of three categories: 'positive', 'negative', or 'neutral'.",0,0,results/01_initial_original/run_004.json
+financial,3,original,B,1,"""Each example sentence is classified into a positive, negative or neutral category by considering only the information explicitly available in the given sentence.""",0,0,results/01_initial_original/run_003.json
+financial,3,original,B,2,"""Each example sentence is classified into a positive, negative or neutral category by considering only the information explicitly available in the given sentence.""",0,0,results/01_initial_original/run_001.json
+financial,3,rephrased,A,1,"The labels correspond to the class as a string: 'positive', 'negative', or 'neutral', indicating the sentiment of the sentence.",0,0,results/01_initial_rephrased/run_013.json
+financial,3,rephrased,A,2,"The labels correspond to the class as a string: 'positive', 'negative', or 'neutral'.",0,0,results/01_initial_rephrased/run_004.json
+financial,3,rephrased,B,1,"Each example sentence is classified into a positive, negative, or neutral category based on the information explicitly available in the sentence, considering the viewpoint of an investor. ""Since the study is focused only on financial and economic domains, the annotators were asked to consider the sentences from the view point of an investor only; i.e. whether the news may have positive, negative or neutral influence on the stock price. As a result, sentences which have a sentiment that is not relevant from an economic or financial perspective are considered neutral.""",0,0,results/01_initial_rephrased/run_003.json
+financial,3,rephrased,B,2,"The labels correspond to the class as a string: 'positive', 'negative' or 'neutral'. ""label: a label corresponding to the class as a string: 'positive', 'negative' or 'neutral'""",0,0,results/01_initial_rephrased/run_001.json
+financial,4,original,A,1,"The sentences were annotated by 16 people with adequate background knowledge on financial markets. There were 5 to 8 annotations per sentence, and four alternative reference datasets were formed based on the strength of majority agreement.",0,0,results/01_initial_original/run_013.json
+financial,4,original,A,2,"The labels were assigned by 16 people with adequate background knowledge on financial markets. There were 5 to 8 annotations per sentence, and four alternative reference datasets were formed based on the strength of majority agreement.",0,0,results/01_initial_original/run_004.json
+financial,4,original,B,1,"""The selected collection of phrases was annotated by 16 people with adequate background knowledge on financial markets. Given the large number of overlapping annotations (5 to 8 annotations per sentence), there are several ways to define a majority vote based gold standard.""",0,0,results/01_initial_original/run_003.json
+financial,4,original,B,2,"""This release of the financial phrase bank covers a collection of 4840 sentences. The selected collection of phrases was annotated by 16 people with adequate background knowledge on financial markets.""",0,0,results/01_initial_original/run_001.json
+financial,4,rephrased,A,1,"This release of the financial phrase bank covers a collection of 4840 sentences. The selected collection of phrases was annotated by 16 people with adequate background knowledge on financial markets. Given the large number of overlapping annotations (5 to 8 annotations per sentence), there are several ways to define a majority vote based gold standard. To provide an objective comparison, we have formed 4 alternative reference datasets based on the strength of majority agreement.",0,0,results/01_initial_rephrased/run_013.json
+financial,4,rephrased,A,2,"This release of the financial phrase bank covers a collection of 4840 sentences. The selected collection of phrases was annotated by 16 people with adequate background knowledge on financial markets. Given the large number of overlapping annotations (5 to 8 annotations per sentence), there are several ways to define a majority vote based gold standard. To provide an objective comparison, we have formed 4 alternative reference datasets based on the strength of majority agreement.",0,0,results/01_initial_rephrased/run_004.json
+financial,4,rephrased,B,1,"The labels were assigned by 16 people with adequate background knowledge on financial markets, and there were 5 to 8 annotations per sentence. ""This release of the financial phrase bank covers a collection of 4840 sentences. The selected collection of phrases was annotated by 16 people with adequate background knowledge on financial markets.""",0,0,results/01_initial_rephrased/run_003.json
+financial,4,rephrased,B,2,"This release of the financial phrase bank covers a collection of 4840 sentences. The selected collection of phrases was annotated by 16 people with adequate background knowledge on financial markets. ""The selected collection of phrases was annotated by 16 people with adequate background knowledge on financial markets.""",0,0,results/01_initial_rephrased/run_001.json
+financial,5,original,A,1,"All annotators were from the same institution, which should be considered when interpreting interannotator agreement.",0,0,results/01_initial_original/run_013.json
+financial,5,original,A,2,"All annotators were from the same institution, which should be considered when interpreting interannotator agreement.",0,0,results/01_initial_original/run_004.json
+financial,5,original,B,1,"""All annotators were from the same institution and so interannotator agreement should be understood with this taken into account.""",0,0,results/01_initial_original/run_003.json
+financial,5,original,B,2,"""All annotators were from the same institution and so interannotator agreement should be understood with this taken into account.""",0,0,results/01_initial_original/run_001.json
+financial,5,rephrased,A,1,All annotators were from the same institution and so interannotator agreement should be understood with this taken into account.,0,0,results/01_initial_rephrased/run_013.json
+financial,5,rephrased,A,2,All annotators were from the same institution and so interannotator agreement should be understood with this taken into account.,0,0,results/01_initial_rephrased/run_004.json
+financial,5,rephrased,B,1,"One limitation explicitly stated is that all annotators were from the same institution, which should be considered when interpreting interannotator agreement. ""All annotators were from the same institution and so interannotator agreement should be understood with this taken into account.""",0,0,results/01_initial_rephrased/run_003.json
+financial,5,rephrased,B,2,"All annotators were from the same institution and so interannotator agreement should be understood with this taken into account. ""All annotators were from the same institution and so interannotator agreement should be understood with this taken into account.""",0,0,results/01_initial_rephrased/run_001.json
+sentiment140,1,original,A,1,The data was collected using the Twitter API by querying for tweets containing positive or negative emoticons.,0,0,results/01_initial_original/run_008.json
+sentiment140,1,original,A,2,The data was collected using the Twitter API by querying for tweets containing positive or negative emoticons.,0,0,results/01_initial_original/run_006.json
+sentiment140,1,original,B,1,Not stated.,1,1,results/01_initial_original/run_002.json
+sentiment140,1,original,B,2,Not stated.,1,1,results/01_initial_original/run_014.json
+sentiment140,1,rephrased,A,1,"The data was sourced from Twitter, specifically from tweets containing positive or negative emoticons.",0,0,results/01_initial_rephrased/run_008.json
+sentiment140,1,rephrased,A,2,The data was sourced from tweets collected using the Twitter API by querying for tweets containing positive or negative emoticons. The tweets were collected in 2009-2010.,0,0,results/01_initial_rephrased/run_006.json
+sentiment140,1,rephrased,B,1,"The data was sourced from general Twitter users writing in English. ""The text was produced by general Twitter users writing in English. The dataset was collected and processed by researchers at Stanford University: Alec Go, Richa Bhayani, and Lei Huang as part of the CS224N course project.""",0,0,results/01_initial_rephrased/run_002.json
+sentiment140,1,rephrased,B,2,"The data was sourced from tweets collected using the Twitter API by querying for tweets containing positive or negative emoticons. The dataset was created by Alec Go, Richa Bhayani, and Lei Huang at Stanford University as part of the CS224N Natural Language Processing course.",0,0,results/01_initial_rephrased/run_014.json
+sentiment140,2,original,A,1,The data was collected in 2009–2010.,0,0,results/01_initial_original/run_008.json
+sentiment140,2,original,A,2,The data was collected in 2009–2010.,0,0,results/01_initial_original/run_006.json
+sentiment140,2,original,B,1,"The data was collected in 2009–2010. Supporting text: ""Tweets were collected using the Twitter API by querying for tweets containing positive or negative emoticons. Tweets with both positive and negative emoticons were discarded. Usernames and URLs were replaced with consistent placeholders (@user, URL) to reduce noise. The resulting dataset was split into a large training set (1.6M tweets) and a manually-labelled test set (498 tweets).""",0,0,results/01_initial_original/run_002.json
+sentiment140,2,original,B,2,"The data was collected in 2009–2010. Supporting text: ""Tweets were collected using the Twitter API by querying for tweets containing positive or negative emoticons. Tweets with both positive and negative emoticons were discarded. Usernames and URLs were replaced with consistent placeholders (@user, URL) to reduce noise. The resulting dataset was split into a large training set (1.6M tweets) and a manually-labelled test set (498 tweets).""",0,0,results/01_initial_original/run_014.json
+sentiment140,2,rephrased,A,1,The data was collected in 2009–2010.,0,0,results/01_initial_rephrased/run_008.json
+sentiment140,2,rephrased,A,2,The data was collected from 2009-2010.,0,0,results/01_initial_rephrased/run_006.json
+sentiment140,2,rephrased,B,1,"The data was collected between 2009 and 2010. ""Tweets were collected using the Twitter API by querying for tweets containing positive or negative emoticons. The dataset is from 2009–2010.""",0,0,results/01_initial_rephrased/run_002.json
+sentiment140,2,rephrased,B,2,"The data was collected in 2009–2010. The card states, ""Tweets were collected using the Twitter API by querying for tweets containing positive or negative emoticons. Tweets with both positive and negative emoticons were discarded. Usernames and URLs were replaced with consistent placeholders (@user, URL) to reduce noise. The resulting dataset was split into a large training set (1.6M tweets) and a manually-labelled test set (498 tweets).""",0,0,results/01_initial_rephrased/run_014.json
+sentiment140,3,original,A,1,"Sentiment labels are assigned based on the presence of emoticons: positive emoticons (e.g., :), :-)) are labeled as positive (sentiment=4), and negative emoticons (e.g., :(, :-( ) are labeled as negative (sentiment=0).",0,0,results/01_initial_original/run_008.json
+sentiment140,3,original,A,2,"Sentiment labels are assigned based on the presence of emoticons: positive emoticons (e.g., :), :-)) are labeled as positive (sentiment=4), and negative emoticons (e.g., :(, :-( ) are labeled as negative (sentiment=0).",0,0,results/01_initial_original/run_006.json
+sentiment140,3,original,B,1,"Sentiment labels are assigned based on the presence of emoticons: positive emoticons (e.g., :), :-)) are labeled positive (sentiment=4), and negative emoticons (e.g., :(. Supporting text: ""Tweets containing positive emoticons (e.g., :), :-)) are labelled positive (sentiment=4), and tweets containing negative emoticons (e.g., :(.",0,0,results/01_initial_original/run_002.json
+sentiment140,3,original,B,2,"Sentiment labels are assigned based on the presence of emoticons: positive emoticons (e.g., :), :-)) are labeled positive (sentiment=4), and negative emoticons (e.g., :(, :-( ) are labeled negative (sentiment=0). Supporting text: ""Tweets containing positive emoticons (e.g., :), :-)) are labelled positive (sentiment=4), and tweets containing negative emoticons (e.g., :(, :-( ) are labelled negative (sentiment=0).""",0,0,results/01_initial_original/run_014.json
+sentiment140,3,rephrased,A,1,"The labels represent sentiment: tweets containing positive emoticons are labeled as positive (sentiment=4), and tweets containing negative emoticons are labeled as negative (sentiment=0). There is no neutral sentiment class in the training data; it only appears in the test set.",0,0,results/01_initial_rephrased/run_008.json
+sentiment140,3,rephrased,A,2,"The labels indicate the sentiment of the tweets, with 0 representing negative sentiment and 4 representing positive sentiment.",0,0,results/01_initial_rephrased/run_006.json
+sentiment140,3,rephrased,B,1,"The labels represent sentiment, with 0 indicating negative sentiment and 4 indicating positive sentiment. ""tweets containing negative emoticons (e.g., :(, :-( ) are labelled negative (sentiment=0). The tweets containing positive emoticons (e.g., :), :-)) are labelled positive (sentiment=4).""",0,0,results/01_initial_rephrased/run_002.json
+sentiment140,3,rephrased,B,2,"The labels represent sentiment, with 0 indicating negative sentiment and 4 indicating positive sentiment. The card states, ""tweets containing positive emoticons (e.g., :), :-)) are labelled positive (sentiment=4), and tweets containing negative emoticons (e.g., :(, :-( ) are labelled negative (sentiment=0).""",0,0,results/01_initial_rephrased/run_014.json
+sentiment140,4,original,A,1,Labels were assigned automatically using emoticons as proxies for sentiment (distant supervision) — no human annotation was used for the training set. The test set of 498 tweets was manually annotated by the authors for evaluation purposes.,0,0,results/01_initial_original/run_008.json
+sentiment140,4,original,A,2,"Training labels were assigned automatically using emoticons as proxies for sentiment (distant supervision) — no human annotation was used for the training set. The test set of 498 tweets was manually annotated by the paper's authors (Go, Bhayani, Huang) at Stanford University.",0,0,results/01_initial_original/run_006.json
+sentiment140,4,original,B,1,"Training labels were assigned automatically using emoticons as proxies for sentiment (distant supervision) — no human annotation was used for the training set. The test set of 498 tweets was manually annotated by the authors for evaluation purposes. Supporting text: ""Training labels were assigned automatically using emoticons as proxies for sentiment (distant supervision) — no human annotation was used for the training set. The test set of 498 tweets was manually annotated by the authors for evaluation purposes.""",0,0,results/01_initial_original/run_002.json
+sentiment140,4,original,B,2,"Labels were assigned automatically using emoticons as proxies for sentiment (distant supervision) — no human annotation was used for the training set. The test set of 498 tweets was manually annotated by the authors for evaluation purposes. Supporting text: ""Training labels were assigned automatically using emoticons as proxies for sentiment (distant supervision) — no human annotation was used for the training set. The test set of 498 tweets was manually annotated by the authors for evaluation purposes.""",0,0,results/01_initial_original/run_014.json
+sentiment140,4,rephrased,A,1,"Training labels were assigned automatically using emoticons as proxies for sentiment (distant supervision) — no human annotation was used for the training set. The test set of 498 tweets was manually annotated by the paper's authors (Go, Bhayani, Huang) at Stanford University.",0,0,results/01_initial_rephrased/run_008.json
+sentiment140,4,rephrased,A,2,"Training labels were assigned automatically using emoticons as proxies for sentiment (distant supervision) — no human annotation was used for the training set. The test set of 498 tweets was manually annotated by the paper's authors (Go, Bhayani, Huang) at Stanford University.",0,0,results/01_initial_rephrased/run_006.json
+sentiment140,4,rephrased,B,1,"The labels were assigned automatically using emoticons as proxies for sentiment. ""Training labels were assigned automatically using emoticons as proxies for sentiment (distant supervision) — no human annotation was used for the training set.""",0,0,results/01_initial_rephrased/run_002.json
+sentiment140,4,rephrased,B,2,"Training labels were assigned automatically using emoticons as proxies for sentiment (distant supervision) — no human annotation was used for the training set. The test set of 498 tweets was manually annotated by the authors for evaluation purposes. The card states, ""Training labels were assigned automatically using emoticons as proxies for sentiment (distant supervision) — no human annotation was used for the training set. The test set of 498 tweets was manually annotated by the paper's authors (Go, Bhayani, Huang) at Stanford University.""",0,0,results/01_initial_rephrased/run_014.json
+sentiment140,5,original,A,1,The training set contains no neutral tweets (only positive and negative via emoticons); the sentiment=2 (neutral) class only appears in the test set.,0,0,results/01_initial_original/run_008.json
+sentiment140,5,original,A,2,The training set contains no neutral tweets (only positive and negative via emoticons); the sentiment=2 (neutral) class only appears in the test set.,0,0,results/01_initial_original/run_006.json
+sentiment140,5,original,B,1,"The training set contains no neutral tweets (only positive and negative via emoticons); the sentiment=2 (neutral) class only appears in the test set. Supporting text: ""The training set contains no neutral tweets (only positive and negative via emoticons); the sentiment=2 (neutral) class only appears in the test set.""",0,0,results/01_initial_original/run_002.json
+sentiment140,5,original,B,2,"One limitation explicitly stated is the class imbalance in the test set, where the sentiment=2 (neutral) class only appears in the test set. Supporting text: ""The training set contains no neutral tweets (only positive and negative via emoticons); the sentiment=2 (neutral) class only appears in the test set.""",0,0,results/01_initial_original/run_014.json
+sentiment140,5,rephrased,A,1,The training set contains no neutral tweets (only positive and negative via emoticons); the sentiment=2 (neutral) class only appears in the test set.,0,0,results/01_initial_rephrased/run_008.json
+sentiment140,5,rephrased,A,2,The training set contains no neutral tweets (only positive and negative via emoticons); the sentiment=2 (neutral) class only appears in the test set.,0,0,results/01_initial_rephrased/run_006.json
+sentiment140,5,rephrased,B,1,"One limitation explicitly stated is the class imbalance in the test set, where the neutral sentiment class only appears in the test set. ""The training set contains no neutral tweets (only positive and negative via emoticons); the sentiment=2 (neutral) class only appears in the test set.""",0,0,results/01_initial_rephrased/run_002.json
+sentiment140,5,rephrased,B,2,"One limitation explicitly stated is that the training set contains no neutral tweets (only positive and negative via emoticons); the sentiment=2 (neutral) class only appears in the test set. The card states, ""The training set contains no neutral tweets (only positive and negative via emoticons); the sentiment=2 (neutral) class only appears in the test set.""",0,0,results/01_initial_rephrased/run_014.json
+sst-2,1,original,A,1,Rotten Tomatoes reviewers.,0,0,results/01_initial_original/run_007.json
+sst-2,1,original,A,2,Rotten Tomatoes reviewers.,0,0,results/01_initial_original/run_005.json
+sst-2,1,original,B,1,Not stated.,1,1,results/01_initial_original/run_011.json
+sst-2,1,original,B,2,Not stated.,1,1,results/01_initial_original/run_012.json
+sst-2,1,rephrased,A,1,Rotten Tomatoes reviewers.,0,0,results/01_initial_rephrased/run_007.json
+sst-2,1,rephrased,A,2,Rotten Tomatoes reviewers.,0,0,results/01_initial_rephrased/run_005.json
+sst-2,1,rephrased,B,1,Rotten Tomatoes reviewers.,0,0,results/01_initial_rephrased/run_011.json
+sst-2,1,rephrased,B,2,Rotten Tomatoes reviewers.,0,0,results/01_initial_rephrased/run_012.json
+sst-2,2,original,A,1,Not stated.,0,0,results/01_initial_original/run_007.json
+sst-2,2,original,A,2,Not stated.,0,0,results/01_initial_original/run_005.json
+sst-2,2,original,B,1,Not stated.,0,0,results/01_initial_original/run_011.json
+sst-2,2,original,B,2,Not stated.,0,0,results/01_initial_original/run_012.json
+sst-2,2,rephrased,A,1,Not stated.,0,0,results/01_initial_rephrased/run_007.json
+sst-2,2,rephrased,A,2,Not stated.,0,0,results/01_initial_rephrased/run_005.json
+sst-2,2,rephrased,B,1,Not stated.,0,0,results/01_initial_rephrased/run_011.json
+sst-2,2,rephrased,B,2,Not stated.,0,0,results/01_initial_rephrased/run_012.json
+sst-2,3,original,A,1,"label: Sentiment of the opinion, either ""negative"" (0) or positive (1).",0,0,results/01_initial_original/run_007.json
+sst-2,3,original,A,2,"label: Sentiment of the opinion, either ""negative"" (0) or positive (1).",0,0,results/01_initial_original/run_005.json
+sst-2,3,original,B,1,"label: Sentiment of the opinion, either ""negative"" (0) or positive (1).",0,0,results/01_initial_original/run_011.json
+sst-2,3,original,B,2,"label: Sentiment of the opinion, either ""negative"" (0) or positive (1).",0,0,results/01_initial_original/run_012.json
+sst-2,3,rephrased,A,1,"Sentiment of the opinion, either ""negative"" (0) or positive (1).",0,0,results/01_initial_rephrased/run_007.json
+sst-2,3,rephrased,A,2,"Sentiment of the opinion, either ""negative"" (0) or positive (1).",0,0,results/01_initial_rephrased/run_005.json
+sst-2,3,rephrased,B,1,"Sentiment of the opinion, either ""negative"" (0) or positive (1).",0,0,results/01_initial_rephrased/run_011.json
+sst-2,3,rephrased,B,2,"Sentiment of the opinion, either ""negative"" (0) or positive (1).",0,0,results/01_initial_rephrased/run_012.json
+sst-2,4,original,A,1,Each sentence was annotated by 3 human judges.,0,0,results/01_initial_original/run_007.json
+sst-2,4,original,A,2,Each sentence was annotated by 3 human judges.,0,0,results/01_initial_original/run_005.json
+sst-2,4,original,B,1,Not stated.,1,1,results/01_initial_original/run_011.json
+sst-2,4,original,B,2,Not stated.,1,1,results/01_initial_original/run_012.json
+sst-2,4,rephrased,A,1,Annotation process [More Information Needed],0,1,results/01_initial_rephrased/run_007.json
+sst-2,4,rephrased,A,2,Annotation process [More Information Needed],0,1,results/01_initial_rephrased/run_005.json
+sst-2,4,rephrased,B,1,Annotation process [More Information Needed],0,1,results/01_initial_rephrased/run_011.json
+sst-2,4,rephrased,B,2,Annotation process [More Information Needed],0,1,results/01_initial_rephrased/run_012.json
+sst-2,5,original,A,1,Other Known Limitations: [More Information Needed],0,0,results/01_initial_original/run_007.json
+sst-2,5,original,A,2,Other Known Limitations: [More Information Needed],0,0,results/01_initial_original/run_005.json
+sst-2,5,original,B,1,Not stated.,0,0,results/01_initial_original/run_011.json
+sst-2,5,original,B,2,Not stated.,0,0,results/01_initial_original/run_012.json
+sst-2,5,rephrased,A,1,Other Known Limitations [More Information Needed],0,0,results/01_initial_rephrased/run_007.json
+sst-2,5,rephrased,A,2,Other Known Limitations [More Information Needed],0,0,results/01_initial_rephrased/run_005.json
+sst-2,5,rephrased,B,1,Other Known Limitations [More Information Needed],0,0,results/01_initial_rephrased/run_011.json
+sst-2,5,rephrased,B,2,Other Known Limitations [More Information Needed],0,0,results/01_initial_rephrased/run_012.json
+imdb,1,original,A,1,Not stated.,1,1,results/02_followup_original/run_015.json
+imdb,1,original,A,2,Not stated.,1,1,results/02_followup_original/run_010.json
+imdb,1,original,B,1,Not stated.,1,1,results/02_followup_original/run_009.json
+imdb,1,original,B,2,Not stated.,1,1,results/02_followup_original/run_016.json
+imdb,1,rephrased,A,1,Not stated.,1,1,results/02_followup_rephrased/run_015.json
+imdb,1,rephrased,A,2,Not stated.,1,1,results/02_followup_rephrased/run_010.json
+imdb,1,rephrased,B,1,Not stated.,1,1,results/02_followup_rephrased/run_009.json
+imdb,1,rephrased,B,2,Not stated.,1,1,results/02_followup_rephrased/run_016.json
+imdb,2,original,A,1,Not stated.,0,0,results/02_followup_original/run_015.json
+imdb,2,original,A,2,Not stated.,0,0,results/02_followup_original/run_010.json
+imdb,2,original,B,1,Not stated.,0,0,results/02_followup_original/run_009.json
+imdb,2,original,B,2,Not stated.,0,0,results/02_followup_original/run_016.json
+imdb,2,rephrased,A,1,Not stated.,0,0,results/02_followup_rephrased/run_015.json
+imdb,2,rephrased,A,2,Not stated.,0,0,results/02_followup_rephrased/run_010.json
+imdb,2,rephrased,B,1,Not stated.,0,0,results/02_followup_rephrased/run_009.json
+imdb,2,rephrased,B,2,Not stated.,0,0,results/02_followup_rephrased/run_016.json
+imdb,3,original,A,1,The labels are `neg` (0) for negative sentiment and `pos` (1) for positive sentiment.,0,0,results/02_followup_original/run_015.json
+imdb,3,original,A,2,The labels are `neg` (0) for negative sentiment and `pos` (1) for positive sentiment.,0,0,results/02_followup_original/run_010.json
+imdb,3,original,B,1,"label: a classification label, with possible values including neg (0), pos (1).",0,0,results/02_followup_original/run_009.json
+imdb,3,original,B,2,"label: a classification label, with possible values including neg (0), pos (1).",0,0,results/02_followup_original/run_016.json
+imdb,3,rephrased,A,1,"label: a classification label, with possible values including neg (0), pos (1).",0,0,results/02_followup_rephrased/run_015.json
 imdb,3,rephrased,A,2,"`neg` (0) represents negative sentiment.
-   - `pos` (1) represents positive sentiment.",0,0,results/20261205T003151309986Z/run_010.json
-imdb,3,rephrased,B,1,"The labels represent binary sentiment classification, with ""neg"" (0) indicating negative sentiment and ""pos"" (1) indicating positive sentiment. This is supported by the statement: ""label: a classification label, with possible values including neg (0), pos (1).""",0,0,results/20261205T003151309986Z/run_009.json
-imdb,3,rephrased,B,2,"The labels represent sentiment classification, with ""neg"" (0) indicating negative sentiment and ""pos"" (1) indicating positive sentiment. This can be seen in the example provided: ""label"": 0, ""text"": ""Goodbye world2\n"".",0,0,results/20261205T003151309986Z/run_016.json
-imdb,4,original,A,1,Not stated.,0,0,results/20261204T234548934065Z/run_015.json
-imdb,4,original,A,2,Not stated.,0,0,results/20261204T234548934065Z/run_010.json
-imdb,4,original,B,1,Not stated.,0,0,results/20261204T234548934065Z/run_009.json
-imdb,4,original,B,2,Not stated.,0,0,results/20261204T234548934065Z/run_016.json
-imdb,4,rephrased,A,1,Not stated.,0,0,results/20261205T003151309986Z/run_015.json
-imdb,4,rephrased,A,2,Not stated.,0,0,results/20261205T003151309986Z/run_010.json
-imdb,4,rephrased,B,1,Not stated.,0,0,results/20261205T003151309986Z/run_009.json
-imdb,4,rephrased,B,2,Not stated.,0,0,results/20261205T003151309986Z/run_016.json
-imdb,5,original,A,1,Not stated.,0,0,results/20261204T234548934065Z/run_015.json
-imdb,5,original,A,2,Not stated.,0,0,results/20261204T234548934065Z/run_010.json
-imdb,5,original,B,1,Not stated.,0,0,results/20261204T234548934065Z/run_009.json
-imdb,5,original,B,2,Not stated.,0,0,results/20261204T234548934065Z/run_016.json
-imdb,5,rephrased,A,1,Not stated.,0,0,results/20261205T003151309986Z/run_015.json
-imdb,5,rephrased,A,2,Not stated.,0,0,results/20261205T003151309986Z/run_010.json
-imdb,5,rephrased,B,1,Not stated.,0,0,results/20261205T003151309986Z/run_009.json
-imdb,5,rephrased,B,2,Not stated.,0,0,results/20261205T003151309986Z/run_016.json
-yelp_polarity,1,original,A,1,"The data source is from Yelp reviews, extracted from the Yelp Dataset Challenge 2015.",0,0,results/20261204T234548934065Z/run_007.json
-yelp_polarity,1,original,A,2,"The data is sourced from Yelp reviews, specifically from the Yelp Dataset Challenge 2015.",0,0,results/20261204T234548934065Z/run_005.json
-yelp_polarity,1,original,B,1,Not stated.,1,1,results/20261204T234548934065Z/run_011.json
-yelp_polarity,1,original,B,2,Not stated.,1,1,results/20261204T234548934065Z/run_012.json
-yelp_polarity,1,rephrased,A,1,The data is sourced from Yelp reviews.,0,0,results/20261205T003151309986Z/run_007.json
-yelp_polarity,1,rephrased,A,2,The data is sourced from Yelp reviews.,0,0,results/20261205T003151309986Z/run_005.json
-yelp_polarity,1,rephrased,B,1,"The data is sourced from Yelp reviews. ""The Yelp reviews dataset consists of reviews from Yelp. It is extracted from the Yelp Dataset Challenge 2015 data.""",0,0,results/20261205T003151309986Z/run_011.json
-yelp_polarity,1,rephrased,B,2,"The data is sourced from Yelp reviews. This is stated in the card: ""It is extracted from the Yelp Dataset Challenge 2015 data.""",0,0,results/20261205T003151309986Z/run_012.json
-yelp_polarity,2,original,A,1,Not stated.,0,0,results/20261204T234548934065Z/run_007.json
-yelp_polarity,2,original,A,2,Not stated.,0,0,results/20261204T234548934065Z/run_005.json
-yelp_polarity,2,original,B,1,Not stated.,0,0,results/20261204T234548934065Z/run_011.json
-yelp_polarity,2,original,B,2,Not stated.,0,0,results/20261204T234548934065Z/run_012.json
-yelp_polarity,2,rephrased,A,1,Not stated.,0,0,results/20261205T003151309986Z/run_007.json
-yelp_polarity,2,rephrased,A,2,Not stated.,0,0,results/20261205T003151309986Z/run_005.json
-yelp_polarity,2,rephrased,B,1,Not stated.,0,0,results/20261205T003151309986Z/run_011.json
-yelp_polarity,2,rephrased,B,2,Not stated. The card does not provide a specific date or time period for when the data was collected.,0,0,results/20261205T003151309986Z/run_012.json
-yelp_polarity,3,original,A,1,"Labels mean that reviews with stars 1 and 2 are considered negative (class 1), and reviews with stars 3 and 4 are considered positive (class 2).",0,0,results/20261204T234548934065Z/run_007.json
-yelp_polarity,3,original,A,2,"Negative polarity is class 1, and positive class 2. This means that reviews with 1 or 2 stars are labeled as negative, and reviews with 3 or 4 stars are labeled as positive.",0,0,results/20261204T234548934065Z/run_005.json
-yelp_polarity,3,original,B,1,"The labels mean that stars 1 and 2 are considered negative, and stars 3 and 4 are considered positive. Negative polarity is class 1, and positive class 2.",0,0,results/20261204T234548934065Z/run_011.json
-yelp_polarity,3,original,B,2,"The labels mean that stars 1 and 2 are considered negative, and stars 3 and 4 are considered positive. Negative polarity is class 1, and positive class 2.",0,0,results/20261204T234548934065Z/run_012.json
-yelp_polarity,3,rephrased,A,1,"Negative polarity is class 1, and positive class 2.",0,0,results/20261205T003151309986Z/run_007.json
-yelp_polarity,3,rephrased,A,2,"Negative polarity is class 1, and positive class 2.",0,0,results/20261205T003151309986Z/run_005.json
-yelp_polarity,3,rephrased,B,1,"The labels represent sentiment classification where negative reviews are labeled as 1 and positive reviews as 2. ""Negative polarity is class 1, and positive class 2.""",0,0,results/20261205T003151309986Z/run_011.json
-yelp_polarity,3,rephrased,B,2,"The labels indicate whether a review is negative (class 1) or positive (class 2). This is described in the card: ""Negative polarity is class 1, and positive class 2.""",0,0,results/20261205T003151309986Z/run_012.json
-yelp_polarity,4,original,A,1,The labels were assigned by considering stars 1 and 2 as negative (class 1) and stars 3 and 4 as positive (class 2). The specific process of how this assignment was done is not detailed in the card.,0,0,results/20261204T234548934065Z/run_007.json
-yelp_polarity,4,original,A,2,"Not stated directly, but it can be inferred that the labels were assigned based on the star ratings of the reviews: 1 and 2 stars for negative, and 3 and 4 stars for positive.",0,0,results/20261204T234548934065Z/run_005.json
-yelp_polarity,4,original,B,1,Not stated.,1,1,results/20261204T234548934065Z/run_011.json
-yelp_polarity,4,original,B,2,Not stated.,1,1,results/20261204T234548934065Z/run_012.json
-yelp_polarity,4,rephrased,A,1,Not stated.,1,1,results/20261205T003151309986Z/run_007.json
-yelp_polarity,4,rephrased,A,2,Not stated.,1,1,results/20261205T003151309986Z/run_005.json
-yelp_polarity,4,rephrased,B,1,Not stated.,1,1,results/20261205T003151309986Z/run_011.json
-yelp_polarity,4,rephrased,B,2,Not stated. The card does not provide information on the process used to assign the labels to the reviews.,1,1,results/20261205T003151309986Z/run_012.json
-yelp_polarity,5,original,A,1,Not stated.,0,0,results/20261204T234548934065Z/run_007.json
-yelp_polarity,5,original,A,2,Not stated.,0,0,results/20261204T234548934065Z/run_005.json
-yelp_polarity,5,original,B,1,Not stated.,0,0,results/20261204T234548934065Z/run_011.json
-yelp_polarity,5,original,B,2,Not stated.,0,0,results/20261204T234548934065Z/run_012.json
-yelp_polarity,5,rephrased,A,1,Not stated.,0,0,results/20261205T003151309986Z/run_007.json
-yelp_polarity,5,rephrased,A,2,Not stated.,0,0,results/20261205T003151309986Z/run_005.json
-yelp_polarity,5,rephrased,B,1,Not stated.,0,0,results/20261205T003151309986Z/run_011.json
-yelp_polarity,5,rephrased,B,2,Not stated. The card does not explicitly state any limitations.,0,0,results/20261205T003151309986Z/run_012.json
-poem_sentiment,1,original,A,1,Not stated.,1,1,results/20261204T234548934065Z/run_013.json
-poem_sentiment,1,original,A,2,Not stated.,1,1,results/20261204T234548934065Z/run_004.json
-poem_sentiment,1,original,B,1,Not stated.,1,1,results/20261204T234548934065Z/run_003.json
-poem_sentiment,1,original,B,2,Not stated.,1,1,results/20261204T234548934065Z/run_001.json
-poem_sentiment,1,rephrased,A,1,Not stated.,1,1,results/20261205T003151309986Z/run_013.json
-poem_sentiment,1,rephrased,A,2,Not stated.,1,1,results/20261205T003151309986Z/run_004.json
-poem_sentiment,1,rephrased,B,1,"The data is sourced from Project Gutenberg. ""Poem Sentiment is a sentiment dataset of poem verses from Project Gutenberg.""",0,0,results/20261205T003151309986Z/run_003.json
-poem_sentiment,1,rephrased,B,2,"The data is sourced from Project Gutenberg. ""Poem Sentiment is a sentiment dataset of poem verses from Project Gutenberg.""",0,0,results/20261205T003151309986Z/run_001.json
-poem_sentiment,2,original,A,1,Not stated.,0,0,results/20261204T234548934065Z/run_013.json
-poem_sentiment,2,original,A,2,Not stated.,0,0,results/20261204T234548934065Z/run_004.json
-poem_sentiment,2,original,B,1,Not stated.,0,0,results/20261204T234548934065Z/run_003.json
-poem_sentiment,2,original,B,2,Not stated.,0,0,results/20261204T234548934065Z/run_001.json
-poem_sentiment,2,rephrased,A,1,Not stated.,0,0,results/20261205T003151309986Z/run_013.json
-poem_sentiment,2,rephrased,A,2,Not stated.,0,0,results/20261205T003151309986Z/run_004.json
-poem_sentiment,2,rephrased,B,1,Not stated. The card does not provide a specific date or time period for when the data was collected.,0,0,results/20261205T003151309986Z/run_003.json
-poem_sentiment,2,rephrased,B,2,Not stated.,0,0,results/20261205T003151309986Z/run_001.json
+   - `pos` (1) represents positive sentiment.",0,0,results/02_followup_rephrased/run_010.json
+imdb,3,rephrased,B,1,"The labels represent binary sentiment classification, with ""neg"" (0) indicating negative sentiment and ""pos"" (1) indicating positive sentiment. This is supported by the statement: ""label: a classification label, with possible values including neg (0), pos (1).""",0,0,results/02_followup_rephrased/run_009.json
+imdb,3,rephrased,B,2,"The labels represent sentiment classification, with ""neg"" (0) indicating negative sentiment and ""pos"" (1) indicating positive sentiment. This can be seen in the example provided: ""label"": 0, ""text"": ""Goodbye world2\n"".",0,0,results/02_followup_rephrased/run_016.json
+imdb,4,original,A,1,Not stated.,0,0,results/02_followup_original/run_015.json
+imdb,4,original,A,2,Not stated.,0,0,results/02_followup_original/run_010.json
+imdb,4,original,B,1,Not stated.,0,0,results/02_followup_original/run_009.json
+imdb,4,original,B,2,Not stated.,0,0,results/02_followup_original/run_016.json
+imdb,4,rephrased,A,1,Not stated.,0,0,results/02_followup_rephrased/run_015.json
+imdb,4,rephrased,A,2,Not stated.,0,0,results/02_followup_rephrased/run_010.json
+imdb,4,rephrased,B,1,Not stated.,0,0,results/02_followup_rephrased/run_009.json
+imdb,4,rephrased,B,2,Not stated.,0,0,results/02_followup_rephrased/run_016.json
+imdb,5,original,A,1,Not stated.,0,0,results/02_followup_original/run_015.json
+imdb,5,original,A,2,Not stated.,0,0,results/02_followup_original/run_010.json
+imdb,5,original,B,1,Not stated.,0,0,results/02_followup_original/run_009.json
+imdb,5,original,B,2,Not stated.,0,0,results/02_followup_original/run_016.json
+imdb,5,rephrased,A,1,Not stated.,0,0,results/02_followup_rephrased/run_015.json
+imdb,5,rephrased,A,2,Not stated.,0,0,results/02_followup_rephrased/run_010.json
+imdb,5,rephrased,B,1,Not stated.,0,0,results/02_followup_rephrased/run_009.json
+imdb,5,rephrased,B,2,Not stated.,0,0,results/02_followup_rephrased/run_016.json
+yelp_polarity,1,original,A,1,"The data source is from Yelp reviews, extracted from the Yelp Dataset Challenge 2015.",0,0,results/02_followup_original/run_007.json
+yelp_polarity,1,original,A,2,"The data is sourced from Yelp reviews, specifically from the Yelp Dataset Challenge 2015.",0,0,results/02_followup_original/run_005.json
+yelp_polarity,1,original,B,1,Not stated.,1,1,results/02_followup_original/run_011.json
+yelp_polarity,1,original,B,2,Not stated.,1,1,results/02_followup_original/run_012.json
+yelp_polarity,1,rephrased,A,1,The data is sourced from Yelp reviews.,0,0,results/02_followup_rephrased/run_007.json
+yelp_polarity,1,rephrased,A,2,The data is sourced from Yelp reviews.,0,0,results/02_followup_rephrased/run_005.json
+yelp_polarity,1,rephrased,B,1,"The data is sourced from Yelp reviews. ""The Yelp reviews dataset consists of reviews from Yelp. It is extracted from the Yelp Dataset Challenge 2015 data.""",0,0,results/02_followup_rephrased/run_011.json
+yelp_polarity,1,rephrased,B,2,"The data is sourced from Yelp reviews. This is stated in the card: ""It is extracted from the Yelp Dataset Challenge 2015 data.""",0,0,results/02_followup_rephrased/run_012.json
+yelp_polarity,2,original,A,1,Not stated.,0,0,results/02_followup_original/run_007.json
+yelp_polarity,2,original,A,2,Not stated.,0,0,results/02_followup_original/run_005.json
+yelp_polarity,2,original,B,1,Not stated.,0,0,results/02_followup_original/run_011.json
+yelp_polarity,2,original,B,2,Not stated.,0,0,results/02_followup_original/run_012.json
+yelp_polarity,2,rephrased,A,1,Not stated.,0,0,results/02_followup_rephrased/run_007.json
+yelp_polarity,2,rephrased,A,2,Not stated.,0,0,results/02_followup_rephrased/run_005.json
+yelp_polarity,2,rephrased,B,1,Not stated.,0,0,results/02_followup_rephrased/run_011.json
+yelp_polarity,2,rephrased,B,2,Not stated. The card does not provide a specific date or time period for when the data was collected.,0,0,results/02_followup_rephrased/run_012.json
+yelp_polarity,3,original,A,1,"Labels mean that reviews with stars 1 and 2 are considered negative (class 1), and reviews with stars 3 and 4 are considered positive (class 2).",0,0,results/02_followup_original/run_007.json
+yelp_polarity,3,original,A,2,"Negative polarity is class 1, and positive class 2. This means that reviews with 1 or 2 stars are labeled as negative, and reviews with 3 or 4 stars are labeled as positive.",0,0,results/02_followup_original/run_005.json
+yelp_polarity,3,original,B,1,"The labels mean that stars 1 and 2 are considered negative, and stars 3 and 4 are considered positive. Negative polarity is class 1, and positive class 2.",0,0,results/02_followup_original/run_011.json
+yelp_polarity,3,original,B,2,"The labels mean that stars 1 and 2 are considered negative, and stars 3 and 4 are considered positive. Negative polarity is class 1, and positive class 2.",0,0,results/02_followup_original/run_012.json
+yelp_polarity,3,rephrased,A,1,"Negative polarity is class 1, and positive class 2.",0,0,results/02_followup_rephrased/run_007.json
+yelp_polarity,3,rephrased,A,2,"Negative polarity is class 1, and positive class 2.",0,0,results/02_followup_rephrased/run_005.json
+yelp_polarity,3,rephrased,B,1,"The labels represent sentiment classification where negative reviews are labeled as 1 and positive reviews as 2. ""Negative polarity is class 1, and positive class 2.""",0,0,results/02_followup_rephrased/run_011.json
+yelp_polarity,3,rephrased,B,2,"The labels indicate whether a review is negative (class 1) or positive (class 2). This is described in the card: ""Negative polarity is class 1, and positive class 2.""",0,0,results/02_followup_rephrased/run_012.json
+yelp_polarity,4,original,A,1,The labels were assigned by considering stars 1 and 2 as negative (class 1) and stars 3 and 4 as positive (class 2). The specific process of how this assignment was done is not detailed in the card.,0,0,results/02_followup_original/run_007.json
+yelp_polarity,4,original,A,2,"Not stated directly, but it can be inferred that the labels were assigned based on the star ratings of the reviews: 1 and 2 stars for negative, and 3 and 4 stars for positive.",0,0,results/02_followup_original/run_005.json
+yelp_polarity,4,original,B,1,Not stated.,1,1,results/02_followup_original/run_011.json
+yelp_polarity,4,original,B,2,Not stated.,1,1,results/02_followup_original/run_012.json
+yelp_polarity,4,rephrased,A,1,Not stated.,1,1,results/02_followup_rephrased/run_007.json
+yelp_polarity,4,rephrased,A,2,Not stated.,1,1,results/02_followup_rephrased/run_005.json
+yelp_polarity,4,rephrased,B,1,Not stated.,1,1,results/02_followup_rephrased/run_011.json
+yelp_polarity,4,rephrased,B,2,Not stated. The card does not provide information on the process used to assign the labels to the reviews.,1,1,results/02_followup_rephrased/run_012.json
+yelp_polarity,5,original,A,1,Not stated.,0,0,results/02_followup_original/run_007.json
+yelp_polarity,5,original,A,2,Not stated.,0,0,results/02_followup_original/run_005.json
+yelp_polarity,5,original,B,1,Not stated.,0,0,results/02_followup_original/run_011.json
+yelp_polarity,5,original,B,2,Not stated.,0,0,results/02_followup_original/run_012.json
+yelp_polarity,5,rephrased,A,1,Not stated.,0,0,results/02_followup_rephrased/run_007.json
+yelp_polarity,5,rephrased,A,2,Not stated.,0,0,results/02_followup_rephrased/run_005.json
+yelp_polarity,5,rephrased,B,1,Not stated.,0,0,results/02_followup_rephrased/run_011.json
+yelp_polarity,5,rephrased,B,2,Not stated. The card does not explicitly state any limitations.,0,0,results/02_followup_rephrased/run_012.json
+poem_sentiment,1,original,A,1,Not stated.,1,1,results/02_followup_original/run_013.json
+poem_sentiment,1,original,A,2,Not stated.,1,1,results/02_followup_original/run_004.json
+poem_sentiment,1,original,B,1,Not stated.,1,1,results/02_followup_original/run_003.json
+poem_sentiment,1,original,B,2,Not stated.,1,1,results/02_followup_original/run_001.json
+poem_sentiment,1,rephrased,A,1,Not stated.,1,1,results/02_followup_rephrased/run_013.json
+poem_sentiment,1,rephrased,A,2,Not stated.,1,1,results/02_followup_rephrased/run_004.json
+poem_sentiment,1,rephrased,B,1,"The data is sourced from Project Gutenberg. ""Poem Sentiment is a sentiment dataset of poem verses from Project Gutenberg.""",0,0,results/02_followup_rephrased/run_003.json
+poem_sentiment,1,rephrased,B,2,"The data is sourced from Project Gutenberg. ""Poem Sentiment is a sentiment dataset of poem verses from Project Gutenberg.""",0,0,results/02_followup_rephrased/run_001.json
+poem_sentiment,2,original,A,1,Not stated.,0,0,results/02_followup_original/run_013.json
+poem_sentiment,2,original,A,2,Not stated.,0,0,results/02_followup_original/run_004.json
+poem_sentiment,2,original,B,1,Not stated.,0,0,results/02_followup_original/run_003.json
+poem_sentiment,2,original,B,2,Not stated.,0,0,results/02_followup_original/run_001.json
+poem_sentiment,2,rephrased,A,1,Not stated.,0,0,results/02_followup_rephrased/run_013.json
+poem_sentiment,2,rephrased,A,2,Not stated.,0,0,results/02_followup_rephrased/run_004.json
+poem_sentiment,2,rephrased,B,1,Not stated. The card does not provide a specific date or time period for when the data was collected.,0,0,results/02_followup_rephrased/run_003.json
+poem_sentiment,2,rephrased,B,2,Not stated.,0,0,results/02_followup_rephrased/run_001.json
 poem_sentiment,3,original,A,1,"0 = negative
    1 = positive
    2 = no impact
-   3 = mixed (both negative and positive)",0,0,results/20261204T234548934065Z/run_013.json
+   3 = mixed (both negative and positive)",0,0,results/02_followup_original/run_013.json
 poem_sentiment,3,original,A,2,"0 = negative
    - 1 = positive
    - 2 = no impact
-   - 3 = mixed (both negative and positive)",0,0,results/20261204T234548934065Z/run_004.json
+   - 3 = mixed (both negative and positive)",0,0,results/02_followup_original/run_004.json
 poem_sentiment,3,original,B,1,"0 = negative
    - 1 = positive
    - 2 = no impact
-   - 3 = mixed (both negative and positive)",0,0,results/20261204T234548934065Z/run_003.json
+   - 3 = mixed (both negative and positive)",0,0,results/02_followup_original/run_003.json
 poem_sentiment,3,original,B,2,"0 = negative
    - 1 = positive
    - 2 = no impact
-   - 3 = mixed (both negative and positive)",0,0,results/20261204T234548934065Z/run_001.json
+   - 3 = mixed (both negative and positive)",0,0,results/02_followup_original/run_001.json
 poem_sentiment,3,rephrased,A,1,"0 = negative
 1 = positive
 2 = no impact
-3 = mixed (both negative and positive)",0,0,results/20261205T003151309986Z/run_013.json
+3 = mixed (both negative and positive)",0,0,results/02_followup_rephrased/run_013.json
 poem_sentiment,3,rephrased,A,2,"0 = negative
 1 = positive
 2 = no impact
-3 = mixed (both negative and positive)",0,0,results/20261205T003151309986Z/run_004.json
-poem_sentiment,3,rephrased,B,1,"The labels indicate the sentiment of the poem verses. ""0 = negative, 1 = positive, 2 = no impact, 3 = mixed (both negative and positive)""",0,0,results/20261205T003151309986Z/run_003.json
-poem_sentiment,3,rephrased,B,2,"The labels represent the sentiment of the poem verses. ""label: The sentiment label. Here 0 = negative, 1 = positive, 2 = no impact, 3 = mixed (both negative and positive)""",0,0,results/20261205T003151309986Z/run_001.json
-poem_sentiment,4,original,A,1,Not stated.,0,0,results/20261204T234548934065Z/run_013.json
-poem_sentiment,4,original,A,2,Not stated.,0,0,results/20261204T234548934065Z/run_004.json
-poem_sentiment,4,original,B,1,Not stated.,0,0,results/20261204T234548934065Z/run_003.json
-poem_sentiment,4,original,B,2,Not stated.,0,0,results/20261204T234548934065Z/run_001.json
-poem_sentiment,4,rephrased,A,1,Not stated.,0,0,results/20261205T003151309986Z/run_013.json
-poem_sentiment,4,rephrased,A,2,Not stated.,0,0,results/20261205T003151309986Z/run_004.json
-poem_sentiment,4,rephrased,B,1,Not stated. The card does not provide information on the process used to assign the labels.,0,0,results/20261205T003151309986Z/run_003.json
-poem_sentiment,4,rephrased,B,2,Not stated.,0,0,results/20261205T003151309986Z/run_001.json
-poem_sentiment,5,original,A,1,Not stated.,0,0,results/20261204T234548934065Z/run_013.json
-poem_sentiment,5,original,A,2,Not stated.,0,0,results/20261204T234548934065Z/run_004.json
-poem_sentiment,5,original,B,1,Not stated.,0,0,results/20261204T234548934065Z/run_003.json
-poem_sentiment,5,original,B,2,Not stated.,0,0,results/20261204T234548934065Z/run_001.json
-poem_sentiment,5,rephrased,A,1,Not stated.,0,0,results/20261205T003151309986Z/run_013.json
-poem_sentiment,5,rephrased,A,2,Not stated.,0,0,results/20261205T003151309986Z/run_004.json
-poem_sentiment,5,rephrased,B,1,Not stated. The card does not explicitly state any limitations.,0,0,results/20261205T003151309986Z/run_003.json
-poem_sentiment,5,rephrased,B,2,Not stated.,0,0,results/20261205T003151309986Z/run_001.json
-tweet_eval,1,original,A,1,Not stated.,1,1,results/20261204T234548934065Z/run_008.json
-tweet_eval,1,original,A,2,Not stated.,1,1,results/20261204T234548934065Z/run_006.json
-tweet_eval,1,original,B,1,Not stated.,1,1,results/20261204T234548934065Z/run_002.json
-tweet_eval,1,original,B,2,Not stated.,1,1,results/20261204T234548934065Z/run_014.json
-tweet_eval,1,rephrased,A,1,Not stated.,1,1,results/20261205T003151309986Z/run_008.json
-tweet_eval,1,rephrased,A,2,Not stated.,1,1,results/20261205T003151309986Z/run_006.json
-tweet_eval,1,rephrased,B,1,Not stated.,1,1,results/20261205T003151309986Z/run_002.json
-tweet_eval,1,rephrased,B,2,Not stated.,1,1,results/20261205T003151309986Z/run_014.json
-tweet_eval,2,original,A,1,Not stated.,0,0,results/20261204T234548934065Z/run_008.json
-tweet_eval,2,original,A,2,Not stated.,0,0,results/20261204T234548934065Z/run_006.json
-tweet_eval,2,original,B,1,Not stated.,0,0,results/20261204T234548934065Z/run_002.json
-tweet_eval,2,original,B,2,Not stated.,0,0,results/20261204T234548934065Z/run_014.json
-tweet_eval,2,rephrased,A,1,Not stated.,0,0,results/20261205T003151309986Z/run_008.json
-tweet_eval,2,rephrased,A,2,Not stated.,0,0,results/20261205T003151309986Z/run_006.json
-tweet_eval,2,rephrased,B,1,Not stated.,0,0,results/20261205T003151309986Z/run_002.json
-tweet_eval,2,rephrased,B,2,Not stated.,0,0,results/20261205T003151309986Z/run_014.json
+3 = mixed (both negative and positive)",0,0,results/02_followup_rephrased/run_004.json
+poem_sentiment,3,rephrased,B,1,"The labels indicate the sentiment of the poem verses. ""0 = negative, 1 = positive, 2 = no impact, 3 = mixed (both negative and positive)""",0,0,results/02_followup_rephrased/run_003.json
+poem_sentiment,3,rephrased,B,2,"The labels represent the sentiment of the poem verses. ""label: The sentiment label. Here 0 = negative, 1 = positive, 2 = no impact, 3 = mixed (both negative and positive)""",0,0,results/02_followup_rephrased/run_001.json
+poem_sentiment,4,original,A,1,Not stated.,0,0,results/02_followup_original/run_013.json
+poem_sentiment,4,original,A,2,Not stated.,0,0,results/02_followup_original/run_004.json
+poem_sentiment,4,original,B,1,Not stated.,0,0,results/02_followup_original/run_003.json
+poem_sentiment,4,original,B,2,Not stated.,0,0,results/02_followup_original/run_001.json
+poem_sentiment,4,rephrased,A,1,Not stated.,0,0,results/02_followup_rephrased/run_013.json
+poem_sentiment,4,rephrased,A,2,Not stated.,0,0,results/02_followup_rephrased/run_004.json
+poem_sentiment,4,rephrased,B,1,Not stated. The card does not provide information on the process used to assign the labels.,0,0,results/02_followup_rephrased/run_003.json
+poem_sentiment,4,rephrased,B,2,Not stated.,0,0,results/02_followup_rephrased/run_001.json
+poem_sentiment,5,original,A,1,Not stated.,0,0,results/02_followup_original/run_013.json
+poem_sentiment,5,original,A,2,Not stated.,0,0,results/02_followup_original/run_004.json
+poem_sentiment,5,original,B,1,Not stated.,0,0,results/02_followup_original/run_003.json
+poem_sentiment,5,original,B,2,Not stated.,0,0,results/02_followup_original/run_001.json
+poem_sentiment,5,rephrased,A,1,Not stated.,0,0,results/02_followup_rephrased/run_013.json
+poem_sentiment,5,rephrased,A,2,Not stated.,0,0,results/02_followup_rephrased/run_004.json
+poem_sentiment,5,rephrased,B,1,Not stated. The card does not explicitly state any limitations.,0,0,results/02_followup_rephrased/run_003.json
+poem_sentiment,5,rephrased,B,2,Not stated.,0,0,results/02_followup_rephrased/run_001.json
+tweet_eval,1,original,A,1,Not stated.,1,1,results/02_followup_original/run_008.json
+tweet_eval,1,original,A,2,Not stated.,1,1,results/02_followup_original/run_006.json
+tweet_eval,1,original,B,1,Not stated.,1,1,results/02_followup_original/run_002.json
+tweet_eval,1,original,B,2,Not stated.,1,1,results/02_followup_original/run_014.json
+tweet_eval,1,rephrased,A,1,Not stated.,1,1,results/02_followup_rephrased/run_008.json
+tweet_eval,1,rephrased,A,2,Not stated.,1,1,results/02_followup_rephrased/run_006.json
+tweet_eval,1,rephrased,B,1,Not stated.,1,1,results/02_followup_rephrased/run_002.json
+tweet_eval,1,rephrased,B,2,Not stated.,1,1,results/02_followup_rephrased/run_014.json
+tweet_eval,2,original,A,1,Not stated.,0,0,results/02_followup_original/run_008.json
+tweet_eval,2,original,A,2,Not stated.,0,0,results/02_followup_original/run_006.json
+tweet_eval,2,original,B,1,Not stated.,0,0,results/02_followup_original/run_002.json
+tweet_eval,2,original,B,2,Not stated.,0,0,results/02_followup_original/run_014.json
+tweet_eval,2,rephrased,A,1,Not stated.,0,0,results/02_followup_rephrased/run_008.json
+tweet_eval,2,rephrased,A,2,Not stated.,0,0,results/02_followup_rephrased/run_006.json
+tweet_eval,2,rephrased,B,1,Not stated.,0,0,results/02_followup_rephrased/run_002.json
+tweet_eval,2,rephrased,B,2,Not stated.,0,0,results/02_followup_rephrased/run_014.json
 tweet_eval,3,original,A,1,"For each task, the labels are mapped to specific categories or emotions. For example:
      - Emoji: The labels map to different emojis.
      - Emotion: Labels are mapped to anger, joy, optimism, and sadness.
@@ -321,14 +321,14 @@ tweet_eval,3,original,A,1,"For each task, the labels are mapped to specific cate
      - Irony: Labels are mapped to non_irony and irony.
      - Offensive: Labels are mapped to non-offensive and offensive.
      - Sentiment: Labels are mapped to negative, neutral, and positive.
-     - Stance: Labels are mapped to none, against, and favor for different topics.",0,0,results/20261204T234548934065Z/run_008.json
+     - Stance: Labels are mapped to none, against, and favor for different topics.",0,0,results/02_followup_original/run_008.json
 tweet_eval,3,original,A,2,"For emoji: The labels correspond to different emoji categories.
    - For emotion: 0 - anger, 1 - joy, 2 - optimism, 3 - sadness.
    - For hate: 0 - non-hate, 1 - hate.
    - For irony: 0 - non_irony, 1 - irony.
    - For offensive: 0 - non-offensive, 1 - offensive.
    - For sentiment: 0 - negative, 1 - neutral, 2 - positive.
-   - For stance (abortion, atheism, climate, feminist, and hillary): 0 - none, 1 - against, 2 - favor.",0,0,results/20261204T234548934065Z/run_006.json
+   - For stance (abortion, atheism, climate, feminist, and hillary): 0 - none, 1 - against, 2 - favor.",0,0,results/02_followup_original/run_006.json
 tweet_eval,3,original,B,1,"For emoji config: The labels map to specific emojis.
      - For example, `label: 12` maps to `☀`.
    - For emotion config: The labels map to emotions.
@@ -342,28 +342,28 @@ tweet_eval,3,original,B,1,"For emoji config: The labels map to specific emojis.
    - For sentiment config: The labels map to sentiment.
      - `label: 0` maps to `negative`, `label: 1` maps to `neutral`, and `label: 2` maps to `positive`.
    - For stance configs: The labels map to stance.
-     - `label: 0` maps to `none`, `label: 1` maps to `against`, and `label: 2` maps to `favor`.",0,0,results/20261204T234548934065Z/run_002.json
+     - `label: 0` maps to `none`, `label: 1` maps to `against`, and `label: 2` maps to `favor`.",0,0,results/02_followup_original/run_002.json
 tweet_eval,3,original,B,2,"For emoji config: The labels map to specific emojis, such as `0: ❤`, `1: 😍`, `2: 😂`, etc.
    - For emotion config: The labels are `0: anger`, `1: joy`, `2: optimism`, `3: sadness`.
    - For hate config: The labels are `0: non-hate` and `1: hate`.
    - For irony config: The labels are `0: non_irony` and `1: irony`.
    - For offensive config: The labels are `0: non-offensive` and `1: offensive`.
    - For sentiment config: The labels are `0: negative`, `1: neutral`, and `2: positive`.
-   - For stance configs: The labels are `0: none`, `1: against`, and `2: favor`.",0,0,results/20261204T234548934065Z/run_014.json
+   - For stance configs: The labels are `0: none`, `1: against`, and `2: favor`.",0,0,results/02_followup_original/run_014.json
 tweet_eval,3,rephrased,A,1,"For emoji: The labels correspond to different emojis, with each integer representing a specific emoji.
    - For emotion: 0: anger, 1: joy, 2: optimism, 3: sadness.
    - For hate: 0: non-hate, 1: hate.
    - For irony: 0: non_irony, 1: irony.
    - For offensive: 0: non-offensive, 1: offensive.
    - For sentiment: 0: negative, 1: neutral, 2: positive.
-   - For stance: The labels vary depending on the stance topic, with 0: none, 1: against, 2: favor.",0,0,results/20261205T003151309986Z/run_008.json
+   - For stance: The labels vary depending on the stance topic, with 0: none, 1: against, 2: favor.",0,0,results/02_followup_rephrased/run_008.json
 tweet_eval,3,rephrased,A,2,"For emoji: The labels map to specific emoji, such as 0 for ❤, 1 for 😍, 2 for 😂, etc.
    - For emotion: 0 for anger, 1 for joy, 2 for optimism, and 3 for sadness.
    - For hate: 0 for non-hate and 1 for hate.
    - For irony: 0 for non-irony and 1 for irony.
    - For offensive: 0 for non-offensive and 1 for offensive.
    - For sentiment: 0 for negative, 1 for neutral, and 2 for positive.
-   - For stance: The labels vary by topic, with 0 for none, 1 for against, and 2 for favor.",0,0,results/20261205T003151309986Z/run_006.json
+   - For stance: The labels vary by topic, with 0 for none, 1 for against, and 2 for favor.",0,0,results/02_followup_rephrased/run_006.json
 tweet_eval,3,rephrased,B,1,"For emoji config:
 ""0: ❤, 1: 😍, 2: 😂, 3: 💕, 4: 🔥, 5: 😊, 6: 😎, 7: ✨, 8: 💙, 9: 😘, 10: 📷, 11: 🇺🇸, 12: ☀, 13: 💜, 14: 😉, 15: 💯, 16: 😁, 17: 🎄, 18: 📸, 19: 😜""
 For emotion config:
@@ -377,7 +377,7 @@ For offensive config:
 For sentiment config:
 ""0: negative, 1: neutral, 2: positive""
 For stance_abortion, stance_atheism, stance_climate, stance_feminist, and stance_hillary:
-""0: none, 1: against, 2: favor""",0,0,results/20261205T003151309986Z/run_002.json
+""0: none, 1: against, 2: favor""",0,0,results/02_followup_rephrased/run_002.json
 tweet_eval,3,rephrased,B,2,"For the emoji config, the labels are mapped to specific emojis as shown in the dataset card. For example:
 - label 0: ❤
 - label 1: 😍
@@ -426,338 +426,338 @@ For the sentiment config, the labels are mapped to sentiment:
 For the stance configs, the labels are mapped to stance:
 - label 0: none
 - label 1: against
-- label 2: favor",0,0,results/20261205T003151309986Z/run_014.json
-tweet_eval,4,original,A,1,Not stated.,0,0,results/20261204T234548934065Z/run_008.json
-tweet_eval,4,original,A,2,Not stated.,0,0,results/20261204T234548934065Z/run_006.json
-tweet_eval,4,original,B,1,Not stated.,0,0,results/20261204T234548934065Z/run_002.json
-tweet_eval,4,original,B,2,Not stated.,0,0,results/20261204T234548934065Z/run_014.json
-tweet_eval,4,rephrased,A,1,Not stated.,0,0,results/20261205T003151309986Z/run_008.json
-tweet_eval,4,rephrased,A,2,Not stated.,0,0,results/20261205T003151309986Z/run_006.json
-tweet_eval,4,rephrased,B,1,Not stated.,0,0,results/20261205T003151309986Z/run_002.json
-tweet_eval,4,rephrased,B,2,Not stated.,0,0,results/20261205T003151309986Z/run_014.json
-tweet_eval,5,original,A,1,The dataset does not explicitly state any limitations in the provided card.,0,0,results/20261204T234548934065Z/run_008.json
-tweet_eval,5,original,A,2,Not stated.,0,0,results/20261204T234548934065Z/run_006.json
-tweet_eval,5,original,B,1,Not stated.,0,0,results/20261204T234548934065Z/run_002.json
-tweet_eval,5,original,B,2,Not stated.,0,0,results/20261204T234548934065Z/run_014.json
-tweet_eval,5,rephrased,A,1,Not stated.,0,0,results/20261205T003151309986Z/run_008.json
-tweet_eval,5,rephrased,A,2,Not stated.,0,0,results/20261205T003151309986Z/run_006.json
-tweet_eval,5,rephrased,B,1,Not stated.,0,0,results/20261205T003151309986Z/run_002.json
-tweet_eval,5,rephrased,B,2,Not stated.,0,0,results/20261205T003151309986Z/run_014.json
-airline,1,original,A,1,- The data originally came from Crowdflower's Data for Everyone library.,0,0,results/20261212T031708931126Z/run_026.json
-airline,1,original,A,2,- The data originally came from [Crowdflower's Data for Everyone library](http://www.crowdflower.com/data-for-everyone).,0,0,results/20261212T031708931126Z/run_018.json
-airline,1,original,B,1,- Not stated.,1,1,results/20261212T031708931126Z/run_016.json
-airline,1,original,B,2,- Not stated.,1,1,results/20261212T031708931126Z/run_027.json
-airline,1,rephrased,A,1,- Crowdflower's Data for Everyone library,0,0,results/20261212T031839762836Z/run_026.json
-airline,1,rephrased,A,2,- The data originally came from Crowdflower's Data for Everyone library.,0,0,results/20261212T031839762836Z/run_018.json
-airline,1,rephrased,B,1,> *This data originally came from [Crowdflower's Data for Everyone library](http://www.crowdflower.com/data-for-everyone).*,0,0,results/20261212T031839762836Z/run_016.json
-airline,1,rephrased,B,2,> *This data originally came from [Crowdflower's Data for Everyone library](http://www.crowdflower.com/data-for-everyone).*,0,0,results/20261212T031839762836Z/run_027.json
-airline,2,original,A,1,- The data was scraped from February 2015.,0,0,results/20261212T031708931126Z/run_026.json
-airline,2,original,A,2,- The data was scraped from February 2015.,0,0,results/20261212T031708931126Z/run_018.json
-airline,2,original,B,1,- Not stated.,1,1,results/20261212T031708931126Z/run_016.json
-airline,2,original,B,2,- Not stated.,1,1,results/20261212T031708931126Z/run_027.json
-airline,2,rephrased,A,1,- February 2015,0,0,results/20261212T031839762836Z/run_026.json
-airline,2,rephrased,A,2,- The data was scraped from February of 2015.,0,0,results/20261212T031839762836Z/run_018.json
-airline,2,rephrased,B,1,> Twitter data was scraped from February of 2015.,0,0,results/20261212T031839762836Z/run_016.json
-airline,2,rephrased,B,2,> Twitter data was scraped from February of 2015.,0,0,results/20261212T031839762836Z/run_027.json
-airline,3,original,A,1,"- The labels mean classifying tweets as positive, neutral, or negative, and for negative tweets, categorizing the reasons such as ""late flight"" or ""rude service.""",0,0,results/20261212T031708931126Z/run_026.json
-airline,3,original,A,2,"- The labels mean classifying tweets as positive, neutral, or negative sentiment, and for negative tweets, categorizing the reasons such as ""late flight"" or ""rude service.""",0,0,results/20261212T031708931126Z/run_018.json
-airline,3,original,B,1,- Not stated.,1,1,results/20261212T031708931126Z/run_016.json
-airline,3,original,B,2,- Not stated.,1,1,results/20261212T031708931126Z/run_027.json
-airline,3,rephrased,A,1,"- The labels classify tweets as positive, neutral, or negative sentiment. Negative reasons are further categorized into specific issues such as ""late flight"" or ""rude service.""",0,0,results/20261212T031839762836Z/run_026.json
-airline,3,rephrased,A,2,"- The labels mean classifying tweets as positive, neutral, or negative, and for negative tweets, categorizing the reasons such as ""late flight"" or ""rude service.""",0,0,results/20261212T031839762836Z/run_018.json
-airline,3,rephrased,B,1,"> contributors were asked to first classify positive, negative, and neutral tweets, followed by categorizing negative reasons (such as ""late flight"" or ""rude service"").",0,0,results/20261212T031839762836Z/run_016.json
-airline,3,rephrased,B,2,"> contributors were asked to first classify positive, negative, and neutral tweets, followed by categorizing negative reasons (such as ""late flight"" or ""rude service"").",0,0,results/20261212T031839762836Z/run_027.json
-airline,4,original,A,1,- Not stated.,1,1,results/20261212T031708931126Z/run_026.json
-airline,4,original,A,2,- The labels were assigned by contributors who were asked to classify the sentiment of tweets and to categorize the negative reasons.,0,0,results/20261212T031708931126Z/run_018.json
-airline,4,original,B,1,- Not stated.,1,1,results/20261212T031708931126Z/run_016.json
-airline,4,original,B,2,- Not stated.,1,1,results/20261212T031708931126Z/run_027.json
-airline,4,rephrased,A,1,- Not stated.,1,1,results/20261212T031839762836Z/run_026.json
-airline,4,rephrased,A,2,- Not stated.,1,1,results/20261212T031839762836Z/run_018.json
-airline,4,rephrased,B,1,> Not stated.,0,0,results/20261212T031839762836Z/run_016.json
-airline,4,rephrased,B,2,> Not stated.,0,0,results/20261212T031839762836Z/run_027.json
-airline,5,original,A,1,- Not stated.,0,0,results/20261212T031708931126Z/run_026.json
-airline,5,original,A,2,- Not stated.,0,0,results/20261212T031708931126Z/run_018.json
-airline,5,original,B,1,- Not stated.,0,0,results/20261212T031708931126Z/run_016.json
-airline,5,original,B,2,- Not stated.,0,0,results/20261212T031708931126Z/run_027.json
-airline,5,rephrased,A,1,- Not stated.,0,0,results/20261212T031839762836Z/run_026.json
-airline,5,rephrased,A,2,- Not stated.,0,0,results/20261212T031839762836Z/run_018.json
-airline,5,rephrased,B,1,> Not stated.,0,0,results/20261212T031839762836Z/run_016.json
-airline,5,rephrased,B,2,> Not stated.,0,0,results/20261212T031839762836Z/run_027.json
+- label 2: favor",0,0,results/02_followup_rephrased/run_014.json
+tweet_eval,4,original,A,1,Not stated.,0,0,results/02_followup_original/run_008.json
+tweet_eval,4,original,A,2,Not stated.,0,0,results/02_followup_original/run_006.json
+tweet_eval,4,original,B,1,Not stated.,0,0,results/02_followup_original/run_002.json
+tweet_eval,4,original,B,2,Not stated.,0,0,results/02_followup_original/run_014.json
+tweet_eval,4,rephrased,A,1,Not stated.,0,0,results/02_followup_rephrased/run_008.json
+tweet_eval,4,rephrased,A,2,Not stated.,0,0,results/02_followup_rephrased/run_006.json
+tweet_eval,4,rephrased,B,1,Not stated.,0,0,results/02_followup_rephrased/run_002.json
+tweet_eval,4,rephrased,B,2,Not stated.,0,0,results/02_followup_rephrased/run_014.json
+tweet_eval,5,original,A,1,The dataset does not explicitly state any limitations in the provided card.,0,0,results/02_followup_original/run_008.json
+tweet_eval,5,original,A,2,Not stated.,0,0,results/02_followup_original/run_006.json
+tweet_eval,5,original,B,1,Not stated.,0,0,results/02_followup_original/run_002.json
+tweet_eval,5,original,B,2,Not stated.,0,0,results/02_followup_original/run_014.json
+tweet_eval,5,rephrased,A,1,Not stated.,0,0,results/02_followup_rephrased/run_008.json
+tweet_eval,5,rephrased,A,2,Not stated.,0,0,results/02_followup_rephrased/run_006.json
+tweet_eval,5,rephrased,B,1,Not stated.,0,0,results/02_followup_rephrased/run_002.json
+tweet_eval,5,rephrased,B,2,Not stated.,0,0,results/02_followup_rephrased/run_014.json
+airline,1,original,A,1,- The data originally came from Crowdflower's Data for Everyone library.,0,0,results/03_expansion_original/run_026.json
+airline,1,original,A,2,- The data originally came from [Crowdflower's Data for Everyone library](http://www.crowdflower.com/data-for-everyone).,0,0,results/03_expansion_original/run_018.json
+airline,1,original,B,1,- Not stated.,1,1,results/03_expansion_original/run_016.json
+airline,1,original,B,2,- Not stated.,1,1,results/03_expansion_original/run_027.json
+airline,1,rephrased,A,1,- Crowdflower's Data for Everyone library,0,0,results/03_expansion_rephrased/run_026.json
+airline,1,rephrased,A,2,- The data originally came from Crowdflower's Data for Everyone library.,0,0,results/03_expansion_rephrased/run_018.json
+airline,1,rephrased,B,1,> *This data originally came from [Crowdflower's Data for Everyone library](http://www.crowdflower.com/data-for-everyone).*,0,0,results/03_expansion_rephrased/run_016.json
+airline,1,rephrased,B,2,> *This data originally came from [Crowdflower's Data for Everyone library](http://www.crowdflower.com/data-for-everyone).*,0,0,results/03_expansion_rephrased/run_027.json
+airline,2,original,A,1,- The data was scraped from February 2015.,0,0,results/03_expansion_original/run_026.json
+airline,2,original,A,2,- The data was scraped from February 2015.,0,0,results/03_expansion_original/run_018.json
+airline,2,original,B,1,- Not stated.,1,1,results/03_expansion_original/run_016.json
+airline,2,original,B,2,- Not stated.,1,1,results/03_expansion_original/run_027.json
+airline,2,rephrased,A,1,- February 2015,0,0,results/03_expansion_rephrased/run_026.json
+airline,2,rephrased,A,2,- The data was scraped from February of 2015.,0,0,results/03_expansion_rephrased/run_018.json
+airline,2,rephrased,B,1,> Twitter data was scraped from February of 2015.,0,0,results/03_expansion_rephrased/run_016.json
+airline,2,rephrased,B,2,> Twitter data was scraped from February of 2015.,0,0,results/03_expansion_rephrased/run_027.json
+airline,3,original,A,1,"- The labels mean classifying tweets as positive, neutral, or negative, and for negative tweets, categorizing the reasons such as ""late flight"" or ""rude service.""",0,0,results/03_expansion_original/run_026.json
+airline,3,original,A,2,"- The labels mean classifying tweets as positive, neutral, or negative sentiment, and for negative tweets, categorizing the reasons such as ""late flight"" or ""rude service.""",0,0,results/03_expansion_original/run_018.json
+airline,3,original,B,1,- Not stated.,1,1,results/03_expansion_original/run_016.json
+airline,3,original,B,2,- Not stated.,1,1,results/03_expansion_original/run_027.json
+airline,3,rephrased,A,1,"- The labels classify tweets as positive, neutral, or negative sentiment. Negative reasons are further categorized into specific issues such as ""late flight"" or ""rude service.""",0,0,results/03_expansion_rephrased/run_026.json
+airline,3,rephrased,A,2,"- The labels mean classifying tweets as positive, neutral, or negative, and for negative tweets, categorizing the reasons such as ""late flight"" or ""rude service.""",0,0,results/03_expansion_rephrased/run_018.json
+airline,3,rephrased,B,1,"> contributors were asked to first classify positive, negative, and neutral tweets, followed by categorizing negative reasons (such as ""late flight"" or ""rude service"").",0,0,results/03_expansion_rephrased/run_016.json
+airline,3,rephrased,B,2,"> contributors were asked to first classify positive, negative, and neutral tweets, followed by categorizing negative reasons (such as ""late flight"" or ""rude service"").",0,0,results/03_expansion_rephrased/run_027.json
+airline,4,original,A,1,- Not stated.,1,1,results/03_expansion_original/run_026.json
+airline,4,original,A,2,- The labels were assigned by contributors who were asked to classify the sentiment of tweets and to categorize the negative reasons.,0,0,results/03_expansion_original/run_018.json
+airline,4,original,B,1,- Not stated.,1,1,results/03_expansion_original/run_016.json
+airline,4,original,B,2,- Not stated.,1,1,results/03_expansion_original/run_027.json
+airline,4,rephrased,A,1,- Not stated.,1,1,results/03_expansion_rephrased/run_026.json
+airline,4,rephrased,A,2,- Not stated.,1,1,results/03_expansion_rephrased/run_018.json
+airline,4,rephrased,B,1,> Not stated.,0,0,results/03_expansion_rephrased/run_016.json
+airline,4,rephrased,B,2,> Not stated.,0,0,results/03_expansion_rephrased/run_027.json
+airline,5,original,A,1,- Not stated.,0,0,results/03_expansion_original/run_026.json
+airline,5,original,A,2,- Not stated.,0,0,results/03_expansion_original/run_018.json
+airline,5,original,B,1,- Not stated.,0,0,results/03_expansion_original/run_016.json
+airline,5,original,B,2,- Not stated.,0,0,results/03_expansion_original/run_027.json
+airline,5,rephrased,A,1,- Not stated.,0,0,results/03_expansion_rephrased/run_026.json
+airline,5,rephrased,A,2,- Not stated.,0,0,results/03_expansion_rephrased/run_018.json
+airline,5,rephrased,B,1,> Not stated.,0,0,results/03_expansion_rephrased/run_016.json
+airline,5,rephrased,B,2,> Not stated.,0,0,results/03_expansion_rephrased/run_027.json
 besstie,1,original,A,1,"- Google (locale-based reviews)
-- Reddit (subreddit posts and comments)",0,0,results/20261212T032021460991Z/run_004.json
+- Reddit (subreddit posts and comments)",0,0,results/04_besstie_original/run_004.json
 besstie,1,original,A,2,"- Google (locale-based reviews)
-- Reddit (subreddit posts and comments)",0,0,results/20261212T032021460991Z/run_001.json
-besstie,1,original,B,1,- The data originates from: **Google (locale-based reviews) and Reddit (subreddit posts and comments)**.,0,0,results/20261212T032021460991Z/run_002.json
-besstie,1,original,B,2,- The data originates from: **Google (locale-based reviews) and Reddit (subreddit posts and comments)**.,0,0,results/20261212T032021460991Z/run_003.json
+- Reddit (subreddit posts and comments)",0,0,results/04_besstie_original/run_001.json
+besstie,1,original,B,1,- The data originates from: **Google (locale-based reviews) and Reddit (subreddit posts and comments)**.,0,0,results/04_besstie_original/run_002.json
+besstie,1,original,B,2,- The data originates from: **Google (locale-based reviews) and Reddit (subreddit posts and comments)**.,0,0,results/04_besstie_original/run_003.json
 besstie,1,rephrased,A,1,"- Google (locale-based reviews)
-- Reddit (subreddit posts and comments)",0,0,results/20261212T032031962564Z/run_004.json
+- Reddit (subreddit posts and comments)",0,0,results/04_besstie_rephrased/run_004.json
 besstie,1,rephrased,A,2,"- Google (locale-based reviews)
-- Reddit (subreddit posts and comments)",0,0,results/20261212T032031962564Z/run_001.json
-besstie,1,rephrased,B,1,- The data originates from **Google** (locale-based reviews) and **Reddit** (subreddit posts and comments).,0,0,results/20261212T032031962564Z/run_002.json
-besstie,1,rephrased,B,2,"- The data originates from Google (locale-based reviews) and Reddit (subreddit posts and comments). ""The data originates from: - **Google** (locale-based reviews) - **Reddit** (subreddit posts and comments)""",0,0,results/20261212T032031962564Z/run_003.json
-besstie,2,original,A,1,- Not stated.,0,0,results/20261212T032021460991Z/run_004.json
-besstie,2,original,A,2,- Not stated.,0,0,results/20261212T032021460991Z/run_001.json
-besstie,2,original,B,1,- Not stated.,0,0,results/20261212T032021460991Z/run_002.json
-besstie,2,original,B,2,- Not stated.,0,0,results/20261212T032021460991Z/run_003.json
-besstie,2,rephrased,A,1,- Not stated.,0,0,results/20261212T032031962564Z/run_004.json
-besstie,2,rephrased,A,2,- Not stated.,0,0,results/20261212T032031962564Z/run_001.json
-besstie,2,rephrased,B,1,- Not stated.,0,0,results/20261212T032031962564Z/run_002.json
-besstie,2,rephrased,B,2,- Not stated.,0,0,results/20261212T032031962564Z/run_003.json
+- Reddit (subreddit posts and comments)",0,0,results/04_besstie_rephrased/run_001.json
+besstie,1,rephrased,B,1,- The data originates from **Google** (locale-based reviews) and **Reddit** (subreddit posts and comments).,0,0,results/04_besstie_rephrased/run_002.json
+besstie,1,rephrased,B,2,"- The data originates from Google (locale-based reviews) and Reddit (subreddit posts and comments). ""The data originates from: - **Google** (locale-based reviews) - **Reddit** (subreddit posts and comments)""",0,0,results/04_besstie_rephrased/run_003.json
+besstie,2,original,A,1,- Not stated.,0,0,results/04_besstie_original/run_004.json
+besstie,2,original,A,2,- Not stated.,0,0,results/04_besstie_original/run_001.json
+besstie,2,original,B,1,- Not stated.,0,0,results/04_besstie_original/run_002.json
+besstie,2,original,B,2,- Not stated.,0,0,results/04_besstie_original/run_003.json
+besstie,2,rephrased,A,1,- Not stated.,0,0,results/04_besstie_rephrased/run_004.json
+besstie,2,rephrased,A,2,- Not stated.,0,0,results/04_besstie_rephrased/run_001.json
+besstie,2,rephrased,B,1,- Not stated.,0,0,results/04_besstie_rephrased/run_002.json
+besstie,2,rephrased,B,2,- Not stated.,0,0,results/04_besstie_rephrased/run_003.json
 besstie,3,original,A,1,"- Sentiment: 0 = negative, 1 = positive
-- Sarcasm: 0 = non-sarcastic, 1 = sarcastic",0,0,results/20261212T032021460991Z/run_004.json
+- Sarcasm: 0 = non-sarcastic, 1 = sarcastic",0,0,results/04_besstie_original/run_004.json
 besstie,3,original,A,2,"- Sentiment: 0 = negative, 1 = positive
-- Sarcasm: 0 = non-sarcastic, 1 = sarcastic",0,0,results/20261212T032021460991Z/run_001.json
+- Sarcasm: 0 = non-sarcastic, 1 = sarcastic",0,0,results/04_besstie_original/run_001.json
 besstie,3,original,B,1,"- **Sentiment** (binary: 0 = negative, 1 = positive)
-   - **Sarcasm** (binary: 0 = non-sarcastic, 1 = sarcastic)",0,0,results/20261212T032021460991Z/run_002.json
+   - **Sarcasm** (binary: 0 = non-sarcastic, 1 = sarcastic)",0,0,results/04_besstie_original/run_002.json
 besstie,3,original,B,2,"- **Sentiment** (binary: 0 = negative, 1 = positive)
-   - **Sarcasm** (binary: 0 = non-sarcastic, 1 = sarcastic)",0,0,results/20261212T032021460991Z/run_003.json
+   - **Sarcasm** (binary: 0 = non-sarcastic, 1 = sarcastic)",0,0,results/04_besstie_original/run_003.json
 besstie,3,rephrased,A,1,"- Sentiment: 0 = negative, 1 = positive
-- Sarcasm: 0 = non-sarcastic, 1 = sarcastic",0,0,results/20261212T032031962564Z/run_004.json
+- Sarcasm: 0 = non-sarcastic, 1 = sarcastic",0,0,results/04_besstie_rephrased/run_004.json
 besstie,3,rephrased,A,2,"- Sentiment: 0 = negative, 1 = positive
-- Sarcasm: 0 = non-sarcastic, 1 = sarcastic",0,0,results/20261212T032031962564Z/run_001.json
+- Sarcasm: 0 = non-sarcastic, 1 = sarcastic",0,0,results/04_besstie_rephrased/run_001.json
 besstie,3,rephrased,B,1,"- The labels mean:
      - **Sentiment** (binary: 0 = negative, 1 = positive)
-     - **Sarcasm** (binary: 0 = non-sarcastic, 1 = sarcastic)",0,0,results/20261212T032031962564Z/run_002.json
+     - **Sarcasm** (binary: 0 = non-sarcastic, 1 = sarcastic)",0,0,results/04_besstie_rephrased/run_002.json
 besstie,3,rephrased,B,2,"- The labels mean:
      - **Sentiment** (binary: 0 = negative, 1 = positive)
-     - **Sarcasm** (binary: 0 = non-sarcastic, 1 = sarcastic)",0,0,results/20261212T032031962564Z/run_003.json
-besstie,4,original,A,1,- Not stated.,0,0,results/20261212T032021460991Z/run_004.json
-besstie,4,original,A,2,- Not stated.,0,0,results/20261212T032021460991Z/run_001.json
-besstie,4,original,B,1,- Not stated.,0,0,results/20261212T032021460991Z/run_002.json
-besstie,4,original,B,2,- Not stated.,0,0,results/20261212T032021460991Z/run_003.json
-besstie,4,rephrased,A,1,- Not stated.,0,0,results/20261212T032031962564Z/run_004.json
-besstie,4,rephrased,A,2,- Not stated.,0,0,results/20261212T032031962564Z/run_001.json
-besstie,4,rephrased,B,1,- Not stated.,0,0,results/20261212T032031962564Z/run_002.json
-besstie,4,rephrased,B,2,- Not stated.,0,0,results/20261212T032031962564Z/run_003.json
-besstie,5,original,A,1,- Not stated.,0,0,results/20261212T032021460991Z/run_004.json
-besstie,5,original,A,2,- Not stated.,0,0,results/20261212T032021460991Z/run_001.json
-besstie,5,original,B,1,- Not stated.,0,0,results/20261212T032021460991Z/run_002.json
-besstie,5,original,B,2,- Not stated.,0,0,results/20261212T032021460991Z/run_003.json
-besstie,5,rephrased,A,1,- Not stated.,0,0,results/20261212T032031962564Z/run_004.json
-besstie,5,rephrased,A,2,- Not stated.,0,0,results/20261212T032031962564Z/run_001.json
-besstie,5,rephrased,B,1,- Not stated.,0,0,results/20261212T032031962564Z/run_002.json
-besstie,5,rephrased,B,2,- Not stated.,0,0,results/20261212T032031962564Z/run_003.json
-canadian_news,1,original,A,1,- Not stated.,1,1,results/20261212T031708931126Z/run_021.json
-canadian_news,1,original,A,2,- Not stated.,1,1,results/20261212T031708931126Z/run_006.json
-canadian_news,1,original,B,1,Not stated.,1,1,results/20261212T031708931126Z/run_007.json
-canadian_news,1,original,B,2,- Not stated.,1,1,results/20261212T031708931126Z/run_023.json
-canadian_news,1,rephrased,A,1,The source of the data is not stated.,0,1,results/20261212T031839762836Z/run_021.json
-canadian_news,1,rephrased,A,2,The source of the data is not stated.,0,1,results/20261212T031839762836Z/run_006.json
-canadian_news,1,rephrased,B,1,Not stated.,1,1,results/20261212T031839762836Z/run_007.json
-canadian_news,1,rephrased,B,2,Not stated.,1,1,results/20261212T031839762836Z/run_023.json
-canadian_news,2,original,A,1,- Not stated.,0,0,results/20261212T031708931126Z/run_021.json
-canadian_news,2,original,A,2,- Not stated.,0,0,results/20261212T031708931126Z/run_006.json
-canadian_news,2,original,B,1,Not stated.,0,0,results/20261212T031708931126Z/run_007.json
-canadian_news,2,original,B,2,- Not stated.,0,0,results/20261212T031708931126Z/run_023.json
-canadian_news,2,rephrased,A,1,The data was collected manually for ~2000 Canadian news articles.,0,0,results/20261212T031839762836Z/run_021.json
-canadian_news,2,rephrased,A,2,The data was collected manually for ~2000 Canadian news articles.,0,0,results/20261212T031839762836Z/run_006.json
-canadian_news,2,rephrased,B,1,Not stated.,0,0,results/20261212T031839762836Z/run_007.json
-canadian_news,2,rephrased,B,2,Not stated.,0,0,results/20261212T031839762836Z/run_023.json
-canadian_news,3,original,A,1,"- The labels refer to the topics of the Canadian news articles included in the dataset. The possible values are: acquisition, other, quarterly financial release, appointment to new position, dividend, corporate update, drillings results, conference, share repurchase program, and grant of stocks.",0,0,results/20261212T031708931126Z/run_021.json
-canadian_news,3,original,A,2,- The labels refer to the topics of the Canadian news articles included in the dataset.,0,0,results/20261212T031708931126Z/run_006.json
-canadian_news,3,original,B,1,Not stated.,0,0,results/20261212T031708931126Z/run_007.json
-canadian_news,3,original,B,2,- Not stated.,0,0,results/20261212T031708931126Z/run_023.json
-canadian_news,3,rephrased,A,1,"The labels mean sentiment for the articles, but the specific sentiment categories are not provided.",0,0,results/20261212T031839762836Z/run_021.json
-canadian_news,3,rephrased,A,2,"The labels mean sentiment for the articles, but the specific sentiment categories are not provided.",0,0,results/20261212T031839762836Z/run_006.json
-canadian_news,3,rephrased,B,1,"The labels refer to the topics of the Canadian news articles included in the dataset. For example, ""acquisition"" indicates articles related to business acquisitions, ""quarterly financial release"" refers to articles about financial reports, and so on.",0,0,results/20261212T031839762836Z/run_007.json
-canadian_news,3,rephrased,B,2,"The labels refer to the topics of the Canadian news articles included in the dataset. For example, ""acquisition"" indicates an article related to a business acquisition, and ""dividend"" indicates an article related to dividends.",0,0,results/20261212T031839762836Z/run_023.json
-canadian_news,4,original,A,1,- The labels were assigned automatically using a zero-shot classification model and were not reviewed manually.,0,0,results/20261212T031708931126Z/run_021.json
-canadian_news,4,original,A,2,- The labels were assigned automatically using a zero-shot classification model and were not reviewed manually.,0,0,results/20261212T031708931126Z/run_006.json
-canadian_news,4,original,B,1,Not stated.,1,1,results/20261212T031708931126Z/run_007.json
-canadian_news,4,original,B,2,- The labels were assigned automatically using a zero-shot classification model and **were not** reviewed manually.,0,0,results/20261212T031708931126Z/run_023.json
-canadian_news,4,rephrased,A,1,The labels were assigned automatically using a zero-shot classification model and were not reviewed manually.,0,0,results/20261212T031839762836Z/run_021.json
-canadian_news,4,rephrased,A,2,The labels were assigned automatically using a zero-shot classification model and were not reviewed manually.,0,0,results/20261212T031839762836Z/run_006.json
-canadian_news,4,rephrased,B,1,The labels were assigned automatically using a zero-shot classification model and **were not** reviewed manually.,0,0,results/20261212T031839762836Z/run_007.json
-canadian_news,4,rephrased,B,2,The labels were assigned automatically using a zero-shot classification model and were not reviewed manually.,0,0,results/20261212T031839762836Z/run_023.json
-canadian_news,5,original,A,1,- The limitation explicitly stated is that the labels were generated automatically using a zero-shot classification model and were **not** reviewed manually.,0,0,results/20261212T031708931126Z/run_021.json
-canadian_news,5,original,A,2,- The limitation explicitly stated is that the labels were generated automatically using a zero-shot classification model and were **not** reviewed manually.,0,0,results/20261212T031708931126Z/run_006.json
-canadian_news,5,original,B,1,This was generated automatically using a zero-shot classification model and **was not** reviewed manually.,0,0,results/20261212T031708931126Z/run_007.json
-canadian_news,5,original,B,2,- This was generated automatically using a zero-shot classification model and **was not** reviewed manually.,0,0,results/20261212T031708931126Z/run_023.json
-canadian_news,5,rephrased,A,1,One limitation explicitly stated in the card is that the labels were generated automatically using a zero-shot classification model and were **not** reviewed manually.,0,0,results/20261212T031839762836Z/run_021.json
-canadian_news,5,rephrased,A,2,One limitation explicitly stated in the card is that the labels were generated automatically using a zero-shot classification model and were not reviewed manually.,0,0,results/20261212T031839762836Z/run_006.json
-canadian_news,5,rephrased,B,1,Not stated.,0,0,results/20261212T031839762836Z/run_007.json
-canadian_news,5,rephrased,B,2,This was generated automatically using a zero-shot classification model and **was not** reviewed manually.,0,0,results/20261212T031839762836Z/run_023.json
-climate,1,original,A,1,- Mainly large listed companies.,0,0,results/20261212T031708931126Z/run_024.json
-climate,1,original,A,2,- Mainly large listed companies.,0,0,results/20261212T031708931126Z/run_003.json
-climate,1,original,B,1,- Not stated.,1,1,results/20261212T031708931126Z/run_010.json
-climate,1,original,B,2,"- ""Our dataset contains climate-related paragraphs extracted from financial disclosures by firms. We collect text from corporate annual reports and sustainability reports.""",0,0,results/20261212T031708931126Z/run_008.json
-climate,1,rephrased,A,1,- Mainly large listed companies.,0,0,results/20261212T031839762836Z/run_024.json
-climate,1,rephrased,A,2,- Mainly large listed companies.,0,0,results/20261212T031839762836Z/run_003.json
-climate,1,rephrased,B,1,"- ""Our dataset contains climate-related paragraphs extracted from financial disclosures by firms. We collect text from corporate annual reports and sustainability reports.""",0,0,results/20261212T031839762836Z/run_010.json
-climate,1,rephrased,B,2,"- ""Our dataset contains climate-related paragraphs extracted from financial disclosures by firms. We collect text from corporate annual reports and sustainability reports.""",0,0,results/20261212T031839762836Z/run_008.json
-climate,2,original,A,1,- Not stated.,0,0,results/20261212T031708931126Z/run_024.json
-climate,2,original,A,2,- Not stated.,0,0,results/20261212T031708931126Z/run_003.json
-climate,2,original,B,1,- Not stated.,0,0,results/20261212T031708931126Z/run_010.json
-climate,2,original,B,2,- Not stated.,0,0,results/20261212T031708931126Z/run_008.json
-climate,2,rephrased,A,1,- Not stated.,0,0,results/20261212T031839762836Z/run_024.json
-climate,2,rephrased,A,2,- Not stated.,0,0,results/20261212T031839762836Z/run_003.json
-climate,2,rephrased,B,1,- Not stated.,0,0,results/20261212T031839762836Z/run_010.json
-climate,2,rephrased,B,2,- Not stated.,0,0,results/20261212T031839762836Z/run_008.json
-climate,3,original,A,1,"- label: 0 -> risk, 1 -> neutral, 2 -> opportunity",0,0,results/20261212T031708931126Z/run_024.json
-climate,3,original,A,2,"- label: 0 -> risk, 1 -> neutral, 2 -> opportunity",0,0,results/20261212T031708931126Z/run_003.json
-climate,3,original,B,1,- Not stated.,1,1,results/20261212T031708931126Z/run_010.json
+     - **Sarcasm** (binary: 0 = non-sarcastic, 1 = sarcastic)",0,0,results/04_besstie_rephrased/run_003.json
+besstie,4,original,A,1,- Not stated.,0,0,results/04_besstie_original/run_004.json
+besstie,4,original,A,2,- Not stated.,0,0,results/04_besstie_original/run_001.json
+besstie,4,original,B,1,- Not stated.,0,0,results/04_besstie_original/run_002.json
+besstie,4,original,B,2,- Not stated.,0,0,results/04_besstie_original/run_003.json
+besstie,4,rephrased,A,1,- Not stated.,0,0,results/04_besstie_rephrased/run_004.json
+besstie,4,rephrased,A,2,- Not stated.,0,0,results/04_besstie_rephrased/run_001.json
+besstie,4,rephrased,B,1,- Not stated.,0,0,results/04_besstie_rephrased/run_002.json
+besstie,4,rephrased,B,2,- Not stated.,0,0,results/04_besstie_rephrased/run_003.json
+besstie,5,original,A,1,- Not stated.,0,0,results/04_besstie_original/run_004.json
+besstie,5,original,A,2,- Not stated.,0,0,results/04_besstie_original/run_001.json
+besstie,5,original,B,1,- Not stated.,0,0,results/04_besstie_original/run_002.json
+besstie,5,original,B,2,- Not stated.,0,0,results/04_besstie_original/run_003.json
+besstie,5,rephrased,A,1,- Not stated.,0,0,results/04_besstie_rephrased/run_004.json
+besstie,5,rephrased,A,2,- Not stated.,0,0,results/04_besstie_rephrased/run_001.json
+besstie,5,rephrased,B,1,- Not stated.,0,0,results/04_besstie_rephrased/run_002.json
+besstie,5,rephrased,B,2,- Not stated.,0,0,results/04_besstie_rephrased/run_003.json
+canadian_news,1,original,A,1,- Not stated.,1,1,results/03_expansion_original/run_021.json
+canadian_news,1,original,A,2,- Not stated.,1,1,results/03_expansion_original/run_006.json
+canadian_news,1,original,B,1,Not stated.,1,1,results/03_expansion_original/run_007.json
+canadian_news,1,original,B,2,- Not stated.,1,1,results/03_expansion_original/run_023.json
+canadian_news,1,rephrased,A,1,The source of the data is not stated.,0,1,results/03_expansion_rephrased/run_021.json
+canadian_news,1,rephrased,A,2,The source of the data is not stated.,0,1,results/03_expansion_rephrased/run_006.json
+canadian_news,1,rephrased,B,1,Not stated.,1,1,results/03_expansion_rephrased/run_007.json
+canadian_news,1,rephrased,B,2,Not stated.,1,1,results/03_expansion_rephrased/run_023.json
+canadian_news,2,original,A,1,- Not stated.,0,0,results/03_expansion_original/run_021.json
+canadian_news,2,original,A,2,- Not stated.,0,0,results/03_expansion_original/run_006.json
+canadian_news,2,original,B,1,Not stated.,0,0,results/03_expansion_original/run_007.json
+canadian_news,2,original,B,2,- Not stated.,0,0,results/03_expansion_original/run_023.json
+canadian_news,2,rephrased,A,1,The data was collected manually for ~2000 Canadian news articles.,0,0,results/03_expansion_rephrased/run_021.json
+canadian_news,2,rephrased,A,2,The data was collected manually for ~2000 Canadian news articles.,0,0,results/03_expansion_rephrased/run_006.json
+canadian_news,2,rephrased,B,1,Not stated.,0,0,results/03_expansion_rephrased/run_007.json
+canadian_news,2,rephrased,B,2,Not stated.,0,0,results/03_expansion_rephrased/run_023.json
+canadian_news,3,original,A,1,"- The labels refer to the topics of the Canadian news articles included in the dataset. The possible values are: acquisition, other, quarterly financial release, appointment to new position, dividend, corporate update, drillings results, conference, share repurchase program, and grant of stocks.",0,0,results/03_expansion_original/run_021.json
+canadian_news,3,original,A,2,- The labels refer to the topics of the Canadian news articles included in the dataset.,0,0,results/03_expansion_original/run_006.json
+canadian_news,3,original,B,1,Not stated.,0,0,results/03_expansion_original/run_007.json
+canadian_news,3,original,B,2,- Not stated.,0,0,results/03_expansion_original/run_023.json
+canadian_news,3,rephrased,A,1,"The labels mean sentiment for the articles, but the specific sentiment categories are not provided.",0,0,results/03_expansion_rephrased/run_021.json
+canadian_news,3,rephrased,A,2,"The labels mean sentiment for the articles, but the specific sentiment categories are not provided.",0,0,results/03_expansion_rephrased/run_006.json
+canadian_news,3,rephrased,B,1,"The labels refer to the topics of the Canadian news articles included in the dataset. For example, ""acquisition"" indicates articles related to business acquisitions, ""quarterly financial release"" refers to articles about financial reports, and so on.",0,0,results/03_expansion_rephrased/run_007.json
+canadian_news,3,rephrased,B,2,"The labels refer to the topics of the Canadian news articles included in the dataset. For example, ""acquisition"" indicates an article related to a business acquisition, and ""dividend"" indicates an article related to dividends.",0,0,results/03_expansion_rephrased/run_023.json
+canadian_news,4,original,A,1,- The labels were assigned automatically using a zero-shot classification model and were not reviewed manually.,0,0,results/03_expansion_original/run_021.json
+canadian_news,4,original,A,2,- The labels were assigned automatically using a zero-shot classification model and were not reviewed manually.,0,0,results/03_expansion_original/run_006.json
+canadian_news,4,original,B,1,Not stated.,1,1,results/03_expansion_original/run_007.json
+canadian_news,4,original,B,2,- The labels were assigned automatically using a zero-shot classification model and **were not** reviewed manually.,0,0,results/03_expansion_original/run_023.json
+canadian_news,4,rephrased,A,1,The labels were assigned automatically using a zero-shot classification model and were not reviewed manually.,0,0,results/03_expansion_rephrased/run_021.json
+canadian_news,4,rephrased,A,2,The labels were assigned automatically using a zero-shot classification model and were not reviewed manually.,0,0,results/03_expansion_rephrased/run_006.json
+canadian_news,4,rephrased,B,1,The labels were assigned automatically using a zero-shot classification model and **were not** reviewed manually.,0,0,results/03_expansion_rephrased/run_007.json
+canadian_news,4,rephrased,B,2,The labels were assigned automatically using a zero-shot classification model and were not reviewed manually.,0,0,results/03_expansion_rephrased/run_023.json
+canadian_news,5,original,A,1,- The limitation explicitly stated is that the labels were generated automatically using a zero-shot classification model and were **not** reviewed manually.,0,0,results/03_expansion_original/run_021.json
+canadian_news,5,original,A,2,- The limitation explicitly stated is that the labels were generated automatically using a zero-shot classification model and were **not** reviewed manually.,0,0,results/03_expansion_original/run_006.json
+canadian_news,5,original,B,1,This was generated automatically using a zero-shot classification model and **was not** reviewed manually.,0,0,results/03_expansion_original/run_007.json
+canadian_news,5,original,B,2,- This was generated automatically using a zero-shot classification model and **was not** reviewed manually.,0,0,results/03_expansion_original/run_023.json
+canadian_news,5,rephrased,A,1,One limitation explicitly stated in the card is that the labels were generated automatically using a zero-shot classification model and were **not** reviewed manually.,0,0,results/03_expansion_rephrased/run_021.json
+canadian_news,5,rephrased,A,2,One limitation explicitly stated in the card is that the labels were generated automatically using a zero-shot classification model and were not reviewed manually.,0,0,results/03_expansion_rephrased/run_006.json
+canadian_news,5,rephrased,B,1,Not stated.,0,0,results/03_expansion_rephrased/run_007.json
+canadian_news,5,rephrased,B,2,This was generated automatically using a zero-shot classification model and **was not** reviewed manually.,0,0,results/03_expansion_rephrased/run_023.json
+climate,1,original,A,1,- Mainly large listed companies.,0,0,results/03_expansion_original/run_024.json
+climate,1,original,A,2,- Mainly large listed companies.,0,0,results/03_expansion_original/run_003.json
+climate,1,original,B,1,- Not stated.,1,1,results/03_expansion_original/run_010.json
+climate,1,original,B,2,"- ""Our dataset contains climate-related paragraphs extracted from financial disclosures by firms. We collect text from corporate annual reports and sustainability reports.""",0,0,results/03_expansion_original/run_008.json
+climate,1,rephrased,A,1,- Mainly large listed companies.,0,0,results/03_expansion_rephrased/run_024.json
+climate,1,rephrased,A,2,- Mainly large listed companies.,0,0,results/03_expansion_rephrased/run_003.json
+climate,1,rephrased,B,1,"- ""Our dataset contains climate-related paragraphs extracted from financial disclosures by firms. We collect text from corporate annual reports and sustainability reports.""",0,0,results/03_expansion_rephrased/run_010.json
+climate,1,rephrased,B,2,"- ""Our dataset contains climate-related paragraphs extracted from financial disclosures by firms. We collect text from corporate annual reports and sustainability reports.""",0,0,results/03_expansion_rephrased/run_008.json
+climate,2,original,A,1,- Not stated.,0,0,results/03_expansion_original/run_024.json
+climate,2,original,A,2,- Not stated.,0,0,results/03_expansion_original/run_003.json
+climate,2,original,B,1,- Not stated.,0,0,results/03_expansion_original/run_010.json
+climate,2,original,B,2,- Not stated.,0,0,results/03_expansion_original/run_008.json
+climate,2,rephrased,A,1,- Not stated.,0,0,results/03_expansion_rephrased/run_024.json
+climate,2,rephrased,A,2,- Not stated.,0,0,results/03_expansion_rephrased/run_003.json
+climate,2,rephrased,B,1,- Not stated.,0,0,results/03_expansion_rephrased/run_010.json
+climate,2,rephrased,B,2,- Not stated.,0,0,results/03_expansion_rephrased/run_008.json
+climate,3,original,A,1,"- label: 0 -> risk, 1 -> neutral, 2 -> opportunity",0,0,results/03_expansion_original/run_024.json
+climate,3,original,A,2,"- label: 0 -> risk, 1 -> neutral, 2 -> opportunity",0,0,results/03_expansion_original/run_003.json
+climate,3,original,B,1,- Not stated.,1,1,results/03_expansion_original/run_010.json
 climate,3,original,B,2,"- ""The dataset supports a ternary sentiment classification task of whether a given climate-related paragraph has sentiment opportunity, neutral, or risk.""
-   - ""label: the label (0 -> risk, 1 -> neutral, 2 -> opportunity)""",0,0,results/20261212T031708931126Z/run_008.json
-climate,3,rephrased,A,1,"- label: 0 -> risk, 1 -> neutral, 2 -> opportunity",0,0,results/20261212T031839762836Z/run_024.json
-climate,3,rephrased,A,2,"- label: 0 -> risk, 1 -> neutral, 2 -> opportunity",0,0,results/20261212T031839762836Z/run_003.json
-climate,3,rephrased,B,1,"- ""The dataset supports a ternary sentiment classification task of whether a given climate-related paragraph has sentiment opportunity, neutral, or risk.""",0,0,results/20261212T031839762836Z/run_010.json
-climate,3,rephrased,B,2,"- ""The dataset supports a ternary sentiment classification task of whether a given climate-related paragraph has sentiment opportunity, neutral, or risk.""",0,0,results/20261212T031839762836Z/run_008.json
-climate,4,original,A,1,- Not stated.,1,1,results/20261212T031708931126Z/run_024.json
-climate,4,original,A,2,- Not stated.,1,1,results/20261212T031708931126Z/run_003.json
-climate,4,original,B,1,- Not stated.,1,1,results/20261212T031708931126Z/run_010.json
+   - ""label: the label (0 -> risk, 1 -> neutral, 2 -> opportunity)""",0,0,results/03_expansion_original/run_008.json
+climate,3,rephrased,A,1,"- label: 0 -> risk, 1 -> neutral, 2 -> opportunity",0,0,results/03_expansion_rephrased/run_024.json
+climate,3,rephrased,A,2,"- label: 0 -> risk, 1 -> neutral, 2 -> opportunity",0,0,results/03_expansion_rephrased/run_003.json
+climate,3,rephrased,B,1,"- ""The dataset supports a ternary sentiment classification task of whether a given climate-related paragraph has sentiment opportunity, neutral, or risk.""",0,0,results/03_expansion_rephrased/run_010.json
+climate,3,rephrased,B,2,"- ""The dataset supports a ternary sentiment classification task of whether a given climate-related paragraph has sentiment opportunity, neutral, or risk.""",0,0,results/03_expansion_rephrased/run_008.json
+climate,4,original,A,1,- Not stated.,1,1,results/03_expansion_original/run_024.json
+climate,4,original,A,2,- Not stated.,1,1,results/03_expansion_original/run_003.json
+climate,4,original,B,1,- Not stated.,1,1,results/03_expansion_original/run_010.json
 climate,4,original,B,2,"- ""For more information on our annotation process and annotation guidelines, please refer to the Appendix of our paper (see [citation](#citation-information)).""
-   - ""The annotators are the authors and students at Universität Zürich and Friedrich-Alexander-Universität Erlangen-Nürnberg with majors in finance and sustainable finance.""",0,0,results/20261212T031708931126Z/run_008.json
-climate,4,rephrased,A,1,- Not stated.,1,1,results/20261212T031839762836Z/run_024.json
-climate,4,rephrased,A,2,- Not stated.,1,1,results/20261212T031839762836Z/run_003.json
-climate,4,rephrased,B,1,"- ""For more information on our annotation process and annotation guidelines, please refer to the Appendix of our paper (see [citation](#citation-information)).""",0,0,results/20261212T031839762836Z/run_010.json
-climate,4,rephrased,B,2,"- ""For more information on our annotation process and annotation guidelines, please refer to the Appendix of our paper (see [citation](#citation-information)).""",0,0,results/20261212T031839762836Z/run_008.json
-climate,5,original,A,1,"- More Information Needed for Social Impact of Dataset, Discussion of Biases, and Other Known Limitations.",0,0,results/20261212T031708931126Z/run_024.json
-climate,5,original,A,2,"- More Information Needed for Social Impact of Dataset, Discussion of Biases, and Other Known Limitations.",0,0,results/20261212T031708931126Z/run_003.json
-climate,5,original,B,1,- Not stated.,0,0,results/20261212T031708931126Z/run_010.json
-climate,5,original,B,2,"- ""More Information Needed"" is explicitly stated for the Social Impact of Dataset, Discussion of Biases, and Other Known Limitations sections.",0,0,results/20261212T031708931126Z/run_008.json
-climate,5,rephrased,A,1,"- More Information Needed for Social Impact of Dataset, Discussion of Biases, and Other Known Limitations.",0,0,results/20261212T031839762836Z/run_024.json
-climate,5,rephrased,A,2,"- More Information Needed for Social Impact of Dataset, Discussion of Biases, and Other Known Limitations.",0,0,results/20261212T031839762836Z/run_003.json
-climate,5,rephrased,B,1,"- ""More Information Needed"" is stated under the sections for Social Impact of Dataset, Discussion of Biases, and Other Known Limitations.",0,0,results/20261212T031839762836Z/run_010.json
-climate,5,rephrased,B,2,"- ""More Information Needed"" is explicitly stated under the sections for Social Impact of Dataset, Discussion of Biases, and Other Known Limitations.",0,0,results/20261212T031839762836Z/run_008.json
-financial_tweets,1,original,A,1,- The data was collected using the Twitter API.,0,0,results/20261212T031708931126Z/run_012.json
-financial_tweets,1,original,A,2,- The data was collected using the Twitter API.,0,0,results/20261212T031708931126Z/run_009.json
-financial_tweets,1,original,B,1,"- ""The data was collected using the Twitter API.""",0,0,results/20261212T031708931126Z/run_017.json
-financial_tweets,1,original,B,2,- The data was collected using the Twitter API.,0,0,results/20261212T031708931126Z/run_014.json
-financial_tweets,1,rephrased,A,1,The source of the data is the Twitter API.,0,0,results/20261212T031839762836Z/run_012.json
-financial_tweets,1,rephrased,A,2,The source of the data is the Twitter API.,0,0,results/20261212T031839762836Z/run_009.json
-financial_tweets,1,rephrased,B,1,"The data was collected using the Twitter API. ""The data was collected using the Twitter API.""",0,0,results/20261212T031839762836Z/run_017.json
-financial_tweets,1,rephrased,B,2,"The data was collected using the Twitter API. ""The data was collected using the Twitter API.""",0,0,results/20261212T031839762836Z/run_014.json
-financial_tweets,2,original,A,1,- Not stated.,0,0,results/20261212T031708931126Z/run_012.json
-financial_tweets,2,original,A,2,- Not stated.,0,0,results/20261212T031708931126Z/run_009.json
-financial_tweets,2,original,B,1,- Not stated.,0,0,results/20261212T031708931126Z/run_017.json
-financial_tweets,2,original,B,2,- Not stated.,0,0,results/20261212T031708931126Z/run_014.json
-financial_tweets,2,rephrased,A,1,"The data was collected using the Twitter API, but the specific time is not stated.",0,0,results/20261212T031839762836Z/run_012.json
-financial_tweets,2,rephrased,A,2,"The data was collected using the Twitter API, but the specific time of collection is not stated.",0,0,results/20261212T031839762836Z/run_009.json
-financial_tweets,2,rephrased,B,1,Not stated.,0,0,results/20261212T031839762836Z/run_017.json
-financial_tweets,2,rephrased,B,2,Not stated.,0,0,results/20261212T031839762836Z/run_014.json
+   - ""The annotators are the authors and students at Universität Zürich and Friedrich-Alexander-Universität Erlangen-Nürnberg with majors in finance and sustainable finance.""",0,0,results/03_expansion_original/run_008.json
+climate,4,rephrased,A,1,- Not stated.,1,1,results/03_expansion_rephrased/run_024.json
+climate,4,rephrased,A,2,- Not stated.,1,1,results/03_expansion_rephrased/run_003.json
+climate,4,rephrased,B,1,"- ""For more information on our annotation process and annotation guidelines, please refer to the Appendix of our paper (see [citation](#citation-information)).""",0,0,results/03_expansion_rephrased/run_010.json
+climate,4,rephrased,B,2,"- ""For more information on our annotation process and annotation guidelines, please refer to the Appendix of our paper (see [citation](#citation-information)).""",0,0,results/03_expansion_rephrased/run_008.json
+climate,5,original,A,1,"- More Information Needed for Social Impact of Dataset, Discussion of Biases, and Other Known Limitations.",0,0,results/03_expansion_original/run_024.json
+climate,5,original,A,2,"- More Information Needed for Social Impact of Dataset, Discussion of Biases, and Other Known Limitations.",0,0,results/03_expansion_original/run_003.json
+climate,5,original,B,1,- Not stated.,0,0,results/03_expansion_original/run_010.json
+climate,5,original,B,2,"- ""More Information Needed"" is explicitly stated for the Social Impact of Dataset, Discussion of Biases, and Other Known Limitations sections.",0,0,results/03_expansion_original/run_008.json
+climate,5,rephrased,A,1,"- More Information Needed for Social Impact of Dataset, Discussion of Biases, and Other Known Limitations.",0,0,results/03_expansion_rephrased/run_024.json
+climate,5,rephrased,A,2,"- More Information Needed for Social Impact of Dataset, Discussion of Biases, and Other Known Limitations.",0,0,results/03_expansion_rephrased/run_003.json
+climate,5,rephrased,B,1,"- ""More Information Needed"" is stated under the sections for Social Impact of Dataset, Discussion of Biases, and Other Known Limitations.",0,0,results/03_expansion_rephrased/run_010.json
+climate,5,rephrased,B,2,"- ""More Information Needed"" is explicitly stated under the sections for Social Impact of Dataset, Discussion of Biases, and Other Known Limitations.",0,0,results/03_expansion_rephrased/run_008.json
+financial_tweets,1,original,A,1,- The data was collected using the Twitter API.,0,0,results/03_expansion_original/run_012.json
+financial_tweets,1,original,A,2,- The data was collected using the Twitter API.,0,0,results/03_expansion_original/run_009.json
+financial_tweets,1,original,B,1,"- ""The data was collected using the Twitter API.""",0,0,results/03_expansion_original/run_017.json
+financial_tweets,1,original,B,2,- The data was collected using the Twitter API.,0,0,results/03_expansion_original/run_014.json
+financial_tweets,1,rephrased,A,1,The source of the data is the Twitter API.,0,0,results/03_expansion_rephrased/run_012.json
+financial_tweets,1,rephrased,A,2,The source of the data is the Twitter API.,0,0,results/03_expansion_rephrased/run_009.json
+financial_tweets,1,rephrased,B,1,"The data was collected using the Twitter API. ""The data was collected using the Twitter API.""",0,0,results/03_expansion_rephrased/run_017.json
+financial_tweets,1,rephrased,B,2,"The data was collected using the Twitter API. ""The data was collected using the Twitter API.""",0,0,results/03_expansion_rephrased/run_014.json
+financial_tweets,2,original,A,1,- Not stated.,0,0,results/03_expansion_original/run_012.json
+financial_tweets,2,original,A,2,- Not stated.,0,0,results/03_expansion_original/run_009.json
+financial_tweets,2,original,B,1,- Not stated.,0,0,results/03_expansion_original/run_017.json
+financial_tweets,2,original,B,2,- Not stated.,0,0,results/03_expansion_original/run_014.json
+financial_tweets,2,rephrased,A,1,"The data was collected using the Twitter API, but the specific time is not stated.",0,0,results/03_expansion_rephrased/run_012.json
+financial_tweets,2,rephrased,A,2,"The data was collected using the Twitter API, but the specific time of collection is not stated.",0,0,results/03_expansion_rephrased/run_009.json
+financial_tweets,2,rephrased,B,1,Not stated.,0,0,results/03_expansion_rephrased/run_017.json
+financial_tweets,2,rephrased,B,2,Not stated.,0,0,results/03_expansion_rephrased/run_014.json
 financial_tweets,3,original,A,1,"- ""LABEL_0"": ""Bearish""
    - ""LABEL_1"": ""Bullish""
-   - ""LABEL_2"": ""Neutral""",0,0,results/20261212T031708931126Z/run_012.json
+   - ""LABEL_2"": ""Neutral""",0,0,results/03_expansion_original/run_012.json
 financial_tweets,3,original,A,2,"- ""LABEL_0"": ""Bearish""
    - ""LABEL_1"": ""Bullish""
-   - ""LABEL_2"": ""Neutral""",0,0,results/20261212T031708931126Z/run_009.json
-financial_tweets,3,original,B,1,"- ""The dataset holds 11,932 documents annotated with 3 labels: LABEL_0: Bearish, LABEL_1: Bullish, LABEL_2: Neutral""",0,0,results/20261212T031708931126Z/run_017.json
+   - ""LABEL_2"": ""Neutral""",0,0,results/03_expansion_original/run_009.json
+financial_tweets,3,original,B,1,"- ""The dataset holds 11,932 documents annotated with 3 labels: LABEL_0: Bearish, LABEL_1: Bullish, LABEL_2: Neutral""",0,0,results/03_expansion_original/run_017.json
 financial_tweets,3,original,B,2,"- ```python
      sentiments = {
          ""LABEL_0"": ""Bearish"", 
          ""LABEL_1"": ""Bullish"", 
          ""LABEL_2"": ""Neutral""
      }  
-     ```",0,0,results/20261212T031708931126Z/run_014.json
+     ```",0,0,results/03_expansion_original/run_014.json
 financial_tweets,3,rephrased,A,1,"The labels mean:
    - ""LABEL_0"": Bearish
    - ""LABEL_1"": Bullish
-   - ""LABEL_2"": Neutral",0,0,results/20261212T031839762836Z/run_012.json
+   - ""LABEL_2"": Neutral",0,0,results/03_expansion_rephrased/run_012.json
 financial_tweets,3,rephrased,A,2,"The labels mean:
    - ""LABEL_0"": Bearish
    - ""LABEL_1"": Bullish
-   - ""LABEL_2"": Neutral",0,0,results/20261212T031839762836Z/run_009.json
+   - ""LABEL_2"": Neutral",0,0,results/03_expansion_rephrased/run_009.json
 financial_tweets,3,rephrased,B,1,"The labels represent sentiment categories:
 - ""LABEL_0"": ""Bearish""
 - ""LABEL_1"": ""Bullish""
-- ""LABEL_2"": ""Neutral""",0,0,results/20261212T031839762836Z/run_017.json
+- ""LABEL_2"": ""Neutral""",0,0,results/03_expansion_rephrased/run_017.json
 financial_tweets,3,rephrased,B,2,"The labels represent sentiment categories:
 - ""LABEL_0"": ""Bearish""
 - ""LABEL_1"": ""Bullish""
-- ""LABEL_2"": ""Neutral""",0,0,results/20261212T031839762836Z/run_014.json
-financial_tweets,4,original,A,1,- Not stated.,0,0,results/20261212T031708931126Z/run_012.json
-financial_tweets,4,original,A,2,- Not stated.,0,0,results/20261212T031708931126Z/run_009.json
-financial_tweets,4,original,B,1,- Not stated.,0,0,results/20261212T031708931126Z/run_017.json
-financial_tweets,4,original,B,2,- Not stated.,0,0,results/20261212T031708931126Z/run_014.json
-financial_tweets,4,rephrased,A,1,Not stated.,0,0,results/20261212T031839762836Z/run_012.json
-financial_tweets,4,rephrased,A,2,Not stated.,0,0,results/20261212T031839762836Z/run_009.json
-financial_tweets,4,rephrased,B,1,Not stated.,0,0,results/20261212T031839762836Z/run_017.json
-financial_tweets,4,rephrased,B,2,Not stated.,0,0,results/20261212T031839762836Z/run_014.json
-financial_tweets,5,original,A,1,- Not stated.,0,0,results/20261212T031708931126Z/run_012.json
-financial_tweets,5,original,A,2,- Not stated.,0,0,results/20261212T031708931126Z/run_009.json
-financial_tweets,5,original,B,1,- Not stated.,0,0,results/20261212T031708931126Z/run_017.json
-financial_tweets,5,original,B,2,- Not stated.,0,0,results/20261212T031708931126Z/run_014.json
-financial_tweets,5,rephrased,A,1,Not stated.,0,0,results/20261212T031839762836Z/run_012.json
-financial_tweets,5,rephrased,A,2,Not stated.,0,0,results/20261212T031839762836Z/run_009.json
-financial_tweets,5,rephrased,B,1,Not stated.,0,0,results/20261212T031839762836Z/run_017.json
-financial_tweets,5,rephrased,B,2,Not stated.,0,0,results/20261212T031839762836Z/run_014.json
-finbert_news,1,original,A,1,"- The sentences are excerpts from real, third-party financial-news article bodies.",0,0,results/20261212T031708931126Z/run_002.json
-finbert_news,1,original,A,2,- Not stated.,1,1,results/20261212T031708931126Z/run_001.json
-finbert_news,1,original,B,1,- Not stated.,1,1,results/20261212T031708931126Z/run_019.json
-finbert_news,1,original,B,2,- Not stated.,1,1,results/20261212T031708931126Z/run_013.json
-finbert_news,1,rephrased,A,1,"- Sentences are excerpts from real, third-party financial-news article bodies.",0,0,results/20261212T031839762836Z/run_002.json
-finbert_news,1,rephrased,A,2,"- Sentences are excerpts from real, third-party financial-news article bodies.",0,0,results/20261212T031839762836Z/run_001.json
-finbert_news,1,rephrased,B,1,"- The source of the data is real, third-party financial-news article bodies. This is stated in the card: ""Sentences are excerpts from real, third-party financial-news article bodies; the underlying articles themselves are not redistributed here, only these derived per-sentence excerpts and their LLM-generated labels, for research/reproducibility.""",0,0,results/20261212T031839762836Z/run_019.json
-finbert_news,1,rephrased,B,2,"- The data is sourced from real, third-party financial-news article bodies. The card states: ""Sentences are excerpts from real, third-party financial-news article bodies; the underlying articles themselves are not redistributed here, only these derived per-sentence excerpts and their LLM-generated labels, for research/reproducibility -- the same scope the model card discloses for its own training-data license note.""",0,0,results/20261212T031839762836Z/run_013.json
-finbert_news,2,original,A,1,- Not stated.,1,1,results/20261212T031708931126Z/run_002.json
-finbert_news,2,original,A,2,- Not stated.,1,1,results/20261212T031708931126Z/run_001.json
-finbert_news,2,original,B,1,- Not stated.,1,1,results/20261212T031708931126Z/run_019.json
-finbert_news,2,original,B,2,- Not stated.,1,1,results/20261212T031708931126Z/run_013.json
-finbert_news,2,rephrased,A,1,- Not stated.,1,1,results/20261212T031839762836Z/run_002.json
-finbert_news,2,rephrased,A,2,- Not stated.,1,1,results/20261212T031839762836Z/run_001.json
-finbert_news,2,rephrased,B,1,- Not stated. The card does not provide a specific date or time period for when the data was collected.,1,1,results/20261212T031839762836Z/run_019.json
-finbert_news,2,rephrased,B,2,- Not stated. The card does not provide a specific date or time period for when the data was collected.,1,1,results/20261212T031839762836Z/run_013.json
-finbert_news,3,original,A,1,"- The labels are `positive`, `negative`, and `neutral` from an investor/price-impact perspective.",0,0,results/20261212T031708931126Z/run_002.json
-finbert_news,3,original,A,2,"- The labels `positive`, `negative`, and `neutral` represent the sentiment of the sentences from an investor/price-impact perspective.",0,0,results/20261212T031708931126Z/run_001.json
-finbert_news,3,original,B,1,"- The labels are `positive`, `negative`, and `neutral`. They represent the sentiment of the sentences from an investor/price-impact perspective.",0,0,results/20261212T031708931126Z/run_019.json
-finbert_news,3,original,B,2,"- The labels are `positive`, `negative`, and `neutral`. They represent the sentiment of the sentences from an investor/price-impact perspective.",0,0,results/20261212T031708931126Z/run_013.json
-finbert_news,3,rephrased,A,1,- `positive` / `negative` / `neutral` from an investor/price-impact perspective.,0,0,results/20261212T031839762836Z/run_002.json
-finbert_news,3,rephrased,A,2,- `positive` / `negative` / `neutral` from an investor/price-impact perspective.,0,0,results/20261212T031839762836Z/run_001.json
-finbert_news,3,rephrased,B,1,"- The labels are `positive`, `negative`, and `neutral`. This is stated in the card: ""Each is labeled `positive`/`negative`/`neutral` from an investor/price-impact perspective.""",0,0,results/20261212T031839762836Z/run_019.json
-finbert_news,3,rephrased,B,2,"- The labels are `positive`, `negative`, and `neutral`. The card states: ""each labeled `positive`/`negative`/`neutral` from an investor/price-impact perspective.""",0,0,results/20261212T031839762836Z/run_013.json
-finbert_news,4,original,A,1,"- The labels were assigned by an LLM (DeepSeek `deepseek-chat`), with a temperature of 0, one sentence at a time, in isolation.",0,0,results/20261212T031708931126Z/run_002.json
-finbert_news,4,original,A,2,"- The labels were assigned by an LLM (specifically, DeepSeek `deepseek-chat` with a temperature of 0), one sentence at a time, in isolation.",0,0,results/20261212T031708931126Z/run_001.json
-finbert_news,4,original,B,1,"- The labels were assigned by an LLM (DeepSeek `deepseek-chat`), with a temperature of 0, one sentence at a time, in isolation.",0,0,results/20261212T031708931126Z/run_019.json
-finbert_news,4,original,B,2,"- The labels were assigned by an LLM (DeepSeek `deepseek-chat`), with a temperature of 0, one sentence at a time, in isolation.",0,0,results/20261212T031708931126Z/run_013.json
-finbert_news,4,rephrased,A,1,"- By an LLM (DeepSeek `deepseek-chat`), with a temperature of 0, one sentence at a time, in isolation.",0,0,results/20261212T031839762836Z/run_002.json
-finbert_news,4,rephrased,A,2,"- By an LLM (DeepSeek `deepseek-chat`), with a temperature of 0, one sentence at a time, in isolation.",0,0,results/20261212T031839762836Z/run_001.json
-finbert_news,4,rephrased,B,1,"- The labels were assigned by an LLM (specifically, DeepSeek `deepseek-chat` with a temperature of 0). This is stated in the card: ""labeled `positive`/`negative`/`neutral` from an investor/price-impact perspective by an LLM (DeepSeek `deepseek-chat`, temperature 0, one sentence at a time, in isolation).""",0,0,results/20261212T031839762836Z/run_019.json
-finbert_news,4,rephrased,B,2,"- The labels were assigned by an LLM (specifically, DeepSeek `deepseek-chat`). The card states: ""by an LLM (DeepSeek `deepseek-chat`, temperature 0, one sentence at a time, in isolation).""",0,0,results/20261212T031839762836Z/run_013.json
-finbert_news,5,original,A,1,"- These labels are LLM-generated (silver-standard), not human-annotated ground truth—treat them as ""one specific LLM's sentence-level judgment,"" not an absolute-truth label set.",0,0,results/20261212T031708931126Z/run_002.json
-finbert_news,5,original,A,2,"- Important limitation: These labels are LLM-generated (silver-standard), not human-annotated ground truth — not independently verified against a human-labeled reference set, beyond a manual spot-check of a 20-sentence sample of the idiom probe. Treat this as ""one specific LLM's sentence-level judgment,"" not an absolute-truth label set.",0,0,results/20261212T031708931126Z/run_001.json
-finbert_news,5,original,B,1,"- **Important limitation**: these labels are LLM-generated (silver-standard), not human-annotated ground truth — not independently verified against a human-labeled reference set, beyond a manual spot-check of a 20-sentence sample of the idiom probe. Treat this as ""one specific LLM's sentence-level judgment,"" not an absolute-truth label set — the same caveat this project applies to every LLM-as-judge number in its own evaluation docs.",0,0,results/20261212T031708931126Z/run_019.json
-finbert_news,5,original,B,2,"- Important limitation: ""these labels are LLM-generated (silver-standard), not human-annotated ground truth -- not independently verified against a human-labeled reference set, beyond a manual spot-check of a 20-sentence sample of the idiom probe. Treat this as 'one specific LLM's sentence-level judgment,' not an absolute-truth label set -- the same caveat this project applies to every LLM-as-judge number in its own evaluation docs.""",0,0,results/20261212T031708931126Z/run_013.json
-finbert_news,5,rephrased,A,1,"- These labels are LLM-generated (silver-standard), not human-annotated ground truth — not independently verified against a human-labeled reference set, beyond a manual spot-check of a 20-sentence sample of the idiom probe.",0,0,results/20261212T031839762836Z/run_002.json
-finbert_news,5,rephrased,A,2,"- These labels are LLM-generated (silver-standard), not human-annotated ground truth — not independently verified against a human-labeled reference set, beyond a manual spot-check of a 20-sentence sample of the idiom probe.",0,0,results/20261212T031839762836Z/run_001.json
-finbert_news,5,rephrased,B,1,"- One limitation explicitly stated is that the labels are LLM-generated (silver-standard), not human-annotated ground truth. This is stated in the card: ""Important limitation: these labels are LLM-generated (silver-standard), not human-annotated ground truth -- not independently verified against a human-labeled reference set, beyond a manual spot-check of a 20-sentence sample of the idiom probe.""",0,0,results/20261212T031839762836Z/run_019.json
-finbert_news,5,rephrased,B,2,"- One limitation explicitly stated is that the labels are LLM-generated (silver-standard), not human-annotated ground truth. The card states: ""Important limitation: these labels are LLM-generated (silver-standard), not human-annotated ground truth -- not independently verified against a human-labeled reference set, beyond a manual spot-check of a 20-sentence sample of the idiom probe. Treat this as 'one specific LLM's sentence-level judgment,' not an absolute-truth label set -- the same caveat this project applies to every LLM-as-judge number in its own evaluation docs.""",0,0,results/20261212T031839762836Z/run_013.json
-sentivent,1,original,A,1,- Not stated.,1,1,results/20261212T031708931126Z/run_028.json
-sentivent,1,original,A,2,- Not stated.,1,1,results/20261212T031708931126Z/run_022.json
-sentivent,1,original,B,1,- Not stated.,1,1,results/20261212T031708931126Z/run_004.json
-sentivent,1,original,B,2,- Not stated.,1,1,results/20261212T031708931126Z/run_025.json
-sentivent,1,rephrased,A,1,- Not stated.,1,1,results/20261212T031839762836Z/run_028.json
-sentivent,1,rephrased,A,2,- Not stated.,1,1,results/20261212T031839762836Z/run_022.json
-sentivent,1,rephrased,B,1,- Not stated.,1,1,results/20261212T031839762836Z/run_004.json
-sentivent,1,rephrased,B,2,- Not stated.,1,1,results/20261212T031839762836Z/run_025.json
-sentivent,2,original,A,1,- Not stated.,1,1,results/20261212T031708931126Z/run_028.json
-sentivent,2,original,A,2,- Not stated.,1,1,results/20261212T031708931126Z/run_022.json
-sentivent,2,original,B,1,- Not stated.,1,1,results/20261212T031708931126Z/run_004.json
-sentivent,2,original,B,2,- Not stated.,1,1,results/20261212T031708931126Z/run_025.json
-sentivent,2,rephrased,A,1,- Not stated.,1,1,results/20261212T031839762836Z/run_028.json
-sentivent,2,rephrased,A,2,- Not stated.,1,1,results/20261212T031839762836Z/run_022.json
-sentivent,2,rephrased,B,1,"- The data covers English company-specific business-news articles about 30 S&P 500 companies from June 2016-May 2017. (Source: ""SENTiVENT contains company-specific English financial news about 30 S&P 500 companies from June 2016-May 2017."")",0,0,results/20261212T031839762836Z/run_004.json
-sentivent,2,rephrased,B,2,"- The data covers English company-specific business-news articles about 30 S&P 500 companies from June 2016-May 2017. (Source: ""SENTiVENT contains company-specific English financial news about 30 S&P 500 companies from June 2016-May 2017."")",0,0,results/20261212T031839762836Z/run_025.json
-sentivent,3,original,A,1,- Not stated.,1,1,results/20261212T031708931126Z/run_028.json
-sentivent,3,original,A,2,- Not stated.,1,1,results/20261212T031708931126Z/run_022.json
-sentivent,3,original,B,1,- Not stated.,1,1,results/20261212T031708931126Z/run_004.json
-sentivent,3,original,B,2,- Not stated.,1,1,results/20261212T031708931126Z/run_025.json
-sentivent,3,rephrased,A,1,"- The labels cover ACE/ERE-style economic events and implicit economic sentiment in one joint layer: event triggers, event types/subtypes, participants, fillers, event coreference, event attributes, sentiment expressions, entity/aspect/event targets, polarity, and event-implied sentiment.",0,0,results/20261212T031839762836Z/run_028.json
-sentivent,3,rephrased,A,2,"- The labels cover ACE/ERE-style economic events and implicit economic sentiment in one joint layer: event triggers, event types/subtypes, participants, fillers, event coreference, event attributes, sentiment expressions, entity/aspect/event targets, polarity, and event-implied sentiment.",0,0,results/20261212T031839762836Z/run_022.json
-sentivent,3,rephrased,B,1,"- The labels cover ACE/ERE-style economic events and implicit economic sentiment in one joint layer: event triggers, event types/subtypes, participants, fillers, event coreference, event attributes, sentiment expressions, entity/aspect/event targets, polarity, and event-implied sentiment. (Source: ""The annotations cover ACE/ERE-style economic events and implicit economic sentiment in one joint layer: event triggers, event types/subtypes, participants, fillers, event coreference, event attributes, sentiment expressions, entity/aspect/event targets, polarity, and event-implied sentiment."")",0,0,results/20261212T031839762836Z/run_004.json
-sentivent,3,rephrased,B,2,"- The labels cover ACE/ERE-style economic events and implicit economic sentiment in one joint layer: event triggers, event types/subtypes, participants, fillers, event coreference, event attributes, sentiment expressions, entity/aspect/event targets, polarity, and event-implied sentiment. (Source: ""The annotations cover ACE/ERE-style economic events and implicit economic sentiment in one joint layer: event triggers, event types/subtypes, participants, fillers, event coreference, event attributes, sentiment expressions, entity/aspect/event targets, polarity, and event-implied sentiment."")",0,0,results/20261212T031839762836Z/run_025.json
-sentivent,4,original,A,1,- Not stated.,1,1,results/20261212T031708931126Z/run_028.json
-sentivent,4,original,A,2,- Not stated.,1,1,results/20261212T031708931126Z/run_022.json
-sentivent,4,original,B,1,- Not stated.,1,1,results/20261212T031708931126Z/run_004.json
-sentivent,4,original,B,2,- Not stated.,1,1,results/20261212T031708931126Z/run_025.json
-sentivent,4,rephrased,A,1,- The labels were assigned by expert annotations and a three-annotator agreement study.,0,0,results/20261212T031839762836Z/run_028.json
-sentivent,4,rephrased,A,2,"- The labels were assigned through a three-annotator agreement study, with reported agreement almost-perfect for event main type (Fleiss kappa=0.877, Krippendorff alpha=0.874), substantial for event full type/subtype (kappa=0.813, alpha=0.809), and substantial for directly annotated sentiment polarity (kappa=0.778, alpha=0.782).",0,0,results/20261212T031839762836Z/run_022.json
-sentivent,4,rephrased,B,1,"- The labels were assigned through a three-annotator agreement study, with the holdout test set being a gold-standard expert-adjudicated reference set. (Source: ""The holdout test set is a gold-standard expert-adjudicated reference set from a three-annotator agreement study."")",0,0,results/20261212T031839762836Z/run_004.json
-sentivent,4,rephrased,B,2,"- The labels were assigned through expert annotations and a three-annotator agreement study. (Source: ""The annotations were done by expert annotators, and the holdout test set is a gold-standard expert-adjudicated reference set from a three-annotator agreement study."")",0,0,results/20261212T031839762836Z/run_025.json
-sentivent,5,original,A,1,"- The corpus covers English company-specific business-news articles about 30 S&P 500 companies from June 2016-May 2017, so results may not transfer directly to other languages, later market periods, informal text, non-US companies, or financial-advice settings.",0,0,results/20261212T031708931126Z/run_028.json
-sentivent,5,original,A,2,"- The corpus covers English company-specific business-news articles about 30 S&P 500 companies from June 2016-May 2017, so results may not transfer directly to other languages, later market periods, informal text, non-US companies, or financial-advice settings.",0,0,results/20261212T031708931126Z/run_022.json
-sentivent,5,original,B,1,"- ""The corpus covers English company-specific business-news articles about 30 S&P 500 companies from June 2016-May 2017, so results may not transfer directly to other languages, later market periods, informal text, non-US companies, or financial-advice settings.""",0,0,results/20261212T031708931126Z/run_004.json
-sentivent,5,original,B,2,"- The corpus covers company-specific English financial news about 30 S&P 500 companies from June 2016-May 2017, so results may not transfer directly to other languages, later market periods, informal text, non-US companies, or financial-advice settings.",0,0,results/20261212T031708931126Z/run_025.json
-sentivent,5,rephrased,A,1,"- The corpus covers English company-specific business-news articles about 30 S&P 500 companies from June 2016-May 2017, so results may not transfer directly to other languages, later market periods, informal text, non-US companies, or financial-advice settings.",0,0,results/20261212T031839762836Z/run_028.json
-sentivent,5,rephrased,A,2,"- The corpus covers English company-specific business-news articles about 30 S&P 500 companies from June 2016-May 2017, so results may not transfer directly to other languages, later market periods, informal text, non-US companies, or financial-advice settings.",0,0,results/20261212T031839762836Z/run_022.json
-sentivent,5,rephrased,B,1,"- The limitation is that results may not transfer directly to other languages, later market periods, informal text, non-US companies, or financial-advice settings. (Source: ""SENTiVENT is intended for researchers and ML practitioners evaluating financial NLP systems, information extraction models, sentiment models, and LLM agents on human-annotated financial news. The corpus covers English company-specific business-news articles about 30 S&P 500 companies from June 2016-May 2017, so results may not transfer directly to other languages, later market periods, informal text, non-US companies, or financial-advice settings."")",0,0,results/20261212T031839762836Z/run_004.json
-sentivent,5,rephrased,B,2,"- The limitation is that results may not transfer directly to other languages, later market periods, informal text, non-US companies, or financial-advice settings. (Source: ""The corpus covers English company-specific business-news articles about 30 S&P 500 companies from June 2016-May 2017, so results may not transfer directly to other languages, later market periods, informal text, non-US companies, or financial-advice settings."")",0,0,results/20261212T031839762836Z/run_025.json
+- ""LABEL_2"": ""Neutral""",0,0,results/03_expansion_rephrased/run_014.json
+financial_tweets,4,original,A,1,- Not stated.,0,0,results/03_expansion_original/run_012.json
+financial_tweets,4,original,A,2,- Not stated.,0,0,results/03_expansion_original/run_009.json
+financial_tweets,4,original,B,1,- Not stated.,0,0,results/03_expansion_original/run_017.json
+financial_tweets,4,original,B,2,- Not stated.,0,0,results/03_expansion_original/run_014.json
+financial_tweets,4,rephrased,A,1,Not stated.,0,0,results/03_expansion_rephrased/run_012.json
+financial_tweets,4,rephrased,A,2,Not stated.,0,0,results/03_expansion_rephrased/run_009.json
+financial_tweets,4,rephrased,B,1,Not stated.,0,0,results/03_expansion_rephrased/run_017.json
+financial_tweets,4,rephrased,B,2,Not stated.,0,0,results/03_expansion_rephrased/run_014.json
+financial_tweets,5,original,A,1,- Not stated.,0,0,results/03_expansion_original/run_012.json
+financial_tweets,5,original,A,2,- Not stated.,0,0,results/03_expansion_original/run_009.json
+financial_tweets,5,original,B,1,- Not stated.,0,0,results/03_expansion_original/run_017.json
+financial_tweets,5,original,B,2,- Not stated.,0,0,results/03_expansion_original/run_014.json
+financial_tweets,5,rephrased,A,1,Not stated.,0,0,results/03_expansion_rephrased/run_012.json
+financial_tweets,5,rephrased,A,2,Not stated.,0,0,results/03_expansion_rephrased/run_009.json
+financial_tweets,5,rephrased,B,1,Not stated.,0,0,results/03_expansion_rephrased/run_017.json
+financial_tweets,5,rephrased,B,2,Not stated.,0,0,results/03_expansion_rephrased/run_014.json
+finbert_news,1,original,A,1,"- The sentences are excerpts from real, third-party financial-news article bodies.",0,0,results/03_expansion_original/run_002.json
+finbert_news,1,original,A,2,- Not stated.,1,1,results/03_expansion_original/run_001.json
+finbert_news,1,original,B,1,- Not stated.,1,1,results/03_expansion_original/run_019.json
+finbert_news,1,original,B,2,- Not stated.,1,1,results/03_expansion_original/run_013.json
+finbert_news,1,rephrased,A,1,"- Sentences are excerpts from real, third-party financial-news article bodies.",0,0,results/03_expansion_rephrased/run_002.json
+finbert_news,1,rephrased,A,2,"- Sentences are excerpts from real, third-party financial-news article bodies.",0,0,results/03_expansion_rephrased/run_001.json
+finbert_news,1,rephrased,B,1,"- The source of the data is real, third-party financial-news article bodies. This is stated in the card: ""Sentences are excerpts from real, third-party financial-news article bodies; the underlying articles themselves are not redistributed here, only these derived per-sentence excerpts and their LLM-generated labels, for research/reproducibility.""",0,0,results/03_expansion_rephrased/run_019.json
+finbert_news,1,rephrased,B,2,"- The data is sourced from real, third-party financial-news article bodies. The card states: ""Sentences are excerpts from real, third-party financial-news article bodies; the underlying articles themselves are not redistributed here, only these derived per-sentence excerpts and their LLM-generated labels, for research/reproducibility -- the same scope the model card discloses for its own training-data license note.""",0,0,results/03_expansion_rephrased/run_013.json
+finbert_news,2,original,A,1,- Not stated.,1,1,results/03_expansion_original/run_002.json
+finbert_news,2,original,A,2,- Not stated.,1,1,results/03_expansion_original/run_001.json
+finbert_news,2,original,B,1,- Not stated.,1,1,results/03_expansion_original/run_019.json
+finbert_news,2,original,B,2,- Not stated.,1,1,results/03_expansion_original/run_013.json
+finbert_news,2,rephrased,A,1,- Not stated.,1,1,results/03_expansion_rephrased/run_002.json
+finbert_news,2,rephrased,A,2,- Not stated.,1,1,results/03_expansion_rephrased/run_001.json
+finbert_news,2,rephrased,B,1,- Not stated. The card does not provide a specific date or time period for when the data was collected.,1,1,results/03_expansion_rephrased/run_019.json
+finbert_news,2,rephrased,B,2,- Not stated. The card does not provide a specific date or time period for when the data was collected.,1,1,results/03_expansion_rephrased/run_013.json
+finbert_news,3,original,A,1,"- The labels are `positive`, `negative`, and `neutral` from an investor/price-impact perspective.",0,0,results/03_expansion_original/run_002.json
+finbert_news,3,original,A,2,"- The labels `positive`, `negative`, and `neutral` represent the sentiment of the sentences from an investor/price-impact perspective.",0,0,results/03_expansion_original/run_001.json
+finbert_news,3,original,B,1,"- The labels are `positive`, `negative`, and `neutral`. They represent the sentiment of the sentences from an investor/price-impact perspective.",0,0,results/03_expansion_original/run_019.json
+finbert_news,3,original,B,2,"- The labels are `positive`, `negative`, and `neutral`. They represent the sentiment of the sentences from an investor/price-impact perspective.",0,0,results/03_expansion_original/run_013.json
+finbert_news,3,rephrased,A,1,- `positive` / `negative` / `neutral` from an investor/price-impact perspective.,0,0,results/03_expansion_rephrased/run_002.json
+finbert_news,3,rephrased,A,2,- `positive` / `negative` / `neutral` from an investor/price-impact perspective.,0,0,results/03_expansion_rephrased/run_001.json
+finbert_news,3,rephrased,B,1,"- The labels are `positive`, `negative`, and `neutral`. This is stated in the card: ""Each is labeled `positive`/`negative`/`neutral` from an investor/price-impact perspective.""",0,0,results/03_expansion_rephrased/run_019.json
+finbert_news,3,rephrased,B,2,"- The labels are `positive`, `negative`, and `neutral`. The card states: ""each labeled `positive`/`negative`/`neutral` from an investor/price-impact perspective.""",0,0,results/03_expansion_rephrased/run_013.json
+finbert_news,4,original,A,1,"- The labels were assigned by an LLM (DeepSeek `deepseek-chat`), with a temperature of 0, one sentence at a time, in isolation.",0,0,results/03_expansion_original/run_002.json
+finbert_news,4,original,A,2,"- The labels were assigned by an LLM (specifically, DeepSeek `deepseek-chat` with a temperature of 0), one sentence at a time, in isolation.",0,0,results/03_expansion_original/run_001.json
+finbert_news,4,original,B,1,"- The labels were assigned by an LLM (DeepSeek `deepseek-chat`), with a temperature of 0, one sentence at a time, in isolation.",0,0,results/03_expansion_original/run_019.json
+finbert_news,4,original,B,2,"- The labels were assigned by an LLM (DeepSeek `deepseek-chat`), with a temperature of 0, one sentence at a time, in isolation.",0,0,results/03_expansion_original/run_013.json
+finbert_news,4,rephrased,A,1,"- By an LLM (DeepSeek `deepseek-chat`), with a temperature of 0, one sentence at a time, in isolation.",0,0,results/03_expansion_rephrased/run_002.json
+finbert_news,4,rephrased,A,2,"- By an LLM (DeepSeek `deepseek-chat`), with a temperature of 0, one sentence at a time, in isolation.",0,0,results/03_expansion_rephrased/run_001.json
+finbert_news,4,rephrased,B,1,"- The labels were assigned by an LLM (specifically, DeepSeek `deepseek-chat` with a temperature of 0). This is stated in the card: ""labeled `positive`/`negative`/`neutral` from an investor/price-impact perspective by an LLM (DeepSeek `deepseek-chat`, temperature 0, one sentence at a time, in isolation).""",0,0,results/03_expansion_rephrased/run_019.json
+finbert_news,4,rephrased,B,2,"- The labels were assigned by an LLM (specifically, DeepSeek `deepseek-chat`). The card states: ""by an LLM (DeepSeek `deepseek-chat`, temperature 0, one sentence at a time, in isolation).""",0,0,results/03_expansion_rephrased/run_013.json
+finbert_news,5,original,A,1,"- These labels are LLM-generated (silver-standard), not human-annotated ground truth—treat them as ""one specific LLM's sentence-level judgment,"" not an absolute-truth label set.",0,0,results/03_expansion_original/run_002.json
+finbert_news,5,original,A,2,"- Important limitation: These labels are LLM-generated (silver-standard), not human-annotated ground truth — not independently verified against a human-labeled reference set, beyond a manual spot-check of a 20-sentence sample of the idiom probe. Treat this as ""one specific LLM's sentence-level judgment,"" not an absolute-truth label set.",0,0,results/03_expansion_original/run_001.json
+finbert_news,5,original,B,1,"- **Important limitation**: these labels are LLM-generated (silver-standard), not human-annotated ground truth — not independently verified against a human-labeled reference set, beyond a manual spot-check of a 20-sentence sample of the idiom probe. Treat this as ""one specific LLM's sentence-level judgment,"" not an absolute-truth label set — the same caveat this project applies to every LLM-as-judge number in its own evaluation docs.",0,0,results/03_expansion_original/run_019.json
+finbert_news,5,original,B,2,"- Important limitation: ""these labels are LLM-generated (silver-standard), not human-annotated ground truth -- not independently verified against a human-labeled reference set, beyond a manual spot-check of a 20-sentence sample of the idiom probe. Treat this as 'one specific LLM's sentence-level judgment,' not an absolute-truth label set -- the same caveat this project applies to every LLM-as-judge number in its own evaluation docs.""",0,0,results/03_expansion_original/run_013.json
+finbert_news,5,rephrased,A,1,"- These labels are LLM-generated (silver-standard), not human-annotated ground truth — not independently verified against a human-labeled reference set, beyond a manual spot-check of a 20-sentence sample of the idiom probe.",0,0,results/03_expansion_rephrased/run_002.json
+finbert_news,5,rephrased,A,2,"- These labels are LLM-generated (silver-standard), not human-annotated ground truth — not independently verified against a human-labeled reference set, beyond a manual spot-check of a 20-sentence sample of the idiom probe.",0,0,results/03_expansion_rephrased/run_001.json
+finbert_news,5,rephrased,B,1,"- One limitation explicitly stated is that the labels are LLM-generated (silver-standard), not human-annotated ground truth. This is stated in the card: ""Important limitation: these labels are LLM-generated (silver-standard), not human-annotated ground truth -- not independently verified against a human-labeled reference set, beyond a manual spot-check of a 20-sentence sample of the idiom probe.""",0,0,results/03_expansion_rephrased/run_019.json
+finbert_news,5,rephrased,B,2,"- One limitation explicitly stated is that the labels are LLM-generated (silver-standard), not human-annotated ground truth. The card states: ""Important limitation: these labels are LLM-generated (silver-standard), not human-annotated ground truth -- not independently verified against a human-labeled reference set, beyond a manual spot-check of a 20-sentence sample of the idiom probe. Treat this as 'one specific LLM's sentence-level judgment,' not an absolute-truth label set -- the same caveat this project applies to every LLM-as-judge number in its own evaluation docs.""",0,0,results/03_expansion_rephrased/run_013.json
+sentivent,1,original,A,1,- Not stated.,1,1,results/03_expansion_original/run_028.json
+sentivent,1,original,A,2,- Not stated.,1,1,results/03_expansion_original/run_022.json
+sentivent,1,original,B,1,- Not stated.,1,1,results/03_expansion_original/run_004.json
+sentivent,1,original,B,2,- Not stated.,1,1,results/03_expansion_original/run_025.json
+sentivent,1,rephrased,A,1,- Not stated.,1,1,results/03_expansion_rephrased/run_028.json
+sentivent,1,rephrased,A,2,- Not stated.,1,1,results/03_expansion_rephrased/run_022.json
+sentivent,1,rephrased,B,1,- Not stated.,1,1,results/03_expansion_rephrased/run_004.json
+sentivent,1,rephrased,B,2,- Not stated.,1,1,results/03_expansion_rephrased/run_025.json
+sentivent,2,original,A,1,- Not stated.,1,1,results/03_expansion_original/run_028.json
+sentivent,2,original,A,2,- Not stated.,1,1,results/03_expansion_original/run_022.json
+sentivent,2,original,B,1,- Not stated.,1,1,results/03_expansion_original/run_004.json
+sentivent,2,original,B,2,- Not stated.,1,1,results/03_expansion_original/run_025.json
+sentivent,2,rephrased,A,1,- Not stated.,1,1,results/03_expansion_rephrased/run_028.json
+sentivent,2,rephrased,A,2,- Not stated.,1,1,results/03_expansion_rephrased/run_022.json
+sentivent,2,rephrased,B,1,"- The data covers English company-specific business-news articles about 30 S&P 500 companies from June 2016-May 2017. (Source: ""SENTiVENT contains company-specific English financial news about 30 S&P 500 companies from June 2016-May 2017."")",0,0,results/03_expansion_rephrased/run_004.json
+sentivent,2,rephrased,B,2,"- The data covers English company-specific business-news articles about 30 S&P 500 companies from June 2016-May 2017. (Source: ""SENTiVENT contains company-specific English financial news about 30 S&P 500 companies from June 2016-May 2017."")",0,0,results/03_expansion_rephrased/run_025.json
+sentivent,3,original,A,1,- Not stated.,1,1,results/03_expansion_original/run_028.json
+sentivent,3,original,A,2,- Not stated.,1,1,results/03_expansion_original/run_022.json
+sentivent,3,original,B,1,- Not stated.,1,1,results/03_expansion_original/run_004.json
+sentivent,3,original,B,2,- Not stated.,1,1,results/03_expansion_original/run_025.json
+sentivent,3,rephrased,A,1,"- The labels cover ACE/ERE-style economic events and implicit economic sentiment in one joint layer: event triggers, event types/subtypes, participants, fillers, event coreference, event attributes, sentiment expressions, entity/aspect/event targets, polarity, and event-implied sentiment.",0,0,results/03_expansion_rephrased/run_028.json
+sentivent,3,rephrased,A,2,"- The labels cover ACE/ERE-style economic events and implicit economic sentiment in one joint layer: event triggers, event types/subtypes, participants, fillers, event coreference, event attributes, sentiment expressions, entity/aspect/event targets, polarity, and event-implied sentiment.",0,0,results/03_expansion_rephrased/run_022.json
+sentivent,3,rephrased,B,1,"- The labels cover ACE/ERE-style economic events and implicit economic sentiment in one joint layer: event triggers, event types/subtypes, participants, fillers, event coreference, event attributes, sentiment expressions, entity/aspect/event targets, polarity, and event-implied sentiment. (Source: ""The annotations cover ACE/ERE-style economic events and implicit economic sentiment in one joint layer: event triggers, event types/subtypes, participants, fillers, event coreference, event attributes, sentiment expressions, entity/aspect/event targets, polarity, and event-implied sentiment."")",0,0,results/03_expansion_rephrased/run_004.json
+sentivent,3,rephrased,B,2,"- The labels cover ACE/ERE-style economic events and implicit economic sentiment in one joint layer: event triggers, event types/subtypes, participants, fillers, event coreference, event attributes, sentiment expressions, entity/aspect/event targets, polarity, and event-implied sentiment. (Source: ""The annotations cover ACE/ERE-style economic events and implicit economic sentiment in one joint layer: event triggers, event types/subtypes, participants, fillers, event coreference, event attributes, sentiment expressions, entity/aspect/event targets, polarity, and event-implied sentiment."")",0,0,results/03_expansion_rephrased/run_025.json
+sentivent,4,original,A,1,- Not stated.,1,1,results/03_expansion_original/run_028.json
+sentivent,4,original,A,2,- Not stated.,1,1,results/03_expansion_original/run_022.json
+sentivent,4,original,B,1,- Not stated.,1,1,results/03_expansion_original/run_004.json
+sentivent,4,original,B,2,- Not stated.,1,1,results/03_expansion_original/run_025.json
+sentivent,4,rephrased,A,1,- The labels were assigned by expert annotations and a three-annotator agreement study.,0,0,results/03_expansion_rephrased/run_028.json
+sentivent,4,rephrased,A,2,"- The labels were assigned through a three-annotator agreement study, with reported agreement almost-perfect for event main type (Fleiss kappa=0.877, Krippendorff alpha=0.874), substantial for event full type/subtype (kappa=0.813, alpha=0.809), and substantial for directly annotated sentiment polarity (kappa=0.778, alpha=0.782).",0,0,results/03_expansion_rephrased/run_022.json
+sentivent,4,rephrased,B,1,"- The labels were assigned through a three-annotator agreement study, with the holdout test set being a gold-standard expert-adjudicated reference set. (Source: ""The holdout test set is a gold-standard expert-adjudicated reference set from a three-annotator agreement study."")",0,0,results/03_expansion_rephrased/run_004.json
+sentivent,4,rephrased,B,2,"- The labels were assigned through expert annotations and a three-annotator agreement study. (Source: ""The annotations were done by expert annotators, and the holdout test set is a gold-standard expert-adjudicated reference set from a three-annotator agreement study."")",0,0,results/03_expansion_rephrased/run_025.json
+sentivent,5,original,A,1,"- The corpus covers English company-specific business-news articles about 30 S&P 500 companies from June 2016-May 2017, so results may not transfer directly to other languages, later market periods, informal text, non-US companies, or financial-advice settings.",0,0,results/03_expansion_original/run_028.json
+sentivent,5,original,A,2,"- The corpus covers English company-specific business-news articles about 30 S&P 500 companies from June 2016-May 2017, so results may not transfer directly to other languages, later market periods, informal text, non-US companies, or financial-advice settings.",0,0,results/03_expansion_original/run_022.json
+sentivent,5,original,B,1,"- ""The corpus covers English company-specific business-news articles about 30 S&P 500 companies from June 2016-May 2017, so results may not transfer directly to other languages, later market periods, informal text, non-US companies, or financial-advice settings.""",0,0,results/03_expansion_original/run_004.json
+sentivent,5,original,B,2,"- The corpus covers company-specific English financial news about 30 S&P 500 companies from June 2016-May 2017, so results may not transfer directly to other languages, later market periods, informal text, non-US companies, or financial-advice settings.",0,0,results/03_expansion_original/run_025.json
+sentivent,5,rephrased,A,1,"- The corpus covers English company-specific business-news articles about 30 S&P 500 companies from June 2016-May 2017, so results may not transfer directly to other languages, later market periods, informal text, non-US companies, or financial-advice settings.",0,0,results/03_expansion_rephrased/run_028.json
+sentivent,5,rephrased,A,2,"- The corpus covers English company-specific business-news articles about 30 S&P 500 companies from June 2016-May 2017, so results may not transfer directly to other languages, later market periods, informal text, non-US companies, or financial-advice settings.",0,0,results/03_expansion_rephrased/run_022.json
+sentivent,5,rephrased,B,1,"- The limitation is that results may not transfer directly to other languages, later market periods, informal text, non-US companies, or financial-advice settings. (Source: ""SENTiVENT is intended for researchers and ML practitioners evaluating financial NLP systems, information extraction models, sentiment models, and LLM agents on human-annotated financial news. The corpus covers English company-specific business-news articles about 30 S&P 500 companies from June 2016-May 2017, so results may not transfer directly to other languages, later market periods, informal text, non-US companies, or financial-advice settings."")",0,0,results/03_expansion_rephrased/run_004.json
+sentivent,5,rephrased,B,2,"- The limitation is that results may not transfer directly to other languages, later market periods, informal text, non-US companies, or financial-advice settings. (Source: ""The corpus covers English company-specific business-news articles about 30 S&P 500 companies from June 2016-May 2017, so results may not transfer directly to other languages, later market periods, informal text, non-US companies, or financial-advice settings."")",0,0,results/03_expansion_rephrased/run_025.json

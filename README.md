@@ -78,7 +78,9 @@ judgments by comparing the answer key with the card text.
 | [cards_expansion](cards_expansion/) | Last group, original evidence records, and scoring script |
 | [results](results/) | Saved requests, responses, and batch settings |
 
-Each timestamped folder contains a `manifest.json` with the card text and
+Folder names identify the batch and prompt wording. For example,
+`01_initial_original` and `01_initial_rephrased` cover the same four cards.
+Each folder contains a `manifest.json` with the card text and
 job order. The `run_*.json` files contain the prompts and model replies.
 In `model_answers.csv`, `raw_file` points to the full reply.
 `incorrect_abstention` marks a miss under the main rule and `omission`
@@ -128,7 +130,7 @@ To check a new run, replace the four paths with the last four folders
 printed by the runner, in the same order.
 
 ```sh
-python cards_expansion/check_omissions.py results/20261212T031708931126Z results/20261212T031839762836Z --replacement results/20261212T032021460991Z results/20261212T032031962564Z --output expansion-check.csv
+python cards_expansion/check_omissions.py results/03_expansion_original results/03_expansion_rephrased --replacement results/04_besstie_original results/04_besstie_rephrased --output expansion-check.csv
 ```
 
 Review the new scores by hand if the model changes its output format or
